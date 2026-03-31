@@ -1,0 +1,121 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa seccion_imagenes .CSS --------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+    /* TITULO IMAGENES CARRUSEL */
+
+        /* clase para posicionar las imagenes */
+        .carrusel_item {
+            display: none; /* no muestra la imagen, funciona con (display: block; de .carrusel-item.active) */
+            width: 100%; /* tamaño eje X */
+            height: 100%; /* tamaño eje Y */
+            margin: 0; /* sin margen */
+            padding: 0; /* sin espaciado interior */
+            position: relative; /* posicion relativa para el posicionamiento de elementos hijos */
+            overflow: hidden; /* oculta cualquier contenido que se desborde del contenedor */
+        }
+
+        /* clase para mostrar la imagen activa  */
+        .carrusel_item.active {
+            display: block; /* muestra la imagen activa */
+        }
+
+    
+      /* iPhone 12/13/14 */
+      @media (max-width: 390px) {
+            .carrusel_item {
+                object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                height: 7rem; /* altura fija para dispositivos móviles pequeños */
+            }
+      }
+
+      /* Android (Samsung S20+/Pixel) */
+      @media (min-width: 391px) and (max-width: 412px) {
+            .carrusel_item {
+                object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                height: 8rem; /* altura fija */
+            }
+      }
+
+      /* iPad Mini/Air */
+      @media (min-width: 413px) and (max-width: 768px) {
+            .carrusel_item {
+               object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+               height: 15rem; /* altura fija */
+              }
+      }
+
+      /* Android Tablet estándar */
+      @media (min-width: 769px) and (max-width: 800px) {
+            .carrusel_item {
+                object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                height: 15rem; /* altura fija */
+                }
+      }
+
+      /* iPad Pro 12.9" */
+      @media (min-width: 801px) and (max-width: 1024px) {
+            .carrusel_item {
+                object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                height: 15rem; /* altura fija para tablet */
+                }
+      }
+
+      /* Notebook estándar */
+      @media (min-width: 1025px) and (max-width: 1366px) {
+                .carrusel_item {
+                    object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                    height: 15rem; /* altura fija */
+                    }
+      }
+
+      /* Escritorio moderno */
+      @media (min-width: 1367px) and (max-width: 1536px) {
+                .carrusel_item {
+                    object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+                    height: 15rem; /* altura fija */
+                    }
+      } 
+
+      /* Pantalla grande Full HD */
+      @media (min-width: 1537px) and (max-width: 1920px) {
+                .carrusel_item {
+                    object-fit: contain; /* ajuste de la imagen dentro del contenedor */
+                    width: 100%; /* tamaño del eje X */
+                    }
+      }
+
+      /* Pantallas gigantes */
+      @media (min-width: 1921px) {
+                .carrusel_item {
+                    object-fit: contain; /* ajuste de la imagen dentro del contenedor */    
+                    }   
+      }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa seccion_imagenes .CSS ----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

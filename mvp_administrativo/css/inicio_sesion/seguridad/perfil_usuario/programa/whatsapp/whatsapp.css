@@ -1,0 +1,629 @@
+
+/* ------------------------------------------------------------------------------------------------------------ 
+   -------------------------------------------- INICIO whatsapp .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------ */
+
+
+   
+/* TITULO BODY */
+
+	/* estilos base para documento completo */
+	html,
+	body{
+		height: 100%;                                                                /* fuerza que html y body ocupen todo el alto */
+		overflow-y: auto !important;                                                 /* permite scroll vertical */
+	}
+
+/* TITULO CONFIGURACIÓN BASE */
+
+	/* Sin código */
+
+/* TITULO OBTENCIÓN DE DATOS */
+
+	/* Sin código */
+
+/* TITULO LOGOS (FALLBACKS) */
+
+	/* Sin código */
+
+/* TITULO VALORES POR DEFECTO */
+
+	/* Sin código */
+
+/* TITULO VARIABLES CSS (CONFIG DESDE BD) */
+
+	/* define variables globales accesibles desde todo el documento */
+	:root{
+		--whatsapp_texto_suave: #5b5b5b;                                                 /* color secundario/suave de texto */
+
+		--whatsapp_color_acento: #e95a55;                                                /* color acento principal (marca) */
+		--whatsapp_color_acento_hover: #d94b46;                                          /* color acento para estado hover */
+
+		--whatsapp_altura_editores: 390px;                                                 /* altura fija de los iframes/editores */
+		--whatsapp_desplazamiento_vertical_vista_previa: 35px;                             /* offset vertical del preview (ajuste fino) */
+		--whatsapp_desplazamiento_vertical_extra_chat: -55px;                              /* ajuste extra vertical para ventana chat */
+		--whatsapp_desplazamiento_vertical_extra_codigo_qr: -55px;                         /* ajuste extra vertical para ventana QR */
+	}
+
+/* TITULO INTERFAZ DEL EDITOR (CARDS + PREVIEW) */
+
+	/* contenedor principal del editor */
+	.editor_whatsapp{
+		padding: 0;                                                                  /* elimina padding interno */
+		font-family: Arial, Helvetica, sans-serif;                                   /* define tipografía base */
+
+		display: flex;                                                               /* usa flex para estructurar contenido */
+		flex-direction: column;                                                      /* organiza elementos en columna */
+		align-items: center;                                                         /* centra elementos horizontalmente */
+		text-align: center;                                                          /* centra texto dentro del contenedor */
+
+		width: 100%;                                                                 /* ocupa todo el ancho disponible */
+		height: 100vh;                                                               /* ocupa todo el alto visible del viewport */
+
+		overflow: hidden !important;                                                 /* evita que el editor genere scroll */
+		overflow-x: hidden !important;                                               /* evita scroll horizontal */
+		overflow-y: visible !important;                                              /* permite overflow vertical visible para sombras/elementos flotantes */
+	}
+
+	/* barra que contiene las cards/iframes */
+	.barra_tarjetas_editor_whatsapp{
+		margin: 14px auto 0;                                                         /* separa desde arriba y centra horizontalmente */
+
+		display: inline-flex !important;                                             /* flex en línea para mantener ancho según contenido */
+		justify-content: center !important;                                          /* centra cards dentro de la barra */
+		align-items: flex-start !important;                                          /* alinea cards al inicio vertical */
+		flex-wrap: nowrap !important;                                                /* evita que las cards bajen de línea */
+		gap: 6px !important;                                                         /* espacio entre cards */
+
+		width: auto !important;                                                      /* ancho automático según contenido */
+		max-width: none !important;                                                  /* elimina límite máximo de ancho */
+
+		position: relative;                                                          /* habilita z-index y posicionamiento relativo */
+		z-index: 1;                                                                  /* capa base sobre fondo */
+		overflow: visible !important;                                                /* permite que elementos sobresalgan si es necesario */
+	}
+
+	/* caja individual de cada card/iframe */
+	.caja_tarjeta_editor_whatsapp{
+		flex: 0 0 auto;                                                              /* evita que se estire o encoja */
+		width: 200px !important;                                                     /* ancho fijo del editor */
+		max-width: 200px !important;                                                 /* asegura máximo igual al ancho fijo */
+		height: var(--whatsapp_altura_editores) !important;                          /* altura fija usando variable */
+
+		background: transparent;                                                     /* fondo transparente */
+		border: none;                                                                /* sin borde */
+		box-shadow: none;                                                            /* sin sombra */
+		border-radius: 0;                                                            /* sin bordes redondeados */
+
+		position: relative;                                                          /* referencia para hijos posicionados */
+		z-index: 1;                                                                  /* capa base */
+		overflow: visible !important;                                                /* permite que contenido sobresalga si aplica */
+	}
+
+	/* cabecera de card */
+	.cabecera_tarjeta_editor_whatsapp{
+		display: none;                                                               /* oculta la cabecera */
+	}
+
+	/* cuerpo de card */
+	.cuerpo_tarjeta_editor_whatsapp{
+		margin: 0 !important;                                                        /* elimina margen */
+		padding: 0 !important;                                                       /* elimina padding */
+	}
+
+	/* contenedor del iframe dentro de la card */
+	.cuerpo_tarjeta_editor_whatsapp_iframe{
+		position: relative;                                                          /* permite posicionamiento interno */
+		width: 100%;                                                                 /* ocupa el ancho total */
+		height: var(--whatsapp_altura_editores) !important;                          /* altura fija del área del iframe */
+		padding: 0;                                                                  /* sin padding */
+
+		display: flex;                                                               /* flex para centrar y ordenar */
+		justify-content: center;                                                     /* centra horizontalmente el iframe */
+		align-items: flex-start;                                                     /* alinea arriba verticalmente */
+
+		border-radius: 0;                                                            /* sin redondeo */
+		overflow: visible !important;                                                /* permite overflow visible */
+	}
+
+	/* iframe editor texto, color, imagen, animacion y tamaño */
+	.iframe_editor_texto_whatsapp,
+	.iframe_editor_color_whatsapp,
+	.iframe_editor_imagen_whatsapp,
+	.iframe_editor_animacion_whatsapp,
+	.iframe_editor_tamano_whatsapp{
+		width: 200px !important;                                                     /* ancho fijo que coincide con la card */
+		height: var(--whatsapp_altura_editores) !important;                          /* altura fija del iframe */
+		border: 0 !important;                                                        /* elimina borde del iframe */
+		background: transparent;                                                     /* fondo transparente */
+		display: block;                                                              /* se comporta como bloque */
+	}
+
+/* TITULO BARRA SUPERIOR (EDITORES + GUARDADO) */
+
+	/* barra superior que agrupa cards y acciones */
+	.barra_superior_editor_whatsapp{
+		width: 100%;                                                                 /* ocupa ancho completo */
+		max-width: 1250px;                                                           /* limita ancho máximo del layout */
+		margin: 14px auto 0;                                                         /* separa desde arriba y centra */
+
+		display: flex;                                                               /* flex para organizar secciones */
+		align-items: stretch;                                                        /* estira hijos en altura */
+		justify-content: center;                                                     /* centra todo el bloque */
+		gap: 14px;                                                                   /* espacio entre secciones */
+
+		position: relative;                                                          /* contexto para z-index */
+		z-index: 2000;                                                               /* pone la topbar encima de otros elementos */
+		overflow: visible !important;                                                /* permite overflow visible para sombras/menús */
+	}
+
+	/* columna/área de acciones (guardar + estado) */
+	.acciones_superiores_editor_whatsapp{
+		width: 200px;                                                                /* ancho fijo alineado con cards */
+		max-width: 200px;                                                            /* asegura máximo igual */
+		height: var(--whatsapp_altura_editores);                                     /* altura igual a los editores */
+
+		position: relative;                                                          /* contenedor para posicion absoluto interno */
+		overflow: visible !important;                                                /* permite que botones y sombras no se corten */
+	}
+
+	/* contenedor interno de acciones */
+	.acciones_superiores_editor_whatsapp_internas{
+		position: absolute;                                                          /* coloca el bloque en una posición específica */
+		top: 75px;                                                                   /* baja el bloque para alineación visual */
+		left: 0;                                                                     /* alinea a la izquierda del contenedor */
+		width: 100%;                                                                 /* ocupa todo el ancho */
+
+		display: flex;                                                               /* flex para apilar elementos */
+		flex-direction: column;                                                      /* apila en columna */
+		align-items: center;                                                         /* centra horizontalmente */
+		gap: 12px;                                                                   /* separación entre elementos */
+
+		padding-bottom: 2px;                                                         /* pequeño padding inferior */
+		z-index: 10;                                                                 /* asegura visibilidad sobre otros elementos */
+		overflow: visible !important;                                                /* evita corte visual */
+	}
+
+	/* estilo base de botones del editor */
+	.boton_editor_whatsapp{
+		border: 0;                                                                   /* sin borde por defecto */
+		border-radius: 12px;                                                         /* esquinas redondeadas */
+		padding: 10px 14px;                                                          /* espacio interno */
+		cursor: pointer;                                                             /* cursor tipo botón */
+		font-weight: 900;                                                            /* texto con peso fuerte */
+		transition: filter .15s ease, transform .08s ease;                           /* transiciones suaves */
+	}
+
+	/* estado al presionar cualquier botón */
+	.boton_editor_whatsapp:active{
+		transform: scale(.99);                                                       /* leve reducción para feedback táctil */
+	}
+
+	/* botón principal de guardado superior */
+	.boton_editor_whatsapp_guardar_superior{
+		width: 200px;                                                                /* ancho fijo */
+		padding: 12px 14px;                                                          /* padding mayor para destacar */
+		border-radius: 14px;                                                         /* redondeo más grande */
+
+		background: linear-gradient(180deg, var(--whatsapp_color_acento), var(--whatsapp_color_acento_hover)); /* gradiente con colores de marca */
+		color: #fff;                                                               /* texto blanco */
+
+		border: 1px solid rgba(0,0,0,.06);                                         /* borde suave */
+		box-shadow: 0 10px 20px rgba(0,0,0,.10);                                   /* sombra para elevación */
+
+		font-size: 14px;                                                             /* tamaño de fuente */
+		font-weight: 900;                                                            /* peso fuerte */
+		letter-spacing: .2px;                                                        /* espaciado leve */
+
+		display: inline-flex;                                                        /* flex en línea para centrar contenido */
+		align-items: center;                                                         /* centra verticalmente */
+		justify-content: center;                                                     /* centra horizontalmente */
+		gap: 8px;                                                                    /* espacio entre posibles elementos internos */
+
+		transition: transform .12s ease, box-shadow .12s ease, filter .15s ease;     /* animaciones suaves */
+		box-sizing: border-box !important;                                           /* incluye borde y padding en el ancho final */
+	}
+
+	/* estado hover del botón guardar */
+	.boton_editor_whatsapp_guardar_superior:hover{
+		filter: brightness(1.02);                                                    /* aumenta brillo levemente */
+		transform: translateY(-1px);                                                 /* sube un poco para efecto elevación */
+		box-shadow: 0 14px 26px rgba(0,0,0,.14);                                   /* incrementa sombra */
+	}
+
+	/* estado active del botón guardar */
+	.boton_editor_whatsapp_guardar_superior:active{
+		transform: scale(.98);                                                       /* efecto de presión */
+	}
+
+	/* texto/indicador de estado general */
+	.estado_editor_whatsapp{
+		font-weight: 700;                                                            /* semi-negrita */
+		color: var(--whatsapp_texto_suave);                                          /* color suave */
+	}
+
+	/* caja de estado superior */
+	.estado_editor_whatsapp_superior{
+		width: 200px;                                                                /* ancho fijo alineado con botón */
+		padding: 10px 12px;                                                          /* padding interno */
+
+		text-align: center;                                                          /* centra el texto */
+		font-weight: 800;                                                            /* peso fuerte */
+		font-size: 13px;                                                             /* tamaño de fuente */
+
+		color: var(--whatsapp_texto_suave);                                          /* color de texto */
+		background: #ffffff;                                                       /* fondo blanco */
+		border: 1px dashed #d7d7d7;                                                /* borde punteado */
+		border-radius: 14px;                                                         /* redondeo */
+		box-shadow: none;                                                            /* sin sombra */
+
+		box-sizing: border-box !important;                                           /* cálculo consistente */
+	}
+
+	/* id del botón guardar */
+	#boton_guardar_cambios{
+		position: relative;                                                          /* crea contexto para z-index */
+		z-index: 20;                                                                 /* por encima de otros elementos cercanos */
+	}
+
+	/* id del estado guardado */
+	#estado_guardado_cambios{
+		position: relative;                                                          /* crea contexto para z-index */
+		z-index: 5;                                                                  /* capa menor que el botón */
+	}
+
+/* TITULO VISTA PREVIA (WHATSAPP REAL) */
+
+	/* wrapper que centra la vista previa */
+	.vista_previa_whatsapp_centrada{
+		width: 340px !important;                                                     /* ancho fijo */
+		max-width: 340px !important;                                                 /* máximo fijo */
+		height: 430px !important;                                                    /* alto fijo */
+
+		margin: 0 auto !important;                                                   /* centra horizontalmente */
+
+		position: relative !important;                                               /* contexto para posicionar elementos internos */
+		transform: translateY(15px) !important;                                     /* sube levemente el preview */
+		z-index: 9999 !important;                                                    /* capa alta para asegurar visibilidad */
+	}
+
+	/* caja visual del preview */
+	.vista_previa_whatsapp{
+		display: block !important;                                                   /* fuerza display bloque */
+		width: 340px !important;                                                     /* ancho fijo */
+		min-height: 430px !important;                                                /* alto mínimo fijo */
+
+		background: #ffffff !important;                                            /* fondo blanco */
+		border: 2px solid #00000022 !important;                                    /* borde sutil */
+		border-radius: 18px !important;                                              /* bordes redondeados */
+		box-shadow: 0 12px 28px rgba(0,0,0,.12) !important;                        /* sombra suave */
+
+		position: relative !important;											     /* contexto para elementos internos */
+		overflow: visible !important;                                                /* permite elementos sobresalir */
+	}
+
+	/* contenedor del embed real */
+	.contenedor_integrado_whatsapp{
+		position: relative;                                                          /* contexto interno */
+		width: 100%;                                                                 /* ocupa ancho del preview */
+		height: 430px;                                                               /* alto fijo */
+	}
+
+	/* botón flotante, ventana QR y ventana del chat dentro del preview */
+	.vista_previa_whatsapp_centrada .whatsapp_float,
+	.vista_previa_whatsapp_centrada .ventana_whatsapp,
+	.vista_previa_whatsapp_centrada .ventana_codigo_qr{
+		pointer-events: auto !important;                                             /* permite interacción */
+	}
+
+	/* posiciona el botón flotante dentro del preview */
+	.vista_previa_whatsapp_centrada .whatsapp_float{
+		position: absolute !important;                                               /* posiciona absoluto respecto al preview */
+		left: 50% !important;                                                        /* centra horizontalmente */
+		top: calc(62% + var(--whatsapp_desplazamiento_vertical_vista_previa)) !important; /* ubica verticalmente con offset */
+		right: auto !important;                                                      /* anula right */
+		bottom: auto !important;                                                     /* anula bottom */
+		transform: translate(-50%, -50%) !important;                                 /* centra por transform */
+		z-index: 100 !important;                                                     /* capa del botón */
+	}
+
+	/* posiciona ventana del chat dentro del preview */
+	.vista_previa_whatsapp_centrada .ventana_whatsapp{
+		position: absolute !important;                                               /* posiciona absoluto */
+		left: 50% !important;                                                        /* centra horizontalmente */
+		top: calc(22% + var(--whatsapp_desplazamiento_vertical_vista_previa) + var(--whatsapp_desplazamiento_vertical_extra_chat)) !important; /* calcula posición vertical */
+		right: auto !important;                                                      /* anula right */
+		bottom: auto !important;                                                     /* anula bottom */
+		transform: translateX(-50%) !important;                                      /* centra en eje X */
+		z-index: 200 !important;                                                     /* encima del botón */
+		margin: 0 !important;                                                        /* elimina margen */
+		width: var(--whatsapp_tamano_ancho_chat) !important;                         /* ancho desde variable */
+	}
+
+	/* padding vertical del encabezado del chat dentro del preview */
+	.vista_previa_whatsapp_centrada .encabezado_ventana{
+		padding-top: var(--whatsapp_tamano_relleno_encabezado) !important;           /* padding superior */
+		padding-bottom: var(--whatsapp_tamano_relleno_encabezado) !important;        /* padding inferior */
+	}
+
+	/* posiciona ventana QR dentro del preview */
+	.vista_previa_whatsapp_centrada .ventana_codigo_qr{
+		position: absolute !important;                                               /* posiciona absoluto */
+		left: 50% !important;                                                        /* centra horizontalmente */
+		top: calc(-20% + var(--whatsapp_desplazamiento_vertical_vista_previa) + var(--whatsapp_desplazamiento_vertical_extra_codigo_qr)) !important; /* calcula posición vertical */
+		right: auto !important;                                                      /* anula right */
+		bottom: auto !important;                                                     /* anula bottom */
+		transform: translateX(-50%) !important;                                      /* centra en eje X */
+		z-index: 220 !important;                                                     /* encima del chat */
+	}
+
+	/* tamaño de la imagen QR dentro del preview */
+	.vista_previa_whatsapp_centrada .ventana_codigo_qr .imagen_codigo_qr{
+		width: 140px !important;                                                     /* ancho fijo del QR */
+		height: 140px !important;                                                    /* alto fijo del QR */
+	}
+
+	/* optimiza transformaciones de los bloques principales */
+	.vista_previa_whatsapp_centrada .ventana_whatsapp,
+	.vista_previa_whatsapp_centrada .ventana_codigo_qr,
+	.vista_previa_whatsapp_centrada .whatsapp_float{
+		will-change: transform, top, left;                                           /* sugiere al navegador qué propiedades cambiarán */
+	}
+
+	/* ajusta tamaño del botón flotante */
+	#abrir_whatsapp.boton_whatsapp{
+		width: var(--whatsapp_tamano_boton) !important;                              /* ancho desde variable */
+		height: var(--whatsapp_tamano_boton) !important;                             /* alto desde variable */
+	}
+
+	/* tamaño del icono dentro del botón */
+	#icono_boton_whatsapp{
+		width: var(--whatsapp_tamano_logotipo_boton) !important;                     /* ancho desde variable */
+		height: var(--whatsapp_tamano_logotipo_boton) !important;                    /* alto desde variable */
+	}
+
+	/* logo circular dentro del chat */
+	#logotipo_chat{
+		width: var(--whatsapp_tamano_logotipo_chat) !important;                      /* ancho desde variable */
+		height: var(--whatsapp_tamano_logotipo_chat) !important;                     /* alto desde variable */
+		border-radius: 50%;                                                          /* lo hace circular */
+		object-fit: cover;                                                           /* recorta manteniendo proporción */
+	}
+
+	/* texto del botón flotante */
+	#texto_boton_flotante{
+		font-size: var(--whatsapp_tamano_texto_flotante) !important;                 /* tamaño desde variable */
+	}
+
+	/* título dentro del chat */
+	#titulo_chat{
+		font-size: var(--whatsapp_tamano_titulo_chat) !important;                    /* tamaño desde variable */
+		font-weight: 900;                                                            /* negrita fuerte */
+		display: inline-block !important;                                            /* permite ajuste más preciso del contorno */
+		text-overflow: ellipsis !important;                                          /* muestra puntos suspensivos si excede */
+		white-space: nowrap !important;                                              /* evita salto de línea */
+	}
+
+	/* texto del mensaje en el chat */
+	#mensaje_whatsapp{
+		font-size: var(--whatsapp_tamano_mensaje) !important;                        /* tamaño desde variable */
+	}
+
+	/* marco azul dinamico unico */
+	#marco_seleccion_whatsapp{
+		position: absolute !important;                                              /* posiciona el marco de forma absoluta para poder moverlo libremente sobre el preview */
+		top: 0;                                                                     /* valor inicial superior antes de que el JS lo reposicione */
+		left: 0;                                                                    /* valor inicial izquierdo antes de que el JS lo reposicione */
+		width: 0;                                                                   /* ancho inicial en cero mientras está oculto */
+		height: 0;                                                                  /* alto inicial en cero mientras está oculto */
+
+		border: 3px dashed rgba(0,120,215,.95) !important;                        /* borde azul punteado que indica visualmente la selección */
+		border-radius: 12px;                                                        /* redondea las esquinas del marco */
+		box-sizing: border-box !important;                                          /* asegura que el borde no altere el cálculo final del tamaño */
+
+		pointer-events: none !important;                                            /* evita que el marco bloquee clics o interacción sobre los elementos reales */
+		z-index: 999999 !important;                                                 /* lo coloca por encima de todo el contenido del preview */
+		opacity: 0;                                                                 /* comienza oculto hasta que el JS lo active */
+
+		transition:
+			top .08s linear,                                                        /* suaviza el movimiento vertical del marco */
+			left .08s linear,                                                       /* suaviza el movimiento horizontal del marco */
+			width .08s linear,                                                      /* suaviza cambios de ancho */
+			height .08s linear,                                                     /* suaviza cambios de alto */
+			opacity .08s linear;                                                    /* suaviza la aparición y desaparición */
+	}
+
+	/* boton flotante de whatsapp dentro del preview */
+	#abrir_whatsapp.boton_whatsapp{
+		width: var(--whatsapp_tamano_boton) !important;                             /* aplica el ancho dinámico del botón según la variable configurada */
+		height: var(--whatsapp_tamano_boton) !important;                            /* aplica el alto dinámico del botón según la variable configurada */
+
+		display: inline-flex !important;                                            /* usa flex para centrar correctamente el icono dentro del botón */
+		align-items: center !important;                                             /* centra el icono verticalmente */
+		justify-content: center !important;                                         /* centra el icono horizontalmente */
+		padding: 0 !important;                                                      /* elimina padding interno para que el tamaño real no se altere */
+		box-sizing: border-box !important;                                          /* mantiene consistente el cálculo total del botón */
+	}
+
+	/* icono interno del boton flotante */
+	#icono_boton_whatsapp{
+		width: var(--whatsapp_tamano_logotipo_boton) !important;                    /* aplica el ancho dinámico del icono según la variable configurada */
+		height: var(--whatsapp_tamano_logotipo_boton) !important;                   /* aplica el alto dinámico del icono según la variable configurada */
+		display: block !important;                                                  /* evita espacios extra de elementos inline */
+		object-fit: contain !important;                                             /* mantiene la proporción del icono sin recortarlo */
+	}
+
+	/* estilo base para marcar bloque seleccionado */
+	.bloque_whatsapp_seleccionado{
+		position: relative !important;                                               /* permite posicionar overlay */
+		outline: none !important;                                                    /* evita outline externo que puede buguearse */
+	}
+
+	/* no marcar el wrap completo del CTA */
+	[data_bloque_whatsapp="contenedor_boton_chat"].bloque_whatsapp_seleccionado::after{
+		display: none !important;                                                    /* oculta overlay del wrap grande */
+	}
+
+	/* botón interno del CTA cuando el wrap está seleccionado */
+	[data_bloque_whatsapp="contenedor_boton_chat"].bloque_whatsapp_seleccionado #abrir_chat{
+		position: relative !important;                                               /* contexto para overlay interno */
+		display: inline-block !important;                                            /* ajusta el overlay al contenido */
+	}
+
+	/* estilo cuando el texto está activo/seleccionable */
+	.texto_whatsapp_activo{
+		position: relative !important;                                               /* asegura contexto para el ::after */
+		display: inline-block !important;                                            /* evita comportamientos raros si era inline */
+		outline: none !important;                                                    /* no usa outline para evitar bugs */
+		overflow: visible !important;                                                /* no recortar el contorno */
+		border-radius: 6px !important;                                               /* redondeo base */
+	}
+
+	/* contorno visual del texto activo */
+	.texto_whatsapp_activo::after{
+		content: "" !important;                                                      /* crea la capa del contorno */
+		position: absolute !important;                                               /* posiciona encima del mismo elemento */
+
+		top: -6px !important;                                                        /* aire arriba */
+		left: -6px !important;                                                       /* aire izquierda */
+		right: -6px !important;                                                      /* aire derecha */
+		bottom: -6px !important;                                                     /* aire abajo */
+
+		border: 2px dashed rgba(0,0,0,.95) !important;                             /* estilo del borde */
+		border-radius: 6px !important;                                               /* redondeo consistente */
+		box-sizing: border-box !important;                                           /* asegura que no altere tamaño */
+		pointer-events: none !important;                                             /* no bloquear clicks */
+		z-index: 999999 !important;                                                  /* asegurar visibilidad */
+	}
+
+	/* ajuste especial si el activo es el botón abrir_chat */
+	#abrir_chat.texto_whatsapp_activo{
+		box-shadow: none !important;                                                 /* elimina sombra para no ensuciar la selección */
+	}
+
+	/* wrapper activo para el título del chat */
+	#titulo_chat.contenedor_whatsapp_activo{
+		padding: 0 !important;                                                       /* no agrandar caja del título */
+		display: inline-block !important;                                            /* mantener inline-block para cálculo correcto */
+	}
+
+	/* chip activo tipo etiqueta */
+	.etiqueta_whatsapp_activa{
+		display: inline-block !important;                                            /* permite padding y tamaño envolvente */
+		padding: 4px 10px !important;                                                /* padding para efecto chip */
+		border: 2px dashed #111 !important;                                        /* borde punteado */
+		border-radius: 10px !important;                                              /* redondeo */
+		background: rgba(255,255,255,0.0) !important;                              /* fondo transparente */
+	}
+
+
+	/* estado para texto apagado o menos relevante */
+	.texto_whatsapp_desactivado{
+		opacity: 0.65;                                                               /* baja opacidad */
+	}
+
+	/* efecto brillo en texto */
+	.efecto_brillo{
+		text-shadow: 0 0 10px rgba(255,255,255,0.6);                               /* brillo blanco suave para resaltar el texto */
+	}
+
+	/* efecto sombra fuerte en texto */
+	.efecto_sombra{
+		text-shadow: 0 4px 12px rgba(0,0,0,0.45);                                  /* sombra más pronunciada para dar profundidad */
+	}
+
+	/* efecto contorno en texto */
+	.efecto_contorno{
+		-webkit-text-stroke: 1px rgba(0,0,0,0.6);                                  /* contorno oscuro para resaltar el texto */
+	}
+
+/* TITULO SCRIPTS Y CONFIGURACION FRONTEND */
+
+	/* animación tipo latido */
+	@keyframes animacion_whatsapp_latido{
+		0%{ transform: scale(1); }                                                   /* estado inicial */
+		50%{ transform: scale(1.12); }                                               /* escala hacia arriba */
+		100%{ transform: scale(1); }                                                 /* vuelve al tamaño normal */
+	}
+
+	/* clase que aplica animación latido */
+	.animacion_whatsapp_latido{
+		animation: animacion_whatsapp_latido 1.2s infinite;                          /* ejecuta animación en loop */
+	}
+
+	/* animación tipo rebote */
+	@keyframes animacion_whatsapp_rebote{
+		0%{ transform: translateY(0); }                                              /* posición base */
+		50%{ transform: translateY(-8px); }                                          /* sube 8px */
+		100%{ transform: translateY(0); }                                            /* vuelve */
+	}
+
+	/* clase que aplica rebote */
+	.animacion_whatsapp_rebote{
+		animation: animacion_whatsapp_rebote 1.1s infinite;                          /* loop infinito */
+	}
+
+	/* animación shake horizontal */
+	@keyframes animacion_whatsapp_sacudida{
+		0%{ transform: translateX(0); }                                              /* inicio */
+		25%{ transform: translateX(-4px); }                                          /* izquierda */
+		50%{ transform: translateX(4px); }                                           /* derecha */
+		75%{ transform: translateX(-4px); }                                          /* izquierda */
+		100%{ transform: translateX(0); }                                            /* vuelve al centro */
+	}
+
+	/* clase que aplica shake */
+	.animacion_whatsapp_sacudida{
+		animation: animacion_whatsapp_sacudida .7s infinite;                         /* loop infinito */
+	}
+
+	/* color del texto flotante dentro del preview */
+	.vista_previa_whatsapp #texto_boton_flotante{
+		color: var(--whatsapp_color_texto_flotante) !important;                      /* color desde variable configurada */
+	}
+
+	/* color del título del chat dentro del preview */
+	.vista_previa_whatsapp #titulo_chat{
+		color: var(--whatsapp_color_titulo_chat) !important;                         /* color desde variable configurada */
+	}
+
+	/* estilos de la burbuja del mensaje */
+	.vista_previa_whatsapp .burbuja_mensaje{
+		background: var(--whatsapp_color_fondo_burbuja) !important;                  /* fondo burbuja desde variable */
+		color: var(--whatsapp_color_texto_mensaje) !important;                       /* texto burbuja desde variable */
+	}
+
+	/* color del mensaje dentro del preview */
+	.vista_previa_whatsapp #mensaje_whatsapp{
+		color: var(--whatsapp_color_texto_mensaje) !important;                       /* color desde variable */
+	}
+
+	/* botón abrir chat dentro del preview */
+	.vista_previa_whatsapp .abrir_chat{
+		background: var(--whatsapp_color_boton_chat) !important;                     /* fondo desde variable */
+	}
+
+	/* texto del botón abrir chat y sus spans internos */
+	.vista_previa_whatsapp .abrir_chat,
+	.vista_previa_whatsapp .abrir_chat span{
+		color: var(--whatsapp_color_texto_boton_chat) !important;                    /* color desde variable */
+	}
+
+	/* cuando el cuerpo del chat usa imagen de fondo, se limpia el color sólido */
+	#cuerpo_ventana_chat.cuerpo_ventana_chat_con_imagen{
+		background-color: transparent !important;                                    /* evita mezcla visual con el color de fondo */
+	}
+
+	/* ajustes para pantallas pequeñas */
+	@media (max-width: 650px){
+		.vista_previa_whatsapp_centrada{
+			max-width: 100%;                                                         /* permite que se adapte al ancho */
+			margin: 0 auto;                                                          /* centra horizontalmente */
+		}
+	}
+
+
+
+/* ------------------------------------------------------------------------------------------------------------ 
+   --------------------------------------------- FIN whatsapp .CSS --------------------------------------------
+   ------------------------------------------------------------------------------------------------------------ */

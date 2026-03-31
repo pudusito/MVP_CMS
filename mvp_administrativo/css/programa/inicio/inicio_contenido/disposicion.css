@@ -1,0 +1,490 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa disposicion .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO DISPOSICION EMPRESAS */
+
+    /* clase contenedora para el posicionamiento de los elementos interiores, permite separar el titulo de las cajas */
+    .disposicion_contenedor {
+        display: flex; /* disposición flexible para centrar el contenido */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar horizontalmente los elementos */
+        justify-content: center; /* centrar verticalmente los elementos */
+        width: 100%; /* ancho máximo del contenedor */
+        background: rgba(0, 25, 60, 0) /* sin fondo */
+    }
+
+
+/* TITULO TITULO CAJAS EMPRESAS */
+
+    /* clase para el título de la sección de empresas */
+    .disposicion_titulo {
+        margin: 0; /* sin margen */
+        font-size: 3vh; /* tamaño de la letra */
+        font-weight: 600; /* espesor de la letra */
+        color: #ffffff; /* color de la letra */
+        letter-spacing: 0.5px; /* espacio entre letras */
+        text-align: center; /* centrado del texto */
+    }
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+        
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+        
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2.5vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2.5vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2.5vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2.5vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 2.8vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+
+        /* clase para el título de la sección de empresas */
+        .disposicion_titulo {
+            margin: 0vh; /* sin margen */
+            font-size: 3vh; /* tamaño de la letra */
+            font-weight: 600; /* espesor de la letra */
+            color: #ffffff; /* color de la letra */
+            letter-spacing: 0.5px; /* espacio entre letras */
+            text-align: center; /* centrado del texto */
+        }
+    }
+    
+
+/* TITULO CAJA DE EMPRESAS */
+
+    /* clase para posicionar los items de empresas */
+    .disposicion_items_contenedor {
+        display: grid; /* disposicion en cuadricula */
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas de igual tamaño */
+        padding: 0% 10%; /* espaciado interno del eje Y*/
+        width: 80%; /* ancho maximo para espaciar las cajas del borde*/
+        margin: 0; /* sin margen */ 
+        background: #00193c00; /* fondo transparente */
+    }
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        /* forzar a 1 columna de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: 1fr; 
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+
+        /* forzar a 1 columna de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+
+        /* forzar a 1 columna de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+        }
+
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+        
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+            width: 70%;
+        }
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+
+        /* forzar a 2 columnas de cajas */
+        .disposicion_items_contenedor {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(auto, 1fr);
+            width: 70%;
+        }
+    }   
+
+    /* clase contenedor para el posicionamiento y estilo para las cajas dinamicas de las empresas */
+    .caja_contenedora {
+        display: grid; /* disposicion en cuadricula */
+        grid-template-rows: 0.1fr 1fr 0.1fr; /* 3 filas con tamaños limitados: titulo, imagen y boton */
+        width: 90%; /* ancho de las cajas*/
+        height: 90%; /* alto de las cajas */
+        border: 1px solid #d2d2d2; /* borde de las cajas */
+        border-radius: 8px; /* bordes redondeados */
+        color: #ffffff; /* color del texto */    
+        background: #00193c; /* fondo de las cajas */
+        overflow: hidden; /* ocultar cualquier contenido que se desborde */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* sombra para dar profundidad */
+        transition: background 0.3s; /* transición suave para el cambio de fondo */
+        aspect-ratio: 1 / 1; /* relación de aspecto cuadrada */
+        align-self: center; /* centrado vertical */
+        justify-self: center; /* centrado horizontal */
+    }
+
+    /* clase para cambiar el color del fondo al pasar el mouse por la caja contenedora */
+    .caja_contenedora:hover {
+        background: #002949; /* cambio de fondo */
+    }
+
+
+/* TITULO SUBTITULO CAJA */
+
+    /* clase para el subtitulo de la caja */
+    .subtitulo {
+        margin: 0; /* sin margen */
+        font-size: 1vh; /* tamaño de la fuente */
+        font-weight: bold; /* negrita */
+        text-align: center; /* centrado del texto */
+        border-bottom: 3px solid #d2d2d2; /* borde inferior para separar del contenido */
+        display: flex; /* disposicion flexible */
+        align-items: center; /* centrado vertical */
+        justify-content: center; /* centrado horizontal */
+        height: 3rem; /* altura fija para el subtitulo */
+        transition: color 0.3s, transform 0.3s; /* transición suave para el cambio de color y tamaño */
+    }
+
+    /* clase para cambiar el color y agrandar el subtitulo al pasar el raton por arriba */
+    .caja_contenedora:hover .subtitulo {
+        color: #00cccc; /* cambio de color */
+        transform: scale(1.1); /* agrandar el subtitulo */
+    }
+
+        /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+        
+        .subtitulo {
+            font-size: 1vh; /* tamaño de la fuente */
+        }
+    }
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+            
+        .subtitulo {
+            font-size: 1vh; /* tamaño de la fuente */
+        }
+    }
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+            
+        .subtitulo {
+            font-size: 1.2vh; /* tamaño de la fuente */
+        }
+    }
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .subtitulo {
+            font-size: 1vh; /* tamaño de la fuente */
+        }
+    }
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+
+        .subtitulo {
+            font-size: 1vh; /* tamaño de la fuente */
+        }
+    }
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+                
+        .subtitulo {
+            font-size: 1.3vh; /* tamaño de la fuente */
+        }
+    }
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+
+        .subtitulo {
+            font-size: 1.3vh; /* tamaño de la fuente */
+        }
+
+    }
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+           
+        .subtitulo {
+            font-size: 1.3vh; /* tamaño de la fuente */
+        }
+    }
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .subtitulo {
+            font-size: 1.3vh; /* tamaño de la fuente */
+        }
+        
+    }
+
+    /* clase para el contenedor de la imagen */
+    .imagen {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa */
+        display: flex; /* mostrar como flex */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        position: relative; /* posición relativa para posicionamiento interno */
+        overflow: hidden; /* ocultar cualquier parte de la imagen que se salga del contenedor */
+    }
+
+
+    /* clase para la imagen dentro de empresa_1 */
+    .caja_contenedora img {
+        width: 100%;      /* ocupa todo el ancho del contenedor */
+        height: 100%;     /* ocupa todo el alto del contenedor */
+        object-fit: contain; /* mantiene proporción y muestra toda la imagen */
+        max-width: 90%;    /* tamaño máximo opcional */
+        max-height: 90%;   /* tamaño máximo opcional */
+        display: block; /* eliminar espacio debajo de la imagen */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+
+
+    /* clase para el efecto al pasar el mouse sobre la imagen */
+    .caja_contenedora img:hover {
+        transform: scale(1.05); /* aumentar el tamaño de la imagen al pasar el mouse */
+        transition: transform 0.3s ease; /* transición suave para el efecto de zoom */
+    }
+
+
+    /* Personalización de logos */
+    .logo_empresa_1 { width: 80vw; height: 15vh!important; }
+    .caja_contenedora:hover .logo_empresa_1 { transform: scale(1.1); }
+
+    .logo_empresa_2 { width: 95vw; height: 15vh!important; }
+    .caja_contenedora:hover .logo_empresa_2 { transform: scale(1.05); }
+
+    .logo_empresa_3 { width: 95vw; height: 15vh!important; }
+    .caja_contenedora:hover .logo_empresa_3 { transform: scale(1.2); }
+
+    .logo_empresa_4 { width: 15vw!important; height: 15vh!important;}
+    .caja_contenedora:hover .logo_empresa_4 { transform: scale(1.1); }
+
+    .logo_empresa_5 { width: 95vw; height: 15vh!important; }
+    .caja_contenedora:hover .logo_empresa_5 { transform: scale(1.2); }
+
+    .logo_empresa_6 { width: 95vw; height: 15vh!important; }
+    .caja_contenedora:hover .logo_empresa_6 { transform: scale(1.3); }
+
+
+    /* clase para posicionar el boton ver mas*/
+    .boton {
+        height: 50px; /* alto del boton */
+        width: 100%; /* ancho del boton */
+        display: flex; /* disposición flexible */
+        justify-content: center; /* centrado horizontal */
+        align-items: center;  /* centrado vertical */
+        border-top: 2px solid #d2d2d2; /* borde superior para separar del contenido */
+        background: #00193c; /* fondo del boton */
+    }
+
+    /* clase para estilo visuales del boton */
+    .ver_mas {
+        padding: 0.5rem 1.5rem; /* espaciado interno del boton */
+        font-size: 1rem; /* tamaño de fuente del boton */
+        font-weight: 500; /* peso de la fuente del boton */
+        color: #00cccc; /* color del texto del boton */
+        background: none; /* fondo transparente para el boton */
+        border: none; /* sin borde */
+        cursor: pointer; /* cursor de mano para indicar que es clickeable */
+        text-decoration: none; /* sin subrayado para el texto del boton */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para los cambios de color, borde y tamaño */
+    }
+
+    /* clase para el efecto al pasar el raton por arriba */
+    .ver_mas:hover {
+        color: #00ffb9; /* cambio de color del texto */
+        border: 1px solid #00ffb9; /* borde del boton */
+        border-radius: 4px; /* bordes redondeados para el boton */
+        background: #002949; /* fondo del boton */
+        transform: scale(1.1); /* agrandar el boton */
+    }
+
+    /* clase para cambiar el color del fondo al pasar el mouse por la caja contenedora */
+    .caja_contenedora:hover .boton {
+        background: #002949; /* fondo del boton */
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa Disposicion .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

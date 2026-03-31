@@ -1,0 +1,252 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa index .CSS -------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+/* TITULO CONTENEDOR SOMOS */
+
+    /* clase marco para posicionar y estilizar el contenedor */
+   .somos_marco {
+        display: grid; /* posicionamiento en cuadrícula */
+        margin: 5%; /* margen alrededor del contenedor */
+        box-sizing: border-box; /* incluye el padding y el borde en el tamaño total del elemento */
+        border: 2px solid white; /* borde blanco de 2px */
+        border-radius: 1rem; /* bordes redondeados */
+        background: #00000044; /* fondo semitransparente para resaltar el contenido */
+    }
+
+/* TITULO IMAGEN SOMOS */
+
+    /* clase para redimencionar imagen y para definir estilos visuales de la imagen */
+   .somos_imagen {
+        width: 100%; /* anchura completa de la imagen */
+        height: 100%; /* altura completa de la imagen */
+        object-fit: contain; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        filter: grayscale(.5); /* aplica un filtro de escala de grises al 50% */
+        border-top-left-radius: 1rem; /* borde superior izquierdo redondeado */
+        border-top-right-radius: 1rem; /* borde superior derecho redondeado */
+        background: rgba(0, 0, 0, 0); /* fondo para destacar la imagen */
+    }
+
+
+/* TITULO BLOQUE TEXTO SOMOS */
+
+    /* clase contenedora para el texto dentro de la sección "somos" */
+   .somos_texto {
+        display: flex; /* contenedor flexible */
+        flex: 2 1 60%; /* separa en 2 bloques, el texto ocupa el 60% del espacio disponible */
+        flex-direction: column; /* dirección de los elementos en columna */
+        align-items: center; /* alinea los elementos horizontalmente al centro */
+        justify-content: center; /* alinea los elementos verticalmente al centro */
+        padding: 2rem; /* espacio interno alrededor del texto */
+        color: white; /* color del texto */
+        gap: 1rem; /* espacio entre el título y el párrafo */
+        text-align: center; /* alinea el texto al centro */
+    }
+
+
+/* TITULO TITULO SOMOS */
+
+    /* clase estilos para el título dentro del texto "somos" */
+   .somos_titulo {
+        font-size: 1.3rem; /* tamaño de fuente para el título */
+        font-weight: 600; /* peso de fuente para el título */
+        line-height: 1.2; /* altura de línea para el título */
+        text-align: center; /* Centra el título */
+    }
+
+    /* clase para cambiar el color de el texto al pasar el mouse por encima */
+    .somos_titulo:hover {
+        color: #00e6dc; /* color del titulo al pasar el mouse */
+    }
+
+
+/* TITULO PARRAFO SOMOS  */
+
+    /* clase estilos para el párrafo dentro del texto "somos" */
+   .somos_parrafo {
+        font-size: 1rem; /* tamaño de fuente para el párrafo */
+        font-weight: 500; /* peso de fuente para el párrafo */
+        line-height: 1.7; /* altura de línea para el párrafo */
+        margin: 0; /* elimina el margen por defecto */
+        text-align: justify;     /* Justifica el párrafo */
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+        /* marco de somos en pantallas ultra pequeñas de celular */
+        .somos_marco { 
+            margin: 5%; /* espacio de margen */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 1rem;  /* espaciado interior */
+            font-size: 0.9rem;  /* tamaño de fuente */
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+        /* marco de somos en pantallas pequeñas de celular */
+        .somos_marco { 
+            margin: 8%; /* espacio de margen */
+        }
+
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 1.2rem; /* espaciado interior */
+            font-size: 1rem; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+        /* marco de somos en pantallas medianas de celular */
+        .somos_marco { 
+            margin: 4%; /* espacio de margen */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 1.5rem; /* espaciado interior */
+            font-size: 1.1rem; /* tamaño de fuente */
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+        /* marco de somos en pantallas grandes de celular y tabletas pequeñas */
+        .somos_marco { 
+            margin: 5%; /* espacio de margen */
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto {
+            border-top-right-radius: 1rem; /* radio de borde superior derecho */
+            border-bottom-right-radius: 1rem; /* radio de borde inferior derecho */
+            border-top-left-radius: 0; /* radio de borde superior izquierdo */
+            border-bottom-left-radius: 0; /* radio de borde inferior izquierdo */
+            padding: 2rem; /* espaciado interior */
+            font-size: 1.2rem; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+        /* marco de somos en pantallas grandes de tabletas */
+        .somos_marco { 
+            margin: 6%; /* espacio de margen */
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 2.5rem; /* espaciado interior */
+            font-size: 1.2rem; /* tamaño de fuente */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+        /* marco de somos en pantallas estándar de notebook */
+        .somos_marco { 
+            margin: 8%; /* espacio de margen */
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 3rem; /* espaciado interior */
+            font-size: 1.3rem; /* tamaño de fuente */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+        /* marco de somos en pantallas de escritorio moderno */
+        .somos_marco { 
+            margin-left: 10%; /* espacio de margen izquierdo*/
+            margin-right: 10%; /* espacio de margen derecho*/
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 3.5rem; /* espaciado interior */
+            font-size: 1.4rem; /* tamaño de fuente */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+        /* marco de somos en pantallas grandes Full HD */
+        .somos_marco { 
+            margin-left: 15%; /* espacio de margen izquierdo*/
+            margin-right: 15%; /* espacio de margen derecho*/
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 4rem; /* espaciado interior */
+            font-size: 1.5rem; /* tamaño de fuente */
+        }
+    }
+
+    /* pantallas gigantes */
+    @media (min-width: 1921px) {
+        /* marco de somos en pantallas gigantes */
+        .somos_marco { 
+            margin-left: 20%; /* espacio de margen izquierdo*/
+            margin-right: 20%; /* espacio de margen derecho*/
+            grid-template-columns: 1fr 1fr; /* separa las columnas en dos partes iguales */
+        }
+        /* somos imagen para evitar desbordamiento o distorsión de imagen */
+        .somos_imagen {
+            object-fit: cover; /* ajusta la imagen para cubrir el contenedor sin distorsionar su proporción */
+        }
+        /* texto para segundo bloque necesario para aplicar espaciado respecto a la imagen y estilos generales al texto */
+        .somos_texto { 
+            padding: 4.5rem; /* espaciado interior */
+            font-size: 1.6rem; /* tamaño de fuente */
+        }
+    }
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa index .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

@@ -1,0 +1,1676 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- INICIO modificar_producto .CSS ----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO SECCION MODIFICAR PRODUCTOS */
+
+    /* clase contenedora para posicionar la sección de modificar productos */
+    .modificar_producto_seccion {
+        display: flex; /* disposición flexible para centrar el contenido */
+        flex-direction: column; /* organizar los elementos en columna */
+        justify-content: center; /* centrar verticalmente */
+        align-items: center; /* centrar horizontalmente */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        height: 100%; /* altura completa para ocupar todo el espacio disponible */
+    }
+
+
+/* TITULO FILTRAR PRODUCTOS */
+
+    /* clase contenedora para posicionar los filtros de marca */
+    .filtros_marca {
+        display: flex; /* disposición flexible */
+        flex-direction: column; /* organizar los elementos en columna */
+        justify-content: center; /* centrar verticalmente */
+        align-items: center; /* centrar horizontalmente */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        background: #f7fbfb; /* fondo blanco con opacidad */
+        border-radius: 1vh; /* bordes redondeados */
+        box-shadow: 0 1vh 1vh #00193c11; /* sombra para dar profundidad */
+        background: rgba(255, 255, 255, 0); /* fondo blanco con opacidad */
+        gap: 2vh; /* espacio entre los elementos */
+    }
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+        .filtros_marca {
+            width: 80%; /* ancho para pantallas pequeñas */
+            flex-direction: column; /* organizar los elementos en columna para pantallas pequeñas */
+        }        
+
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+        .filtros_marca {
+            width: 80%; /* ancho */
+            flex-direction: column; /* organizar los elementos en columna */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+        .filtros_marca {
+            width: 60%; /* ancho */
+            flex-direction: column; /* organizar los elementos en columna */
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+        .filtros_marca {
+            width: 50%; /* ancho */
+            flex-direction: column; /* organizar los elementos en columna */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+        .filtros_marca {
+            width: 50%; /* ancho */
+            flex-direction: row; /* organizar los elementos en fila */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+        .filtros_marca {
+            width: 95%; /* ancho */
+            flex-direction: row; /* organizar los elementos en fila */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+        .filtros_marca {
+            width: 95%; /* ancho */
+            flex-direction: row; /* organizar los elementos en fila */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+        .filtros_marca {
+            width: 95%; /* ancho */
+            flex-direction: row; /* organizar los elementos en fila */
+        }        
+    }
+    
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+
+        .filtros_marca {
+            width: 95%; /* ancho */
+        }
+        
+    }
+
+    
+/* TITULO FILTRO POR CODIGO */
+
+    /* clase para posicionar el filtro por código */
+    .buscar_codigo {
+        display: flex; /* disposición flexible */
+        flex-direction: row; /* organizar los elementos en fila */
+        justify-content: start; /* alinear los elementos al inicio horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        gap: 1vh; /* espacio entre los elementos */
+    }
+    
+    /* clase para el estilo visual del label del filtro por código */
+    .buscar_codigo_label {
+        font-size: 1.7vh; /* tamaño de fuente */
+        font-weight: 600; /* peso de fuente */
+        color: #ffffff; /* color del texto */
+        white-space: nowrap; /* evitar que el texto se divida en varias líneas */
+    }
+    
+    /* clase para el estilo visual del campo de entrada del filtro por código */
+    .input_codigo {
+        font-size: 1.5vh; /* tamaño de fuente */
+        border: 1.5px solid #00cccc; /* borde con color */
+        border-radius: 6px; /* bordes redondeados */
+        background: #fff; /* color de fondo */
+        color: #000000; /* color del texto */
+        padding: 0.6vh 1.5vh; /* espacio interno para el campo de entrada */
+        transition: border-color 0.2s, box-shadow 0.2s; /* transición suave para el cambio de borde y sombra */
+        outline: none; /* eliminar el contorno predeterminado al enfocar */
+        box-shadow: 0 1px 6px #00cccc22; /* sombra para dar profundidad */
+        width: 25%; /* ancho del campo de entrada */
+        text-align: left; /* alinear el texto a la izquierda */
+    }
+    
+    /* clase para el estilo visual al enfocar el campo de entrada del filtro por código */
+    .input_codigo:focus {
+        border-color: #00193c; /* color del borde al enfocar */
+        box-shadow: 0 0 0 2px #00cccc44; /* sombra para resaltar el campo de entrada al enfocar */
+    }
+    
+    /* clase para el estilo visual del botón de búsqueda por código */
+    .boton_buscar_codigo {
+        background: #00cccc; /* color de fondo */
+        color: #000000; /* color del texto */
+        border: none; /* sin borde */
+        width: auto; /* ancho automático para ajustarse al contenido */
+        justify-self: center; /* centrar horizontalmente dentro de su celda */
+        align-self: center; /* centrar verticalmente dentro de su celda */
+        padding: 0.7vh 1vh; /* espacio interno para el botón */
+        border-radius: 0.5vh; /* bordes redondeados */
+        font-size: 1.4vh; /* tamaño de fuente */
+        font-weight: bold; /* peso de fuente */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: background 0.2s, transform 0.2s; /* transición suave para el cambio de fondo y la transformación */
+    }
+    
+    /* clase para el estilo visual al pasar el mouse sobre el botón de búsqueda por código */
+    .boton_buscar_codigo:hover {
+        background: #0099aa; /* color de fondo */
+        transform: scale(1.05); /* efecto de aumento */
+    }
+    
+    
+/* TITULO FILTRO POR MARCA */
+
+    /* clase para posicionar el filtro por marca */
+    .buscar_marca {
+        display: flex; /* disposición flexible */
+        flex-direction: row; /* organizar los elementos en fila */
+        justify-content: start; /* alinear los elementos al inicio horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        gap: 1vh; /* espacio entre los elementos */
+    }
+    
+    /* clase para el estilo visual de la etiqueta del filtro por marca */
+    .buscar_marca_label {
+        font-size: 1.7vh; /* tamaño de fuente */
+        font-weight: 600; /* peso de fuente */
+        color: rgb(255, 255, 255)193c; /* color del texto */
+    }
+    
+    /* clase para el estilo visual del selector del filtro por marca */
+    .buscar_marca_selector {
+        font-size: 1.5vh; /* tamaño de fuente */
+        border: 1.5px solid #00cccc; /* borde con color */
+        border-radius: 6px; /* bordes redondeados */
+        background: #fff; /* color de fondo */
+        color: #00193c; /* color del texto */
+        padding: 0.6vh 1.5vh; /* espacio interno para el selector */
+        transition: border-color 0.2s, box-shadow 0.2s; /* transición suave para el cambio de borde y sombra */
+        outline: none; /* eliminar el contorno predeterminado al enfocar */
+        box-shadow: 0 1px 6px #00cccc22; /* sombra para dar profundidad */
+        width: 35%; /* ancho del selector */
+    }
+    
+    /* clase para el estilo visual del desplegable de agregar marca */
+    .agregar_marca_desplegable {
+        background: #00cccc27; /* color de fondo */
+    
+    }
+    
+    
+/* TITULO FILTRO POR PRODUCTO */
+    
+    /* clase contenedor del filtro por producto */
+    .buscar_producto_contenedor {
+        display: flex; /* disposición flexible */
+        flex-direction: row; /* organizar los elementos en fila */
+        justify-content: start; /* alinear los elementos al inicio horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        gap: 1vh; /* espacio entre los elementos */
+    }
+    
+    /* clase para la etiqueta del filtro por producto */
+    .buscar_producto_label {
+        font-size: 1.7vh; /* tamaño de fuente */
+        font-weight: 600; /* peso de fuente */
+        color: rgb(255, 255, 255); /* color del texto */
+    }
+    
+    /* clase para el selector del filtro por producto */
+    .buscar_producto_selector {
+        font-size: 1.5vh; /* tamaño de fuente */
+        border: 1.5px solid #00cccc; /* borde con color */
+        border-radius: 6px; /* bordes redondeados */
+        background: #fff; /* color de fondo */
+        color: #00193c; /* color del texto */
+        padding: 0.6vh 1.5vh; /* espacio interno para el selector */
+        transition: border-color 0.2s, box-shadow 0.2s; /* transición suave para el cambio de borde y sombra */
+        outline: none; /* eliminar el contorno predeterminado al enfocar */
+        box-shadow: 0 1px 6px #00cccc22; /* sombra para dar profundidad */
+        width: 35%; /* ancho del selector */
+    }
+    
+    /* clase para el desplegable de agregar producto */
+    .agregar_producto_desplegable {
+        background: #00cccc27; /* color de fondo */
+    }
+    
+
+/* TITULO MODIFICAR PRODUCTO */
+
+    /* clase contenedora general para posicionar los elementos en el viewport */
+   .modificar_producto_contenedor {
+    display: flex; /* disposicion flexible */
+    flex-direction: column; /* organizar los elementos en columna */
+    align-items: center; /* centrar horizontalmente */
+    justify-content: start; /* alinear los elementos al inicio verticalmente */
+    position: relative; /* posición relativa para posicionamiento interno */
+    gap: 2vh; /* espacio entre los elementos del contenedor */
+    width: 95%; /* ancho del contenedor */
+    height: 100%; /* altura del contenedor */
+    padding: 2% 0%; /* espacio interno vertical para el contenedor */
+   }
+
+   /* media query para pantallas grandes */
+   @media (min-width: 1200px) {
+
+    /* clase contenedora general */
+    .modificar_producto_contenedor {
+        flex-direction: row; /* organizar los elementos en fila para pantallas grandes */
+        justify-content: space-around; /* distribuir los elementos con espacio alrededor para pantallas grandes */
+    }
+   }
+
+
+/* TITULO CAJA ULTIMO PRODUCTO AGREGADO */
+
+    /* clase contenedora para posicionar la caja en el viewport */
+    .ultima_caja_agregada {
+        display: flex; /* disposición flexible */
+        flex-direction: column; /* organizar los elementos en columna */
+        justify-content: center; /* centrar verticalmente */
+        align-items: center; /* centrar horizontalmente */
+        aspect-ratio: 1 / 1; /* aspecto cuadrado */
+        width: 80%; /* ancho de la caja*/
+        height: 24vh; /* altura de la caja */
+
+    }
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        .ultima_caja_agregada {
+            align-self: start; /* alinear la caja al inicio del contenedor para pantallas grandes */
+            width: 30%; /* ancho de la caja ajustado para pantallas grandes */
+            height: 30vh; /* altura de la caja ajustada para pantallas grandes */
+        }
+    }
+
+    /* clase para posicionar elementos interiores de la caja */
+    .producto_caja.visible {
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* organizar los elementos en columna */
+        margin: 0; /* elimina el margen predeterminado */
+        padding: 0; /* elimina el padding predeterminado */
+        box-sizing: border-box; /* incluye el padding y el borde en el tamaño total del elemento */
+        border: 0.3vh solid #d2d2d2; /* borde de la caja */
+        border-radius: 0.5vh; /* bordes redondeados de la caja */
+        color: #ffffff; /* color del texto dentro de la caja */
+        background: #00193c; /* color de fondo de la caja */
+        width: 100%; /* ancho de la caja */
+        height: 100%; /* altura de la caja */
+    }
+
+    /* clase para la caja al pasarle el cursor por arriba */
+    .producto_caja.visible:hover {
+        background: #002949; /* color de fondo de la caja al pasar el cursor por arriba */
+    }
+
+
+/* TITULO TITULO CAJA */
+
+    /* clase contenedora para el título de la caja */
+    .producto_titulo_contenedor {
+        margin: 0; /* eliminar márgenes predeterminados */
+        font-weight: bold; /* grosor de fuente del título de la caja */
+        text-align: center; /* alinear el texto del título de la caja al centro */
+        border-bottom: 3px solid #d2d2d2; /* borde inferior para separar el título del contenido de la caja */
+        display: flex; /* disposición flexible para centrar el título */
+        align-items: center; /* centrar verticalmente el título */
+        justify-content: center; /* centrar horizontalmente el título */
+        height: 10vh; /* altura del contenedor del título de la caja */
+        transition: color 0.3s, transform 0.3s; /* transición suave para el cambio de color y el efecto de movimiento */
+        width: 100%; /* ancho del contenedor del título de la caja */
+        position: relative; /* posición relativa para posicionamiento interno */
+    }
+
+    /* clase para el título de la caja */
+    .producto_titulo {
+        margin: 0; /* eliminar márgenes predeterminados */
+        padding: 0 0%; /* espacio interno horizontal para el título de la caja */
+        font-size: 2vh; /* tamaño de fuente del título de la caja */
+        font-weight: bold; /* grosor de fuente del título de la caja */
+    }
+
+
+/* TITULO IMAGEN CAJA */
+
+    /* clase contenedora para el contenedor de la imagen */
+    .producto_imagen_contenedor {
+        display: flex !important; /* disposición flexible para centrar la imagen */
+        justify-content: center !important; /* centrar horizontalmente la imagen */
+        align-items: center !important; /* centrar verticalmente la imagen */
+        width: 100%; /* ancho del contenedor de la imagen */
+        height: 100%; /* altura del contenedor de la imagen */
+        background: #ffffff00; /* fondo transparente para el contenedor de la imagen */
+    }
+
+    /* clase para la imagen de la caja */
+    .producto_imagen {
+        max-width: 100%; /* ancho máximo de la imagen para que no se salga del contenedor */
+        max-height: 15vh; /* altura máxima de la imagen para mantener la proporción y evitar que se salga del contenedor */
+        height: auto; /* altura automática para mantener la proporción de la imagen */
+        display: block; /* mostrar la imagen como bloque para evitar espacios en blanco debajo de la imagen */
+        object-fit: contain; /* ajustar la imagen dentro del contenedor sin recortarla */ 
+        background: #ffffff00; /* fondo transparente para la imagen */
+        border-radius: 4px; /* bordes redondeados para la imagen */
+        transition: transform 0.3s; /* transición suave para el efecto de zoom al pasar el cursor por arriba */ 
+        cursor: pointer; /* cursor puntero para indicar que la imagen es interactiva */
+    }
+
+    /* clase para cuando se pasa el cursor por encima de la imagen */
+    .producto_imagen:hover {
+        transform: scale(1.05); /* aumentar ligeramente el tamaño de la imagen al pasar el cursor por arriba */
+    }
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* responsivo para la imagen */
+        .producto_imagen {
+            max-height: 19vh; /* altura máxima de la imagen ajustada para pantallas grandes */
+        }
+    }
+
+
+    /* clase para el contenedor del botón */
+    .boton_caja {
+        height: 5vh; /* altura fija para el botón */
+        width: 100%; /* ancho completo */
+        position:relative; /* posición relativa para posicionamiento interno */
+        display: flex ;  /* mostrar como flex */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        border-top: 2px solid #d2d2d2; /* borde superior */
+    }
+
+    /* clase para el botón de modificar producto */
+    .boton_modificar_producto {
+        margin: 1vh; /* espacio alrededor del botón */
+        background: #00cccc00; /* fondo transparente para el botón */
+        color: #00cccc; /* color del texto del botón */
+        border-radius: 0.5vh; /* bordes redondeados para el botón */
+        font-size: 2vh; /* tamaño de fuente del botón */
+        font-weight: bold; /* grosor de fuente del botón */
+        padding: 1vh 2vh; /* espacio interno para el botón */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        border: 0.3vh solid #00cccc; /* borde del botón */
+        transition: background 0.2s, transform 0.2s; /* transición suave para el cambio de fondo y la transformación */
+    }
+
+    /* clase para el efecto hover del botón de modificar producto */
+    .boton_modificar_producto:hover {
+        background: #0099aa; /* color de fondo */
+        transform: scale(1.05); /* efecto de aumento */
+    }
+
+
+/* TITULO MODAL modificar PRODUCTO */
+
+
+    /* clase para animacion de entrada*/
+    .modificar_modal {
+        display: none; /* no muestra por defecto */
+        position: fixed; /* posición fija para cubrir toda la pantalla */
+        flex-direction: column; /* organizar los elementos en columna */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        position: relative; /* posición relativa para posicionamiento interno */
+        width: 100%; /* ancho completo para cubrir toda la pantalla */
+        height: 100%; /* altura completa para cubrir toda la pantalla */
+        background: #ffffff00; /* fondo */
+        animation: fadeInModalBg 0.3s; /* animación de aparición del fondo del modal */
+    }
+    
+    /* keyframe para animacion */
+    @keyframes fadeInModalBg {
+      from { background: rgba(0, 25, 60, 0); } /* inicio de la animación con fondo transparente */
+      to   { background: rgba(0, 25, 60, 0.85); } /* fin de la animación con fondo semi-transparente */
+    }
+    
+
+/* TITULO MARCO FORMULARIO modificar PRODUCTOS */
+
+    /* clase modal con fondo blanco para separar elementos interiores */
+    .modificar_modal_contenido {
+        background: #fff; /* fondo blanco para el contenido del modal */
+        margin: 0; /* centrar horizontalmente */
+        padding: 5% 2%; /* espacio interno alrededor del contenido */
+        border-radius: 1vh; /* bordes redondeados */
+        width: 95%; /* ancho máximo del modal */
+        height: 100%; /* altura automática para ajustarse al contenido */
+        gap: 3vh; /* espacio entre los elementos del modal */
+        text-align: center; /* alinear texto al centro */
+        position: relative; /* posición relativa para posicionamiento interno */
+        display: flex; /* disposicion flexible  */             
+        flex-direction: column; /* Columna vertical */
+        align-items: center; /* Centrado horizontal */
+        justify-content: start; /* Arriba */
+        animation: modalPopIn 0.35s cubic-bezier(.68,-0.55,.27,1.55); /* animación de aparición del modal */
+        overflow-y: auto; /* ocultar el desbordamiento para evitar scroll en pantallas grandes */
+        overflow-x: hidden; /* ocultar el desbordamiento horizontal para evitar scroll en pantallas grandes */
+    }
+    
+    /* keyframe para animacion */
+    @keyframes modalPopIn {
+        0%   { transform: scale(0.8) translateY(40px); opacity: 0; }  /* estado inicial de la animación */
+        100% { transform: scale(1) translateY(0); opacity: 1; } /* estado final de la animación */
+    }
+
+    /* media query: responsividad para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* ajusta el tamaño del marco blanco modal en pantallas grandes */
+        .modificar_modal_contenido {
+            margin: 0; /* eliminar margen para pantallas grandes */
+            padding: 2%; /* reducir espacio interno para pantallas grandes */
+            display: grid; /* disposicion en cuadricula */
+            grid-template-rows: 1fr  auto auto auto; /* definir filas con proporciones específicas */
+            grid-template-columns: 1fr 1fr; /* definir dos columnas de tamaño automático */
+            width: 90%; /* ancho del modal ajustado para pantallas grandes */
+            height: 100%; /* altura del modal ajustada para pantallas grandes */
+            column-gap: 2vh; /* espacio entre columnas */
+            align-items: start; /* alinear los elementos al inicio verticalmente */
+        }
+    }
+
+
+/* TITULO BOTON CERRAR MODAL */
+
+    /* clase para estilos visuales y posicionamiento de el botón cerrar modal*/
+    .modificar_modal_cerrar {
+        color: #ff0000; /* color del texto del botón cerrar */
+        position: absolute; /* posición absoluta para colocar el botón en la esquina */
+        top: 1vh; /* posición en la esquina superior derecha junto a right*/ 
+        right: 3vw; /* posición en la esquina superior derecha */
+        font-size: 5vh; /* tamaño de fuente del botón cerrar */
+        font-weight: bold; /* grosor de fuente del botón cerrar */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        z-index: 10; /* nivel de apilamiento para que el botón esté por encima de otros elementos */
+    }
+
+    /* clase para efecto visual al pasar el mouse por arriba */
+    .modificar_modal_cerrar:hover {
+        color: #ff0055; /* color del texto del botón cerrar al pasar el mouse */
+    }
+
+
+/* TITULO MARCA DE PRODUCTO */
+
+    /* clase para posicionamiento y estilo visual del título de la marca del producto */
+    .modal_marca_titulo {
+        font-size: 2.5vh; /* tamaño de fuente del título de la marca del producto */
+        font-weight: bold; /* grosor de fuente del título de la marca del producto */
+        color: #000000; /* color del texto del título de la marca del producto */
+        letter-spacing: 0.5px; /* espaciado entre letras del título de la marca del producto */
+        margin: 0; /* eliminar márgenes predeterminados */
+        justify-self: center; /* centrar el título de la marca horizontalmente dentro de su celda */
+        align-items: center; /* centrar el título de la marca verticalmente dentro de su celda */
+    }
+
+    @media (min-width: 1200px) {
+        .modal_marca_titulo {
+            grid-column: 1 / span 2; /* ocupa las dos columnas(horizontal) */
+            grid-row: 1; /* ocupa la primera fila(vertical) */
+            justify-self: center; /* centrar el título de la marca horizontalmente dentro de su celda */
+            align-self: center; /* centrar el título de la marca verticalmente dentro de su celda */
+        }
+    }
+
+
+/* TITULO CODIGO MODAL */
+
+    /* clase para posicionamiento del texto identificador del codigo */
+    .modificar_modal_codigo {
+        position: relative; /* posición relativa para posicionamiento interno */
+        font-size: 1.5vh; /* tamaño de fuente del código del modal */
+        font-weight: 400; /* grosor de fuente del código del modal */
+        color: #000000; /* color del texto del código del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del código del modal */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+
+/* TITULO LABEL DEL CODIGO */
+
+    /* clase para estilo visual del texto del codigo */
+    .codigo_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta del código del modal */
+        font-weight: bold; /* grosor de fuente de la etiqueta del código del modal */
+        color: #000000; /* color del texto de la etiqueta del código del modal */
+    }
+
+/* TITULO INPUT DEL CODIGO */
+
+    /* clase para posicionamiento y estilo visual del input del codigo */
+    .codigo_modal_modificar_input {
+        font-size: 1.5vh; /* tamaño de fuente del código del modal */
+        font-weight: 500; /* grosor de fuente del código del modal */
+        color: #000000; /* color del texto del código del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del código del modal */
+        padding: 0.5vh; /* espacio interno para el input del código del modal */
+        border: 1px solid #ccc; /* borde para el input del código del modal */
+        border-radius: 4px; /* bordes redondeados para el input del código del modal */
+    }
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* posiciona el codigo en pantallas grandes */
+        .modificar_modal_codigo {
+          grid-column: 2 / 2; /* ocupa la primer fila(horizontal) */
+          grid-row: 2; /* ocupa la primer columna(vertical) */
+          justify-self: center; /* alinear el código a la izquierda dentro de su celda */
+          align-self: center; /* centrar el código verticalmente dentro de su celda */
+          font-size: 2vh; /* tamaño de fuente del código del modal ajustado para pantallas grandes */
+        }
+
+        /* ajusta el tamaño del label */
+        .codigo_label {
+            font-size: 2vh; /* tamaño de fuente de la etiqueta del código del modal ajustado para pantallas grandes */;
+        }
+    }
+    
+
+/* TITULO TITULO MODAL */
+
+    /* clase para posicionamiento y estilo visual del titulo del modal */
+    .modificar_modal_titulo{
+        margin: 0; /* eliminar márgenes predeterminados */
+        padding: 0; /* eliminar espacio interno para el título del modal */
+        gap: 1vh; /* espacio entre el título del modal y otros elementos */
+        position: relative; /* posición relativa para posicionamiento interno */
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar los elementos horizontalmente */
+        justify-content: center; /* centrar los elementos verticalmente */
+        top: 0; /* mantener el título en su posición original */
+        font-size: 2vh; /* tamaño de fuente del título del modal */
+        font-weight: 700; /* grosor de fuente del título del modal */
+        color: #00193c; /* color del texto del título del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del título del modal */
+    }
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* posiciona el título del modal en pantallas grandes */
+        .modificar_modal_titulo { 
+          grid-column: 1; /* ocupa las dos columnas(horizontal) */
+          grid-row: 2 ; /* ocupa la segunda fila(vertical) */
+          justify-self: center;  /* centrar el título horizontalmente dentro de su celda */
+          align-self: end; /* alinear el título al final verticalmente dentro de su celda */
+        }
+    }
+
+
+/* TITULO LABEL DEL TITULO */
+
+    /* clase para estilo visual del texto de la etiqueta del título del modal */
+    .titulo_modificar_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta del título del modal */
+        font-weight: bold; /* grosor de fuente de la etiqueta del título del modal */
+        color: #000000; /* color del texto de la etiqueta del título del modal */
+    }
+    
+
+/* TITULO INPUT DEL TITULO */
+    
+    /* clase para posicionamiento y estilo visual del input del título del modal */
+    .modificar_modal_titulo input[type="text"] {
+        font-size: 3vh; /* tamaño de fuente del título del modal */
+        text-align: center; /* centrar el texto del título del modal */
+        font-weight: 700; /* grosor de fuente del título del modal */
+        color: #00193c; /* color del texto del título del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del título del modal */
+        padding: 0.5vh; /* espacio interno para el input del título del modal */
+        border: 1px solid #ccc; /* borde para el input del título del modal */
+        border-radius: 4px; /* bordes redondeados para el input del título del modal */
+        width: 80%; /* ancho del input del título del modal */
+    }
+
+
+/* TITULO SUBTITULO MODAL */
+
+    /* clase para contenedor del subtítulo del modal */
+    .modificar_modal_subtitulo {
+        position: relative; /* Necesario para el posicionamiento absoluto del botón */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        display: flex; /* disposición flexible */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar horizontalmente */
+        justify-content: center; /* centrar verticalmente */
+        gap: 1vh; /* espacio entre el subtítulo del modal y otros elementos */
+    }
+
+    /* media query: pantallas grandes */
+    @media (min-width: 1200px) {
+                
+        /* posiciona el subtitulo en pantallas grandes */
+        .modificar_modal_subtitulo {
+            grid-column: 1; /* ocupa las dos columnas(horizontal) */
+            grid-row: 3 ; /* ocupa la tercer fila(vertical) */
+            display: flex; /* disposición flexible */
+            flex-direction: column; /* organizar los elementos en columna */
+            align-items: center; /* centrar horizontalmente */
+            justify-content: center; /* centrar verticalmente */
+            gap: 0; /* eliminar el espacio entre el subtítulo del modal */
+        }
+    }
+
+
+/* TITULO LABEL SUBTITULO */
+
+    /* clase para estilo visual del texto de la etiqueta del subtítulo del modal */
+    .subtitulo_modificar_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta del subtítulo del modal */
+        font-weight: 700; /* grosor de fuente de la etiqueta del subtítulo del modal */
+        color: #000000; /* color del texto de la etiqueta del subtítulo del modal */
+    }
+
+
+/* TITULO INPUT SUBTITULO */
+
+    /* clase para estilo visual del input subtítulo del modal */
+    .subtitulo_modal_modificar_input {
+        resize: none; /* evitar que el usuario pueda redimensionar el textarea */
+        font-size: 2vh; /* tamaño de fuente del subtítulo del modal */
+        color: #000; /* color del texto del subtítulo del modal */
+        border: 1px solid #ccc; /* borde para el input del subtítulo del modal */
+        border-radius: 4px; /* bordes redondeados para el input del subtítulo del modal */
+        box-sizing: border-box; /* incluir el padding y border en el ancho y altura */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+        height: 5vh; /* altura fija para el subtítulo del modal */
+        overflow: hidden; /* ocultar el desbordamiento para evitar scroll */
+        padding: 0.5vh; /* espacio interno para el input del subtítulo del modal */
+        margin-bottom: 1vh; /* espacio debajo del input del subtítulo del modal */
+        transition: height 0.2s; /* transición suave para el cambio de altura al escribir */
+        text-align: center; /* centrar el texto del subtítulo del modal */
+    }
+
+
+/* TITULO BOTON MAS Y MENOS SUBTITULO */
+    .subtitulo_modal_modificar_mas {
+        justify-self: center; /* centrar el botón más horizontalmente dentro de su celda */
+        align-items: center; /* centrar el botón más verticalmente dentro de su celda */
+        font-size: 1.5vh; /* tamaño de fuente del botón más del subtítulo del modal */
+        border: 0.3vh solid #00cccc; /* borde del botón más del subtítulo del modal */
+        border-radius: 4px; /* bordes redondeados para el botón más del subtítulo del modal */
+        background: #00cccc; /* color de fondo del botón más del subtítulo del modal */
+        color: #ffffff; /* color del texto del botón más del subtítulo del modal */
+        padding: 0.5vh 1vh; /* espacio interno para el botón más del subtítulo del modal */
+    }
+
+
+
+
+
+
+/* TITULO MODIFICAR IMAGENES CONTENEDOR */
+
+    /* clase para posicionar la imagen en el modal */
+    .modificar_modal_imagen_contenedor {
+        position: relative; /* posición relativa para posicionamiento interno */
+        width: 100%; /* ancho del contenedor de la imagen del modal */
+        display: flex; /* disposición flexible para centrar la imagen */
+        align-items: center; /* centrar verticalmente la imagen */
+        justify-content: center; /* centrar horizontalmente la imagen */
+        flex-direction: column;
+        gap: 1vh;
+        width: 100%; /* ancho del marco de la imagen del modal */
+    }
+
+    /* media query: pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* posiciona la imagen en pantallas grandes */
+        .modificar_modal_imagen_contenedor {
+          grid-column: 1 ; /* ocupa la primera columna(horizontal) */
+          grid-row: 4 ; /* ocupa la cuarta fila(vertical) */
+          justify-self: center; /* alinear la imagen a la izquierda dentro de su celda */
+          align-self: center; /* centrar la imagen verticalmente dentro de su celda */
+          width: 100%; /* ancho de la imagen ajustado para pantallas grandes */
+        }
+    }
+
+/* TITULO IMAGEN ACTIVA */
+
+    .imagen_activa_contenedor {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+    }
+
+    .imagen_activa {
+        width: 100%;
+        height: 100%;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.308);
+        background: #ffffff;
+    }
+    
+    @media (min-width: 1200px) {
+        .imagen_activa {
+            width: 80%;
+            height: 100%;
+        }
+    }
+
+    .imagen {
+        width: 80%;
+        height: 40vh;
+        object-fit: contain;
+    }
+
+    @media (min-width: 1200px) {
+        .imagen {
+            width: 60%;
+        }
+    }
+
+
+/* TITULO CRUD BOTONES IMAGENES */
+
+    .crud_botones_imagenes {
+        display: flex; /* disposición flexible para los botones de CRUD de imágenes */
+        justify-content: space-between; /* distribuir los botones con espacio entre ellos */
+        width: 100%; /* ancho completo para ocupar todo el espacio disponible */
+    }
+
+    @media (min-width: 1200px) {
+        .crud_botones_imagenes {
+            justify-content: space-evenly; /* centrar los botones horizontalmente para pantallas grandes */
+            gap: 30%; /* ajusta el espacio para igualar al del contenedor de la imagen principal */
+        }
+    }
+
+    .agregar_imagen_boton {
+        width: 20%;
+        height: 3vh;
+        background: #218888; /* color de fondo del botón agregar imagen */
+        color: #ffffff; /* color del texto del botón agregar imagen */
+        font-size: 1.5vh; /* tamaño de fuente del botón agregar imagen */
+        border: 0.3vh solid #218888; /* borde del botón agregar imagen */
+        border-radius: 4px; /* bordes redondeados para el botón agregar imagen */
+    }
+
+    .eliminar_imagen_boton {
+        width: 20%;
+        height: 3vh;
+        background: #791919; /* color de fondo del botón agregar imagen */
+        color: #ffffff; /* color del texto del botón agregar imagen */
+        font-size: 1.5vh; /* tamaño de fuente del botón agregar imagen */
+        border: 0.3vh solid #791919; /* borde del botón agregar imagen */
+        border-radius: 4px; /* bordes redondeados para el botón agregar imagen */
+    }
+
+
+/* TITULO CARRUSEL DE IMAGENES */
+
+    .carrusel_imagenes_contenedor {
+        display: flex; /* disposición flexible para mostrar las imágenes en fila */
+        justify-content: space-between;
+        padding-bottom: 1vh; /* espacio debajo del carrusel de imágenes */
+        overflow: hidden; /* ocultar el desbordamiento para evitar scroll en pantallas grandes */
+    }
+
+    
+    .carrusel_imagen {
+        aspect-ratio: 1 / 1; /* aspecto cuadrado para las miniaturas del carrusel */
+        flex-grow: 1; 
+        flex-shrink: 1; 
+        flex-basis: 0;
+        cursor: pointer; /* cursor puntero para indicar que las imágenes del carrusel son interactivas */
+        border-radius: 1vh;
+        overflow: hidden;
+        border: 0.5vh solid transparent;
+        transform: scale(0.80);
+    }
+
+    .carrusel_imagen:hover {
+        border-color: #000000; /* hover en miniaturas */
+    }
+
+    .carrusel_imagen.active {
+        border-color: #d40000; /* miniatura activa */
+    }
+
+    .img {
+        width: 5vh; /* ancho máximo para las imágenes dentro del carrusel */
+        height: 5vh; /* altura automática para mantener la proporción de las imágenes dentro del carrusel */
+        object-fit: cover; /* ajustar la imagen dentro del contenedor sin distorsionarla */
+        
+    }
+
+
+    .carrusel_control.anterior {
+        background: transparent;
+        border: none;
+        font-size: 2.5vh;
+        cursor: pointer;
+        padding: 4px 6px;
+    }
+
+    .carrusel_control.siguiente {
+        background: transparent;
+        border: none;
+        font-size: 2.5vh;
+        cursor: pointer;
+        padding: 4px 6px;
+    }
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* TITULO SEPARADOR RESPONSIVIDAD */
+
+    /* clase para posicionar la descripcion y la tabla en conjunto para responsividad al agrandar el input */
+    .modificar_modal_detalles {
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar horizontalmente */
+        gap: 1vh; /* espacio entre la descripción y el botón "ver más" */
+    }
+
+    /* media query: pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* responsividad para el separador de descripcion y tabla */
+        .modificar_modal_detalles{
+            grid-column: 2 ; /* ocupa la segunda columna(horizontal) */
+            grid-row: 4; /* ocupa la cuarta fila(vertical) */
+            justify-self: center; /* centrar la descripción horizontalmente dentro de su celda */
+            align-self: start; /* centrar la descripción verticalmente dentro de su celda */
+            justify-content: center; /* centrar el contenido dentro del contenedor de la descripción */
+            text-align: center; /* alinear el texto de la descripción a la izquierda */
+        }
+    }
+
+
+/* TITULO DESCRIPCION */
+
+    /* clase contenedora de la descripcion */
+    .modificar_descripcion {
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar horizontalmente */
+        justify-items: center; /* centrar verticalmente */
+        width: 100%; /* ancho de la descripción del modal */
+        padding: 0 5%; /* espacio interno horizontal para la descripción del modal */
+        position: relative; /* posición relativa para posicionamiento interno */
+        gap: 1vh; /* espacio entre los elementos */
+    }
+
+/* TITULO LABEL DE LA DESCRIPCION */
+
+    /* clase para estilos visuales del titulo de la descripción del modal */
+    .descripcion_modificar_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta de la descripción del modal */
+        font-weight: bold; /* grosor de fuente de la etiqueta de la descripción del modal */
+        color: #000000; /* color del texto de la etiqueta de la descripción del modal */
+    }
+
+
+/* TITULO INPUT DE LA DESCRIPCION */
+
+    /* clase para posicionamiento y estilo visual de Descripción del modal */
+    .descripcion_modal_modificar_input {
+        resize: none; /* deshabilitar la capacidad de redimensionar el textarea */
+        font-size: 2vh; /* tamaño de fuente de la descripción del modal */
+        color: #000; /* color del texto de la descripción del modal */
+        border: 1px solid #ccc; /* borde para la descripción del modal */
+        border-radius: 4px; /* bordes redondeados para la descripción del modal */
+        box-sizing: border-box; /* incluir el padding y el borde en el tamaño total del elemento */
+        width: 100%; /* ancho de la descripción del modal */
+        height: 10vh; /* altura de la descripción del modal */
+        padding: 0.5vh; /* espacio interno para la descripción del modal */
+        margin-bottom: 1vh; /* margen inferior para separar */    
+        transition: height 0.2s; /* transición suave para el cambio de altura al expandir la descripción del modal */
+        text-align: center; /* centrar el texto de la descripción del modal */
+        word-break: break-word; /* permitir que las palabras largas se dividan y ajusten al ancho del textarea */
+    }
+
+
+/* TITULO BOTON MAS Y MENOS DESCRIPCION */
+
+    /* clase para estilo visual del checkbox mostrar mas y menos texto */
+    .descripcion_modal_modificar_mas {
+        justify-self: center; /* centrar horizontalmente el botón de mostrar más/menos */
+        align-items: center; /* centrar verticalmente el botón de mostrar más/menos */
+        font-size: 1.5vh; /* tamaño de fuente del botón de mostrar más/menos */
+        border: 0.3vh solid #00cccc; /* borde para el botón de mostrar más/menos */
+        border-radius: 4px; /* bordes redondeados para el botón de mostrar más/menos */
+        background: #00cccc; /* color de fondo para el botón de mostrar más/menos */
+        color: #ffffff; /* color del texto para el botón de mostrar más/menos */
+        padding: 0.5vh 1vh; /* espacio interno para el botón de mostrar más/menos */
+    }
+    
+
+/* TITULO FICHA TECNICA */
+
+    /* clase para posicionar la tabla de la ficha tecnica */
+    .modificar_modal_ficha_tecnica {
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* organizar los elementos en columna */
+        gap: 2vh; /* espacio entre los elementos */
+        padding-top: 5%; /* espacio interno superior para la ficha técnica del modal */
+        color: black; /* color del texto para el checkbox y la etiqueta */
+        font-size: 2vh; /* tamaño de fuente para el checkbox y la etiqueta */
+        font-weight: 500; /* grosor de fuente para el checkbox y la etiqueta */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        position: relative; /* posición relativa para posicionamiento interno */
+        width: 100%; /* ancho de la ficha técnica del modal */
+    }
+
+
+/* TITULO LABEL DE LA FICHA */
+
+    /* clase para estilos visuales del titulo de la ficha técnica */
+    .ficha_tecnica_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta de la ficha técnica del modal */
+        font-weight: 600; /* grosor de fuente de la etiqueta de la ficha técnica del modal */
+        color: #000000; /* color del texto de la etiqueta de la ficha técnica del modal */
+    }
+
+    
+/* TITULO ACTIVAR/DESACTIVAR TABLA */
+
+    /* clase para estilo visual del boton mostrar/ocultar */
+    .modificar_modal_ficha_tecnica input[type="checkbox"] {
+        margin: 0; /* eliminar márgenes predeterminados del checkbox de la ficha técnica del modal */
+        width: 1.5vh; /* ancho del checkbox de la ficha técnica del modal */
+        height: 1.5vh; /* altura del checkbox de la ficha técnica del modal */
+        accent-color: #00cccc; /* color de acento para el checkbox de la ficha técnica del modal */
+    }
+
+
+/* TITULO TABLA FICHA TECNICA */
+
+    /* clase para la tabla */
+    .modificar_ficha_tecnica_tabla {
+        width: 90%; /* ancho de la tabla */
+        border-collapse: collapse; /* colapsar bordes de la tabla para estilo visual*/
+        border-radius: 10px; /* bordes redondeados de la tabla */
+        background: #f4f8fa; /* color de fondo de la tabla */
+        overflow: hidden; /* ocultar cualquier parte de la tabla que se salga del contenedor */
+        box-shadow: 0 2px 12px #00193c22; /* sombra de la tabla */
+        font-size: 2vh; /* tamaño de fuente de la tabla */
+        justify-self: center; /* centrar la tabla horizontalmente dentro de su celda */
+        align-self: center; /* centrar la tabla verticalmente dentro de su celda */
+    }
+
+    /* clase para ajustar el tamaño de las celdas de la tabla */
+    .modificar_ficha_tecnica_tabla th,
+    .modificar_ficha_tecnica_tabla td {
+        padding: 0.7rem 1rem;   /* espacio interno para celdas de la tabla */
+        text-align: left;   /* alinear el texto de las celdas a la izquierda */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .modificar_ficha_tecnica_tabla th {
+        background: #00193c; /* color de fondo para los encabezados de la tabla */
+        color: #fff; /* color del texto para los encabezados de la tabla */
+        font-weight: 600; /* grosor de fuente para los encabezados de la tabla */
+        border-bottom: 2px solid #00cccc; /* borde inferior para los encabezados de la tabla */
+    }
+
+    /* color de fondo para las celdas pares de la tabla */
+    .modificar_ficha_tecnica_tabla tr:nth-child(even) { 
+        background: #e6f7fa; /* color de fondo para filas pares de la tabla */
+    }
+
+    /* color de fondo para las celdas impares de la tabla */
+    .modificar_ficha_tecnica_tabla tr:nth-child(odd) {
+        background: #f4f8fa; /* color de fondo para filas impares de la tabla */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .modificar_ficha_tecnica_tabla td {
+        color: #00193c; /* color del texto para las celdas de la tabla */
+        border-bottom: 1px solid #d2d2d2; /* borde inferior para las celdas de la tabla */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .modificar_ficha_tecnica_tabla tr:last-child td {
+        border-bottom: none; /* eliminar el borde inferior para la última fila de la tabla */
+    }
+
+    /* clase para estilo visual de los input de la tabla */
+    .modificar_ficha_tecnica_tabla input[type="text"] {
+        width: 95%; /* ancho de los input dentro de la tabla */
+        font-size: 1.8vh; /* tamaño de fuente de los input dentro de la tabla */
+        padding: 0.4em 0.6em; /* espacio interno para los input dentro de la tabla */
+        border: 1px solid #b0c4de; /* borde para los input dentro de la tabla */
+        border-radius: 6px; /* bordes redondeados para los input dentro de la tabla */
+        background: #fff; /* color de fondo para los input dentro de la tabla */
+        color: #00193c; /* color del texto para los input dentro de la tabla */
+        box-sizing: border-box; /* incluir el padding y el borde en el tamaño total del input dentro de la tabla */
+    }
+
+    /* media query: pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* posiciona en pantallas grandes */
+        .modificar_modal_ficha_tecnica {
+            grid-column: 2 ; /* ocupa la primera columna(horizontal) */
+            grid-row: 4 / span 2; /* ocupa la sexta fila(vertical) */
+            justify-self: start; /* alinear la fecha de ingreso a la derecha dentro de su celda */
+        }
+
+        /* posiciona en pantallas grandes */
+        .modificar_ficha_tecnica_tabla {
+            font-size: 2vh; /* tamaño de fuente de la tabla ajustado para pantallas grandes */
+        }
+    }
+
+
+/* TITULO BOTON AGREGAR MAS TABLA */
+
+    /* clase contenedor para posicionar el boton */
+    .boton_agregar_fila_contenedor {
+        display: flex; /* mostrar como flex */
+        flex-direction: row; /* organizar los elementos en fila */
+        justify-content: center; /* centrar horizontalmente el botón de agregar fila */
+        align-items: center; /* centrar verticalmente el botón de agregar fila */
+    }
+
+    /* clase para estilo visual del botón de agregar fila */
+    .boton_agregar_fila {
+        background-color: #00cccc; /* color de fondo del botón de agregar fila */
+        color: white; /* color del texto del botón de agregar fila */
+        border: none; /* sin borde para el botón de agregar fila */
+        padding: 0.5vh 1vh; /* espacio interno del botón de agregar fila */
+        font-size: 1.5vh; /* tamaño de fuente del botón de agregar fila */
+        border-radius: 0.5vh; /* bordes redondeados del botón de agregar fila */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón de agregar fila */
+    }
+
+
+
+/* TITULO CREADO EN MODAL*/
+
+    /* clase para dar estilo visual y posicionar la fecha de ingreso */
+    .creadoen_modal_modificar_contenedor {
+        position: relative; /* posición relativa para posicionamiento interno */
+        font-size: 2vh; /* tamaño de fuente de la fecha de ingreso */
+        font-weight: 300; /* grosor de fuente de la fecha de ingreso */
+        color: #000000; /* color del texto de la fecha de ingreso */
+        letter-spacing: 0.5px; /* espaciado entre letras de la fecha de ingreso */
+        align-self: start; /* con flex direction se inverte, alinea el eje horizontal al final */
+        justify-content: start; /* alinea el eje vertical a la izquierda */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+    
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        /* posiciona en pantallas grandes */
+        .creadoen_modal_modificar_contenedor  {
+          grid-column: 1 ; /* ocupa la primera columna(horizontal) */
+          grid-row: 5; /* ocupa la sexta fila(vertical) */
+          justify-self: start; /* alinear la fecha de ingreso a la derecha dentro de su celda */
+        }
+
+    }
+
+
+/* TITULO LABEL CREADO EN */
+
+    /* clase para estilo visual de la etiqueta del código del modal */
+    .codigo_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta del código del modal */
+        font-weight: bold; /* grosor de fuente de la etiqueta del código del modal */
+        color: #000000; /* color del texto de la etiqueta del código del modal */
+    }
+
+
+/* TITULO INPUT CREADO EN */
+
+    /* clase para posicionamiento y estilo visual del input del código */
+    .creadoen_modal_modificar_contenedor input[type="text"] {
+        font-size: 1.5vh; /* tamaño de fuente de la fecha de ingreso */
+        font-weight: 300; /* grosor de fuente de la fecha de ingreso */
+        color: #000000; /* color del texto de la fecha de ingreso */
+        letter-spacing: 0.5px; /* espaciado entre letras de la fecha de ingreso */
+        padding: 0.5vh; /* espacio interno para el input de la fecha de ingreso */
+        border: 1px solid #ccc; /* borde para el input de la fecha de ingreso */
+        border-radius: 4px; /* bordes redondeados para el input de la fecha de ingreso */
+    }
+
+
+/* TITULO BOTONES DEL MODAL */
+
+    /* clase para posicionar interna y externamente los botones en el modal */
+    .modificar_modal_botones {
+        display: flex; /* disposición flexible para los botones del modal */
+        gap: 2vh; /* espacio entre los botones del modal */
+        justify-content: center; /* centrar horizontalmente los botones del modal */
+        align-items: center; /* centrar verticalmente los botones del modal */
+        width: 100%; /* ancho de la sección de botones del modal */
+        margin-top: 2vh; /* margen superior para separar los botones del contenido del modal */
+    }
+
+    @media (min-width: 1200px) {
+
+        /* posiciona los botones en pantallas grandes */
+        .modificar_modal_botones {
+            grid-column: 1 / span 2; /* ocupa las dos columnas(horizontal) */
+            grid-row: 5; /* ocupa la sexta fila(vertical) */
+            justify-self: center; /* centrar los botones horizontalmente dentro de su celda */
+            align-self: end; /* alinear los botones al final verticalmente dentro de su celda */
+        }
+    }
+
+
+/* TITULO BOTON GUARDAR */
+
+    /* clase para dar estilo visual al botón de guardar */
+    .boton_modal_guardar {
+        background-color: #00193c; /* color de fondo del botón de guardar */
+        color: white; /* color del texto del botón de guardar */
+        border: none; /* sin borde para el botón de guardar */
+        padding: 1vh 2vh; /* espacio interno del botón de guardar */
+        font-size: 1.5vh; /* tamaño de fuente del botón de guardar */
+        border-radius: 4px; /* bordes redondeados del botón de guardar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón de guardar */
+        margin-top: 1vh; /* margen superior del botón de guardar */
+    }
+
+    /* estilo hover para el botón de guardar */
+    .boton_modal_guardar:hover {
+        background-color: #003366; /* color de fondo al pasar el mouse sobre el botón de guardar */
+    }
+
+
+/* TITULO BOTON ELIMINAR */
+
+    /* clase para dar estilo visual al botón de limpiar */
+    .boton_modal_eliminar {
+        background-color: #b40000; /* color de fondo del botón de limpiar */
+        color: #ffffff; /* color del texto del botón de limpiar */
+        border: none; /* sin borde para el botón de limpiar */
+        padding: 1vh 2vh; /* espacio interno del botón de limpiar */
+        font-size: 1.5vh; /* tamaño de fuente del botón de limpiar */
+        border-radius: 4px; /* bordes redondeados del botón de limpiar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón de limpiar */
+        margin-top: 1vh; /* margen superior del botón de limpiar */
+    }
+
+    /* estilo hover para el botón de limpiar */
+    .boton_modal_eliminar:hover {
+        background-color: #b0b0b0; /* color de fondo al pasar el mouse sobre el botón de limpiar */
+    }
+
+
+/* TITULO MINIMODAL CONFIRMAR GUARDAR PRODUCTO */
+
+    /* clase para posicionar el minimodal en el viewport */
+    .minimodal_confirmar_guardar_contenedor {
+        display: none; /* oculto por defecto */
+        position: fixed; /* posicion fija */
+        top: 0; /* permite centrar */ 
+        left: 0; /* permite centrar*/
+        width: 100vw; /* ocupa el ancho completo */
+        height: 100vh; /* ocupa el alto completo */
+        background: rgba(0,0,0,0.43); /* fondo semitransparente para el minimodal */
+        align-items: center; /* centra verticalmente */
+        justify-content: center; /* centra horizontalmente */
+        z-index: 9999; /* asegurarse de que el minimodal esté por encima de otros elementos */
+    }
+
+    /* clase para el estilo visual del minimodal */
+    .minimodal_confirmar_guardar_contenido {
+        background: #fff; /* color de fondo del minimodal */
+        padding: 30px 40px; /* espacio interno del minimodal */
+        border-radius: 8px; /* bordes redondeados del minimodal */
+        text-align: center; /* centrar el texto dentro del minimodal */
+        position: relative; /* posición relativa para posicionamiento interno del minimodal */
+        color: #000; /* color del texto dentro del minimodal */
+        min-width: 250px; /* ancho mínimo del minimodal para asegurar legibilidad */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* sombra para darle profundidad al minimodal */
+    }
+
+    /* clase para el botón de cerrar el minimodal */
+    .minimodal_confirmar_guardar_cerrar {
+        position: absolute; /* posicion absoluta para posicionar el boton dentro del padre minimodal */
+        top: 10px;  /* posiciona el boton en la parte superior */
+        right: 20px; /* posiciona el boton en la parte derecha */
+        font-size: 2.2vh; /* tamaño de fuente del botón de cerrar el minimodal */
+        color: #888; /* color del texto del botón de cerrar el minimodal */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón de cerrar el minimodal */
+        transition: color 0.2s; /* transición suave para el cambio de color al pasar el mouse sobre el botón de cerrar el minimodal */
+    }
+
+    /* clase para el botón de cerrar el minimodal al pasar el mouse */
+    .minimodal_confirmar_guardar_cerrar:hover { 
+        color: #000; /* color del texto al pasar el mouse sobre el botón de cerrar el minimodal */
+        transform: scale(1.2); /* aumentar el tamaño del botón de cerrar el minimodal al pasar el mouse */
+    }
+
+
+    /* clase para el parrafo del minimodal */
+    .mensaje_confirmacion_guardar {
+        font-size: 2vh; /* tamaño de fuente del mensaje de confirmación del minimodal */
+        color: #00193c; /* color del texto del mensaje de confirmación del minimodal */
+        margin-bottom: 2vh; /* margen inferior para separar el mensaje de confirmación del minimodal de los botones */
+    }
+
+    /* clase para el boton confirmar */
+    .boton_confirmar_guardar {
+        padding: 2%; /* espacio interno del botón confirmar */
+        margin: 1vh; /* margen alrededor del botón confirmar */
+        font-size: 2vh; /* tamaño de fuente del botón confirmar */
+        font-weight: 500; /* grosor de la fuente del botón confirmar */
+        color: #00cccc; /* color del texto del botón confirmar */
+        background: none; /* fondo transparente del botón confirmar */
+        border: 1px solid #00cccc; /* borde del botón confirmar */
+        border-radius: 4px; /* bordes redondeados del botón confirmar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón confirmar */
+        text-decoration: none; /* sin decoración de texto del botón confirmar */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para el cambio de color, borde y tamaño al pasar el mouse sobre el botón confirmar */
+    }
+
+    /* clase para el botón confirmar al pasar el mouse */
+    .boton_confirmar_guardar:hover {
+        transform: scale(1.05); /* aumentar el tamaño del botón confirmar al pasar el mouse */
+        color: #00ffb9; /* color del texto al pasar el mouse sobre el botón confirmar */
+        border-color: #00ffb9; /* color del borde al pasar el mouse sobre el botón confirmar */
+        background: #002949; /* color de fondo al pasar el mouse sobre el botón confirmar */
+    }
+
+    /* clase para el botón cancelar */
+    .boton_cancelar_guardar {
+        padding: 2%; /* espacio interno del botón cancelar */
+        margin: 1vh; /* margen alrededor del botón cancelar */
+        font-size: 2vh; /* tamaño de fuente del botón cancelar */
+        font-weight: 500; /* grosor de la fuente del botón cancelar */
+        color: #cc0000; /* color del texto del botón cancelar */
+        background: none; /* fondo transparente del botón cancelar */
+        border: 1px solid #cc0000; /* borde del botón cancelar */
+        border-radius: 4px; /* bordes redondeados del botón cancelar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón cancelar */
+        text-decoration: none; /* sin decoración de texto del botón cancelar */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para el cambio de color, borde y tamaño al pasar el mouse sobre el botón cancelar */
+    }
+
+    /* clase para el botón cancelar al pasar el mouse */
+    .boton_cancelar_guardar:hover {
+        transform: scale(1.05); /* aumentar el tamaño del botón cancelar al pasar el mouse */
+        background: #ffeaea; /* color de fondo al pasar el mouse sobre el botón cancelar */
+        color: #a00000; /* color del texto al pasar el mouse sobre el botón cancelar */
+        border-color: #a00000; /* color del borde al pasar el mouse sobre el botón cancelar */
+    }
+
+
+/* TITULO MINIMODAL EXITO GUARDAR PRODUCTO */
+
+    /* clase contenedora para posicionar el minimodal en el viewport */
+    .minimodal_exito_guardar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el estilo visual y posición del contenido del minimodal */
+    .minimodal_exito_guardar_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espacio interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw; /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+    /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para estilo visual del parrafo del minimodal */
+    .minimodal_exito_guardar_contenido p {
+        color: #2e7d32; /* color del texto */
+        font-size: 1.2em; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+    /* clase para posicionamiento y estilo visual del botón de cerrar */
+    .minimodal_exito_guardar_cerrar{
+        position: absolute; /* posición absoluta para colocar el botón en la esquina superior derecha */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5em; /* tamaño de fuente para el botón de cerrar */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el estilo visual al pasar el mouse sobre el botón de cerrar */
+    .minimodal_exito_guardar_cerrar:hover {
+        color: #000; /* color del botón */
+    }
+
+
+/* TITULO MINIMODAL ERROR GUARDAR PRODUCTO */
+
+    /* clase contenedora para posicionar el minimodal en el viewport */
+    .minimodal_error_guardar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el estilo visual y posición del contenido del minimodal */
+    .minimodal_error_guardar_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espaciado interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw; /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+    /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para estilo visual del parrafo del minimodal */
+    .minimodal_error_guardar_contenido p {
+        color: #c62828; /* color del texto */
+        font-size: 1.2em; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+    /* clase para posicionamiento y estilo visual del botón de cerrar */
+    .minimodal_error_guardar_cerrar {
+        position: absolute; /* posiciona el botón de cerrar dentro del modal */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5em; /* tamaño de fuente para el botón de cerrar */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el estilo visual al pasar el mouse sobre el botón de cerrar */
+    .minimodal_error_guardar_cerrar:hover {
+        color: #000; /* color del texto */
+    }
+
+
+
+
+/* TITULO MINIMODAL CONFIRMAR ELIMINAR PRODUCTO */
+
+    /* clase para posicionar el minimodal en el viewport */
+    .minimodal_confirmar_eliminar_contenedor {
+        display: none; /* oculto por defecto */
+        position: fixed; /* posicion fija */
+        top: 0; /* permite centrar */ 
+        left: 0; /* permite centrar*/
+        width: 100vw; /* ocupa el ancho completo */
+        height: 100vh; /* ocupa el alto completo */
+        background: rgba(0,0,0,0.43); /* fondo semitransparente para el minimodal */
+        align-items: center; /* centra verticalmente */
+        justify-content: center; /* centra horizontalmente */
+        z-index: 9999; /* asegurarse de que el minimodal esté por encima de otros elementos */
+    }
+
+    /* clase para el estilo visual del minimodal */
+    .minimodal_confirmar_eliminar_contenido {
+        background: #fff; /* color de fondo del minimodal */
+        padding: 30px 40px; /* espacio interno del minimodal */
+        border-radius: 8px; /* bordes redondeados del minimodal */
+        text-align: center; /* centrar el texto dentro del minimodal */
+        position: relative; /* posición relativa para posicionamiento interno del minimodal */
+        color: #000; /* color del texto dentro del minimodal */
+        min-width: 250px; /* ancho mínimo del minimodal para asegurar legibilidad */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* sombra para darle profundidad al minimodal */
+    }
+
+    /* clase para el botón de cerrar el minimodal */
+    .minimodal_confirmar_eliminar_cerrar {
+        position: absolute; /* posicion absoluta para posicionar el boton dentro del padre minimodal */
+        top: 10px;  /* posiciona el boton en la parte superior */
+        right: 20px; /* posiciona el boton en la parte derecha */
+        font-size: 2.2vh; /* tamaño de fuente del botón de cerrar el minimodal */
+        color: #888; /* color del texto del botón de cerrar el minimodal */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón de cerrar el minimodal */
+        transition: color 0.2s; /* transición suave para el cambio de color al pasar el mouse sobre el botón de cerrar el minimodal */
+    }
+
+    /* clase para el botón de cerrar el minimodal al pasar el mouse */
+    .minimodal_confirmar_eliminar_cerrar:hover { 
+        color: #000; /* color del texto al pasar el mouse sobre el botón de cerrar el minimodal */
+        transform: scale(1.2); /* aumentar el tamaño del botón de cerrar el minimodal al pasar el mouse */
+    }
+
+
+    /* clase para el parrafo del minimodal */
+    .mensaje_confirmacion_eliminar {
+        font-size: 2vh; /* tamaño de fuente del mensaje de confirmación del minimodal */
+        color: #00193c; /* color del texto del mensaje de confirmación del minimodal */
+        margin-bottom: 2vh; /* margen inferior para separar el mensaje de confirmación del minimodal de los botones */
+    }
+
+    /* clase para el boton confirmar */
+    .boton_confirmar_eliminar {
+        padding: 2%; /* espacio interno del botón confirmar */
+        margin: 1vh; /* margen alrededor del botón confirmar */
+        font-size: 2vh; /* tamaño de fuente del botón confirmar */
+        font-weight: 500; /* grosor de la fuente del botón confirmar */
+        color: #00cccc; /* color del texto del botón confirmar */
+        background: none; /* fondo transparente del botón confirmar */
+        border: 1px solid #00cccc; /* borde del botón confirmar */
+        border-radius: 4px; /* bordes redondeados del botón confirmar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón confirmar */
+        text-decoration: none; /* sin decoración de texto del botón confirmar */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para el cambio de color, borde y tamaño al pasar el mouse sobre el botón confirmar */
+    }
+
+    /* clase para el botón confirmar al pasar el mouse */
+    .boton_confirmar_eliminar:hover {
+        transform: scale(1.05); /* aumentar el tamaño del botón confirmar al pasar el mouse */
+        color: #00ffb9; /* color del texto al pasar el mouse sobre el botón confirmar */
+        border-color: #00ffb9; /* color del borde al pasar el mouse sobre el botón confirmar */
+        background: #002949; /* color de fondo al pasar el mouse sobre el botón confirmar */
+    }
+
+    /* clase para el botón cancelar */
+    .boton_cancelar_eliminar {
+        padding: 2%; /* espacio interno del botón cancelar */
+        margin: 1vh; /* margen alrededor del botón cancelar */
+        font-size: 2vh; /* tamaño de fuente del botón cancelar */
+        font-weight: 500; /* grosor de la fuente del botón cancelar */
+        color: #cc0000; /* color del texto del botón cancelar */
+        background: none; /* fondo transparente del botón cancelar */
+        border: 1px solid #cc0000; /* borde del botón cancelar */
+        border-radius: 4px; /* bordes redondeados del botón cancelar */
+        cursor: pointer; /* cursor puntero al pasar sobre el botón cancelar */
+        text-decoration: none; /* sin decoración de texto del botón cancelar */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para el cambio de color, borde y tamaño al pasar el mouse sobre el botón cancelar */
+    }
+
+    /* clase para el botón cancelar al pasar el mouse */
+    .boton_cancelar_eliminar:hover {
+        transform: scale(1.05); /* aumentar el tamaño del botón cancelar al pasar el mouse */
+        background: #ffeaea; /* color de fondo al pasar el mouse sobre el botón cancelar */
+        color: #a00000; /* color del texto al pasar el mouse sobre el botón cancelar */
+        border-color: #a00000; /* color del borde al pasar el mouse sobre el botón cancelar */
+    }
+
+
+/* TITULO MINIMODAL EXITO ELIMINAR PRODUCTO */
+
+    /* clase contenedora para posicionar el minimodal en el viewport */
+    .minimodal_exito_eliminar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el estilo visual y posición del contenido del minimodal */
+    .minimodal_exito_eliminar_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espacio interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw;  /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+    /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para estilo visual del parrafo del minimodal */
+    .minimodal_exito_eliminar_contenido p {
+        color: #2e7d32; /* color del texto */
+        font-size: 1.2em; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+    /* clase para posicionamiento y estilo visual del botón de cerrar */
+    .minimodal_exito_eliminar_cerrar{
+        position: absolute; /* posicion absoluta */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5vh; /* tamaño de fuente para el botón de cerrar */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el estilo visual al pasar el mouse sobre el botón de cerrar */
+    .minimodal_exito_eliminar_cerrar:hover {
+        color: #000; /* color del texto */
+    }
+
+
+/* TITULO MINIMODAL ERROR ELIMINAR PRODUCTO */
+
+    /* clase contenedora para posicionar el minimodal en el viewport */
+    .minimodal_error_eliminar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el estilo visual y posición del contenido del minimodal */
+    .minimodal_error_eliminar_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espacio interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw; /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+    /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para estilo visual del parrafo del minimodal */
+    .minimodal_error_eliminar_contenido p {
+        color: #c62828; /* color del texto */
+        font-size: 1.2vh; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+    /* clase para posicionamiento y estilo visual del botón de cerrar */
+    .minimodal_error_eliminar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5vh; /* tamaño de fuente */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el estilo visual al pasar el mouse sobre el botón de cerrar */
+    .minimodal_error_eliminar_cerrar:hover {
+        color: #000; /* color del texto */
+    }
+
+    
+    
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- FIN modificar_producto .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

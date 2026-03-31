@@ -1,0 +1,129 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa creditos_pie .CSS ------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+/* TITULO CREDITOS DESARROLLADOR*/
+
+    .pie_creditos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        position: relative;
+        z-index: 1;
+        background: #ffffff00;
+        padding: 1%;
+        text-align: center;
+        font-family: 'roboto', Arial, sans-serif;
+        gap: 0.2rem;
+    }
+
+/* TITULO CREADO POR DESARROLLADOR */
+    .titulo {
+        font-size: 1rem;
+        font-weight: 100;
+        color: #ffffff;
+        margin-bottom: 0.2rem;
+    }
+
+/* TITULO PAGINA WEB DESARROLLADOR */
+
+    /* Enlace página web */
+    .enlace_pagina {
+        color: #ffffff;
+        font-family: 'roboto', Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 100;
+        text-decoration: none;
+        margin: 0.15rem 0;
+        transition: color 0.2s, text-decoration 0.2s;
+    }
+    .enlace_pagina:hover,
+    .enlace_pagina:focus {
+        color: #00ffb9;
+        text-decoration: underline;
+    }   
+
+/* TITULO EMAIL DESARROLLADOR*/
+
+    .enlace_email {
+        color: #ffffff;
+        font-family: 'roboto', Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 100;
+        text-decoration: none;
+        margin: 0.15rem 0;
+        transition: color 0.2s, text-decoration 0.2s;
+    }
+    .enlace_email:hover,
+    .enlace_email:focus {
+        color: #00ffb9;
+        text-decoration: underline;
+    }   
+
+/* TITULO TELEFONO DESARROLLADOR */
+
+    .enlace_telefono {
+        color: #ffffff;
+        font-family: 'roboto', Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: 100;
+        text-decoration: none;
+        margin: 0.15rem 0;
+        transition: color 0.2s, text-decoration 0.2s;
+    }
+    .enlace_telefono:hover,
+    .enlace_telefono:focus {
+        color: #00ffb9;
+        text-decoration: underline;
+    }
+
+
+
+    /* media querys para responsividad */
+    @media (min-width: 768px) {
+        /* Hace que el bloque de créditos ocupe toda la fila inferior */
+        .pie_creditos {
+            grid-column: 1 / -1;
+            grid-row: 2;
+            flex-direction: row;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0%;
+        }
+
+        .titulo {
+            margin-bottom: 0;
+            margin-right: 0.5rem;
+        }
+
+        .pie_creditos a {
+            margin: 0 0.3rem;
+        }
+    }
+    
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa creditos_pie .CSS --------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

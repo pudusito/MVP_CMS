@@ -1,0 +1,390 @@
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   -------------------------------------------- INICIO editor_texto .CSS -------------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */
+
+/* TITULO BODY */
+
+	/* estilos base aplicados al documento html y al body del iframe/editor */
+	html, body{
+		margin: 0;                                             /* elimina el margen exterior por defecto del navegador */
+		padding: 0;                                            /* elimina el espacio interior por defecto del navegador */
+		width: 200px;                                          /* fija el ancho total visible del documento */
+		height: 240px;                                         /* fija el alto total visible del documento */
+		overflow: hidden;                                      /* oculta cualquier contenido que sobresalga y evita scroll */
+		background: transparent;                               /* deja el fondo transparente para integrarse con el entorno padre */
+		font-family: "Segoe UI", Arial, sans-serif !important; /* define la fuente base general del editor */
+	}
+
+/* TITULO CONTENEDOR PRINCIPAL EDITOR DE TEXTO */
+
+	/* contenedor principal que agrupa todas las herramientas del editor */
+	.contenedor_principal_editor_texto_whatsapp{
+		width: 200px;                                          /* define el ancho del panel del editor */
+		height: 240px;                                         /* define el alto del panel del editor */
+
+		border: 2px solid #ddd;                              /* agrega un borde gris claro alrededor del panel */
+		padding: 8px;                                          /* crea espacio interior entre borde y contenido */
+		background-color: #ffffff;                           /* establece fondo blanco para el panel */
+		text-align: center;                                    /* centra el contenido de texto dentro del contenedor */
+		box-shadow: 0 4px 6px rgba(0,0,0,.1);                /* aplica una sombra suave para dar profundidad visual */
+		border-radius: 4px;                                    /* redondea ligeramente las esquinas del panel */
+
+		zoom: 0.9;                                             /* reduce visualmente el tamaño total del panel */
+
+		position: relative;                                    /* permite posicionar elementos absolutos internos como tooltips */
+
+		display: flex;                                         /* activa flexbox para ordenar las herramientas */
+		flex-wrap: wrap;                                       /* permite que los elementos pasen a nuevas filas */
+		gap: 1px;                                              /* deja una pequeña separación entre elementos */
+		align-items: center;                                   /* alinea verticalmente los elementos al centro */
+		justify-content: flex-start;                           /* alinea horizontalmente los elementos desde la izquierda */
+		align-content: flex-start;                             /* agrupa todas las filas hacia la parte superior */
+
+		overflow: hidden;                                      /* evita que algún elemento sobresalga visualmente del panel */
+	}
+
+	/* bloque/fila que agrupa controles relacionados dentro del editor */
+	.seccion_editor_texto_whatsapp{
+		display: flex;                                         /* dispone los elementos internos en línea */
+		align-items: center;                                   /* centra verticalmente los controles del bloque */
+		gap: 2px;                                              /* separa un poco los controles entre sí */
+		margin: 1px;                                           /* añade un margen exterior pequeño al bloque */
+		padding: 1px;                                          /* añade un padding interior pequeño al bloque */
+	}
+
+/* TITULO ENCABEZADO DEL EDITOR */
+
+	/* encabezado superior del editor donde aparece el título */
+	.titulo_editor_texto_whatsapp{
+		display: block;                                        /* hace que el bloque ocupe línea completa */
+		width: 100%;                                           /* hace que el encabezado use todo el ancho disponible */
+		text-align: center;                                    /* centra el texto del encabezado */
+		background-color: #ccc;                              /* aplica fondo gris al encabezado */
+		color: #000;                                         /* define color negro para el texto */
+		font-weight: 400;                                      /* deja el texto con peso normal */
+		font-size: 16px;                                       /* establece tamaño de letra del título */
+		line-height: 1.2;                                      /* compacta un poco la altura entre líneas */
+		padding: 12px 8px;                                     /* añade espacio interno arriba/abajo y a los lados */
+		margin: -8px -8px 8px -8px;                            /* expande el encabezado para compensar el padding del contenedor */
+		border-bottom: 1px solid #d6d6d6;                    /* agrega línea inferior separadora */
+	}
+
+	/* ajusta el párrafo interno del título del editor */
+	.titulo_editor_texto_whatsapp p{
+		margin-block: 0;                                       /* elimina márgenes verticales por defecto del párrafo */
+	}
+
+/* TITULO HERRAMIENTAS DE TIPOGRAFÍA */
+
+	/* contenedores base que soportan tooltip absoluto encima del control */
+	.contenedor_selector_fuente_whatsapp,
+	.contenedor_tooltip_tamano_texto_whatsapp,
+	.contenedor_tooltip_transformacion_texto_whatsapp{
+		position: relative;                                    /* define referencia para posicionar el tooltip */
+		display: inline-block;                                 /* hace que el contenedor se ajuste al tamaño de su contenido */
+	}
+
+	/* selector principal de familia tipográfica */
+	#selector_familia_fuente_whatsapp{
+		width: 180px;                                          /* define el ancho del selector de fuentes */
+		height: 35px;                                          /* define el alto del selector de fuentes */
+		border: 1px solid #ccc;                              /* agrega borde gris claro */
+		border-radius: 4px;                                    /* redondea levemente las esquinas */
+		padding: 5px;                                          /* deja espacio interior para el texto */
+		font-size: 14px;                                       /* establece tamaño de letra dentro del select */
+		background-color: #fff;                              /* deja fondo blanco */
+		cursor: pointer;                                       /* muestra cursor de interacción */
+		transition: all 0.2s ease-in-out;                      /* anima suavemente cambios de estado */
+
+		-webkit-appearance: none;                              /* elimina apariencia nativa en navegadores WebKit */
+		-moz-appearance: none;                                 /* elimina apariencia nativa en Firefox */
+		appearance: none;                                      /* elimina apariencia nativa estándar */
+	}
+
+	/* estilo visual cuando el selector recibe foco */
+	#selector_familia_fuente_whatsapp:focus{
+		outline: none;                                         /* elimina el outline por defecto del navegador */
+		border-color: #007bff;                               /* cambia el borde a azul al enfocar */
+		box-shadow: 0 0 5px rgba(0,123,255,.5);              /* agrega resplandor azul indicando foco */
+	}
+
+	/* estilo general de las opciones internas del selector */
+	#selector_familia_fuente_whatsapp option{
+		padding: 8px 10px;                                     /* deja espacio interior en cada opción cuando el navegador lo soporta */
+		line-height: 1.5;                                      /* mejora la altura de línea del texto */
+		cursor: pointer;                                       /* muestra cursor interactivo sobre cada opción */
+		font-size: 14px;                                       /* define tamaño de texto de las opciones */
+		font-family: inherit;                                  /* hace que la opción herede la fuente general */
+	}
+
+	/* estilo de la opción actualmente seleccionada */
+	#selector_familia_fuente_whatsapp option:checked{
+		background-color: #ccc;                              /* aplica fondo gris a la opción seleccionada */
+		color: #fff;                                         /* aplica texto blanco a la opción seleccionada */
+	}
+
+	/* estilos base para tooltips del bloque de tipografía */
+	.tooltip_selector_fuente_whatsapp,
+	.tooltip_tamano_letra_whatsapp,
+	.tooltip_transformacion_texto_whatsapp{
+		visibility: hidden;                                    /* mantiene oculto el tooltip inicialmente */
+		position: absolute;                                    /* permite ubicarlo libremente sobre el control */
+		bottom: 120%;                                          /* lo posiciona por encima del elemento */
+		left: 50%;                                             /* lo centra horizontalmente respecto del contenedor */
+		transform: translateX(-50%);                           /* corrige el centrado exacto */
+		background-color: #000;                              /* usa fondo negro para el tooltip */
+		color: #fff;                                         /* usa texto blanco dentro del tooltip */
+		padding: 5px;                                          /* agrega espacio interior al tooltip */
+		border-radius: 5px;                                    /* redondea las esquinas del tooltip */
+		opacity: 0;                                            /* lo deja invisible a nivel visual */
+		transition: opacity 0.3s ease-in-out;                  /* permite aparición suave al hacer hover */
+		font-size: 12px;                                       /* define tamaño pequeño del texto del tooltip */
+	}
+
+	/* hace visible el tooltip correspondiente al pasar el mouse */
+	.contenedor_selector_fuente_whatsapp:hover .tooltip_selector_fuente_whatsapp,
+	.contenedor_tooltip_tamano_texto_whatsapp:hover .tooltip_tamano_letra_whatsapp,
+	.contenedor_tooltip_transformacion_texto_whatsapp:hover .tooltip_transformacion_texto_whatsapp{
+		visibility: visible;                                   /* permite que el tooltip se vea */
+		opacity: 1;                                            /* lo vuelve completamente visible */
+	}
+
+	/* contenedores visuales para el control de tamaño y el selector de transformación */
+	.contenedor_tamano_texto_whatsapp,
+	.contenedor_transformacion_texto_whatsapp{
+		position: relative;                                    /* sirve de referencia para elementos internos */
+		display: flex;                                         /* organiza los hijos en línea */
+		align-items: center;                                   /* centra verticalmente su contenido */
+		padding: 2px;                                          /* da un pequeño espacio interior */
+		border: 2px solid #ddd;                              /* agrega borde gris para agrupar visualmente */
+	}
+
+	/* input numérico que controla el tamaño de letra */
+	.input_tamano_texto_whatsapp{
+		padding: 5px;                                          /* deja espacio interior al número */
+		font-size: 14px;                                       /* define tamaño del texto del input */
+		width: 50px;                                           /* fija un ancho compacto */
+		text-align: center;                                    /* centra el número dentro del input */
+		border: 1px solid #ccc;                              /* agrega borde gris claro */
+		border-radius: 4px;                                    /* redondea las esquinas del campo */
+		background-color: #fff;                              /* deja fondo blanco */
+		transition: all 0.2s ease-in-out;                      /* suaviza los cambios de estilo */
+	}
+
+	/* estilo al enfocar el input del tamaño */
+	.input_tamano_texto_whatsapp:focus{
+		outline: none;                                         /* elimina outline por defecto */
+		border-color: #007bff;                               /* pinta el borde azul al enfocar */
+		box-shadow: 0 0 5px rgba(0,123,255,.5);              /* agrega brillo azul indicando foco */
+	}
+
+	/* selector que transforma el texto a normal, mayúsculas, minúsculas o capitalizado */
+	.selector_transformacion_texto_whatsapp{
+		padding: 5px;                                          /* deja espacio interno al texto del select */
+		font-size: 12px;                                       /* usa tamaño de letra más compacto */
+		width: 70px;                                           /* define ancho fijo del selector */
+		border: 1px solid #ccc;                              /* agrega borde gris claro */
+		border-radius: 4px;                                    /* redondea ligeramente las esquinas */
+		background-color: #fff;                              /* deja fondo blanco */
+		transition: all 0.2s ease-in-out;                      /* anima suavemente cambios de estado */
+	}
+
+/* TITULO ACCIONES DE CONTENIDO */
+
+	/* contenedores que agrupan cada botón o grupo de acciones del editor */
+	.contenedor_agregar_fuente_whatsapp,
+	.contenedor_crear_hipervinculo_whatsapp,
+	.contenedor_boton_negrita_whatsapp,
+	.contenedor_boton_cursiva_whatsapp,
+	.contenedor_boton_subrayado_whatsapp,
+	.contenedor_alinear_texto_izquierda_whatsapp,
+	.contenedor_centrar_texto_whatsapp,
+	.contenedor_alinear_texto_derecha_whatsapp,
+	.contenedor_justificar_texto_whatsapp,
+	.contenedor_vinetas_texto_whatsapp{
+		position: relative;                                    /* sirve de base para tooltips absolutos */
+		display: flex;                                         /* alinea el contenido del contenedor */
+		align-items: center;                                   /* centra verticalmente el botón interno */
+		padding: 2px;                                          /* da espacio interior al grupo */
+		border: 2px solid #ddd;                              /* agrega borde gris para separar visualmente la acción */
+	}
+
+	/* botones base del editor de texto */
+	.boton_agregar_fuente_whatsapp,
+	.boton_hipervinculo_whatsapp,
+	.boton_negrita_whatsapp,
+	.boton_cursiva_whatsapp,
+	.boton_subrayado_whatsapp,
+	.boton_alinear_izquierda_whatsapp,
+	.boton_alinear_centro_whatsapp,
+	.boton_alinear_derecha_whatsapp,
+	.boton_alinear_justificado_whatsapp{
+		background: transparent;                               /* elimina fondo del botón */
+		border: none;                                          /* elimina borde nativo del botón */
+		cursor: pointer;                                       /* muestra cursor interactivo */
+		padding: 0;                                            /* elimina padding extra del botón */
+		display: flex;                                         /* usa flex para centrar el icono */
+		align-items: center;                                   /* centra verticalmente el icono */
+		justify-content: center;                               /* centra horizontalmente el icono */
+	}
+
+	/* botón específico de viñetas con padding propio */
+	.boton_vinetas_whatsapp{
+		background: transparent;                               /* elimina fondo del botón */
+		border: none;                                          /* elimina borde del botón */
+		cursor: pointer;                                       /* muestra cursor interactivo */
+		padding: 5px;                                          /* aumenta el área clickeable del botón */
+		display: flex;                                         /* usa flex para ordenar contenido */
+		align-items: center;                                   /* centra verticalmente el icono */
+		justify-content: center;                               /* centra horizontalmente el icono */
+		transition: background 0.2s;                           /* deja lista una transición sobre el fondo */
+	}
+
+	/* tamaño uniforme de los iconos usados dentro de los botones */
+	.boton_agregar_fuente_whatsapp img,
+	.boton_hipervinculo_whatsapp img,
+	.boton_negrita_whatsapp img,
+	.boton_cursiva_whatsapp img,
+	.boton_subrayado_whatsapp img,
+	.boton_alinear_izquierda_whatsapp img,
+	.boton_alinear_centro_whatsapp img,
+	.boton_alinear_derecha_whatsapp img,
+	.boton_alinear_justificado_whatsapp img,
+	.boton_vinetas_whatsapp img{
+		width: 15px;                                           /* fija ancho del icono */
+		height: 15px;                                          /* fija alto del icono */
+	}
+
+	/* estilos base de todos los tooltips de acciones */
+	.tooltip_agregar_fuente_whatsapp,
+	.tooltip_agregar_hipervinculo_whatsapp,
+	.tooltip_negrita_whatsapp,
+	.tooltip_cursiva_whatsapp,
+	.tooltip_subrayado_whatsapp,
+	.tooltip_alinear_izquierda_whatsapp,
+	.tooltip_alinear_centro_whatsapp,
+	.tooltip_alinear_derecha_whatsapp,
+	.tooltip_alinear_justificado_whatsapp,
+	.tooltip_vinetas_whatsapp{
+		visibility: hidden;                                    /* deja oculto el tooltip inicialmente */
+		position: absolute;                                    /* permite ubicar el tooltip sobre el botón */
+		bottom: 120%;                                          /* lo coloca encima del botón */
+		left: 50%;                                             /* lo centra horizontalmente */
+		transform: translateX(-50%);                           /* ajusta el centrado exacto */
+		background-color: #000;                              /* asigna fondo negro al tooltip */
+		color: #fff;                                         /* asigna texto blanco al tooltip */
+		padding: 5px;                                          /* deja espacio interior */
+		border-radius: 5px;                                    /* redondea sus esquinas */
+		opacity: 0;                                            /* lo hace invisible inicialmente */
+		transition: opacity 0.3s ease-in-out;                  /* suaviza la aparición/desaparición */
+		font-size: 12px;                                       /* define tamaño pequeño del texto */
+	}
+
+	/* muestra cada tooltip al pasar el mouse sobre su botón correspondiente */
+	.boton_agregar_fuente_whatsapp:hover .tooltip_agregar_fuente_whatsapp,
+	.boton_hipervinculo_whatsapp:hover .tooltip_agregar_hipervinculo_whatsapp,
+	.boton_negrita_whatsapp:hover .tooltip_negrita_whatsapp,
+	.boton_cursiva_whatsapp:hover .tooltip_cursiva_whatsapp,
+	.boton_subrayado_whatsapp:hover .tooltip_subrayado_whatsapp,
+	.boton_alinear_izquierda_whatsapp:hover .tooltip_alinear_izquierda_whatsapp,
+	.boton_alinear_centro_whatsapp:hover .tooltip_alinear_centro_whatsapp,
+	.boton_alinear_derecha_whatsapp:hover .tooltip_alinear_derecha_whatsapp,
+	.boton_alinear_justificado_whatsapp:hover .tooltip_alinear_justificado_whatsapp,
+	.boton_vinetas_whatsapp:hover .tooltip_vinetas_whatsapp{
+		visibility: visible;                                   /* muestra el tooltip */
+		opacity: 1;                                            /* lo hace visible completamente */
+	}
+
+	/* selector que define el tipo de viñeta a usar */
+	#selector_tipo_vineta_whatsapp{
+		margin-left: 5px;                                      /* separa el selector del botón de viñeta */
+		border: 1px solid #ccc;                              /* agrega borde gris claro */
+		border-radius: 3px;                                    /* redondea ligeramente las esquinas */
+		padding: 3px;                                          /* deja espacio interior compacto */
+		font-size: 12px;                                       /* define tamaño de texto pequeño */
+	}
+
+/* TITULO CONTROL DE ESTADO DEL EDITOR */
+
+	/* contenedor del interruptor para habilitar/deshabilitar el editor */
+	.contenedor_toggle_editor_texto_whatsapp{
+		position: relative;                                    /* sirve de referencia para el tooltip */
+		display: flex;                                         /* organiza sus hijos en línea */
+		align-items: center;                                   /* centra verticalmente el contenido */
+	}
+
+	/* checkbox real oculto del toggle */
+	.input_toggle_editor_texto_whatsapp{
+		display: none;                                         /* lo oculta para usar un label estilizado */
+	}
+
+	/* parte visible del switch con forma de píldora */
+	.etiqueta_toggle_editor_texto_whatsapp{
+		display: inline-block;                                 /* permite controlar dimensiones del label */
+		width: 40px;                                           /* define ancho del switch */
+		height: 20px;                                          /* define alto del switch */
+		background-color: #ccc;                              /* color gris cuando está apagado */
+		border-radius: 20px;                                   /* redondea completamente la cápsula */
+		position: relative;                                    /* referencia para el círculo interno */
+		cursor: pointer;                                       /* muestra cursor clickeable */
+		transition: background-color 0.3s ease;                /* suaviza el cambio de color del fondo */
+	}
+
+	/* círculo interno que se desplaza dentro del toggle */
+	.etiqueta_toggle_editor_texto_whatsapp::before{
+		content: "";                                           /* crea pseudo-elemento vacío */
+		position: absolute;                                    /* lo posiciona dentro del switch */
+		width: 16px;                                           /* define ancho del círculo */
+		height: 16px;                                          /* define alto del círculo */
+		background-color: #fff;                              /* le da color blanco al círculo */
+		border-radius: 50%;                                    /* lo convierte en círculo perfecto */
+		top: 2px;                                              /* separa ligeramente desde arriba */
+		left: 2px;                                             /* separa ligeramente desde la izquierda */
+		transition: transform 0.3s ease;                       /* suaviza el movimiento horizontal */
+	}
+
+	/* color del switch cuando el checkbox está activo */
+	.input_toggle_editor_texto_whatsapp:checked 
+	+ .etiqueta_toggle_editor_texto_whatsapp{
+		background-color: #4caf50;                           /* pinta el fondo verde al activarse */
+	}
+
+	/* movimiento del círculo al activar el switch */
+	.input_toggle_editor_texto_whatsapp:checked + 
+	.etiqueta_toggle_editor_texto_whatsapp::before{
+		transform: translateX(20px);                           /* desplaza el círculo hacia la derecha */
+	}
+	
+	/* tooltip informativo del toggle */
+	.tooltip_toggle_editor_texto_whatsapp{
+		visibility: hidden;                                    /* lo mantiene oculto inicialmente */
+		width: 80px;                                           /* define ancho del tooltip */
+		background-color: #333;                              /* aplica fondo gris oscuro */
+		color: #fff;                                         /* aplica texto blanco */
+		text-align: center;                                    /* centra el texto dentro del tooltip */
+		border-radius: 4px;                                    /* redondea sus esquinas */
+		padding: 5px;                                          /* deja espacio interior */
+		position: absolute;                                    /* permite ubicarlo respecto al contenedor */
+		z-index: 1;                                            /* lo pone por encima de otros elementos */
+		bottom: 125%;                                          /* lo posiciona arriba del switch */
+		left: 50%;                                             /* lo centra horizontalmente */
+		transform: translateX(-50%);                           /* corrige el centrado exacto */
+		opacity: 0;                                            /* lo deja invisible visualmente */
+		transition: opacity 0.3s ease;                         /* suaviza la aparición */
+	}
+
+	/* muestra el tooltip del toggle al pasar el mouse sobre el label */
+	.etiqueta_toggle_editor_texto_whatsapp:hover 
+	.tooltip_toggle_editor_texto_whatsapp{
+		visibility: visible;                                   /* hace visible el tooltip */
+		opacity: 1;                                            /* lo muestra con opacidad completa */
+	}
+
+/* TITULO CARGA DE JAVASCRIPT */
+
+	/* Sin código */
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   --------------------------------------------- FIN editor_texto .CSS ---------------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */

@@ -1,0 +1,88 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+	------------------------------------- INICIO ITred Spa redes_sociales .CSS ---------------------------------
+	------------------------------------------------------------------------------------------------------------ */
+
+/* TITULO REDES SOCIALES */
+
+	/* Contenedor que guarda todos los botones flotantes de las redes sociales */
+	.botones_sociales {
+		display: flex;           /* activa el modelo flexbox para ordenar los botones facilmente */
+		position: fixed;         /* hace que el contenedor quede fijo en la pantalla aunque se haga scroll */
+		flex-direction: column;  /* coloca los botones uno debajo del otro en forma vertical */
+		right: 1vh; /* posiciona a la derecha con un pequeño espacio */
+		align-items: center;     /* centra los botones horizontalmente dentro del contenedor */
+		justify-content: center; /* centra los botones verticalmente dentro del contenedor */	
+		height: 100%; 		  /* hace que el contenedor ocupe toda la altura de la pantalla para facilitar el centrado vertical */
+		gap: 2vh;               /* deja un espacio de 14 pixeles entre cada boton */
+		z-index: 9;              /* hace que este por encima de otros elementos en la pagina */
+	}
+
+	/* Estilo general para cada boton individual */
+	.boton_social {
+		width: 40px;                                                   /* ancho del boton de 40 pixeles */
+		height: 40px;                                                  /* alto del boton de 40 pixeles */
+		background: #ffffff00;                                         /* fondo blanco */
+		border-radius: 50%;                                            /* redondea los bordes hasta formar un circulo perfecto */
+		border: 0.3vh solid #00cccc;                                 /* le agrega un borde gris claro de 1 pixel alrededor */
+		box-shadow: 0 2px 8px rgba(0,0,0,0.10);                      /* crea una pequeña sombra alrededor del boton con efecto suave */
+		cursor: pointer;                                               /* cambia el cursor a una mano cuando se pasa por encima */
+		transition: background 0.2s, transform 0.2s, box-shadow 0.2s;  /* hace una animacion suave cuando cambia el color, el tamaño o la sombra */
+		display: flex;                                                 /* permite centrar los iconos dentro del boton */
+		justify-content: center;                                       /* centra el icono horizontalmente al centro del boton */
+		align-items: center;                                           /* centra el icono verticalmente al centro del boton */
+	}
+	
+	/* La imagen dentro del boton */
+	.boton_social img{
+		max-height:65%;  /* Limita la altura maxima a la del boton */
+		max-width:65%;   /* Limita el ancho maximo al del boton */
+	}
+
+	/* Ajustes específicos para tablets en orientación horizontal y pantallas pequeñas de laptop (1025-1280PX)*/
+	@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+		/* Reducir tamaño de botones en tablets grandes */
+		.boton_social {
+			width: 40px;   /* ancho del boton de 40 pixeles */
+			height: 40px;  /* alto del boton de 40 pixeles */
+		}
+	}
+
+	/* Estilos definitivos para pantallas de escritorio y laptops grandes (1281PX+) */
+	@media only screen and (min-width: 1281px) {
+			/* Reducir tamaño de botones en escritorio */
+			.boton_social {
+				width: 40px;   /* ancho del boton de 40 pixeles */
+				height: 40px;  /* alto del boton de 40 pixeles */
+		}
+	}
+
+	/* Estilo cuando se pasa el mouse por encima del boton */
+	.boton_social:hover {
+		background: #b6b6b6;                      /* cambia el color de fondo a un gris mas oscuro al pasar el mouse */
+		transform: translateY(-6px) scale(1.08);  /* mueve el boton un poco hacia arriba y lo agranda un poco para dar efecto de elevacion */
+		box-shadow: 0 8px 24px rgba(0,0,0,0.18);  /* aumenta la sombra para que parezca que el boton se levanta mas */
+	}
+
+/* -------------------------------------------------------------------------------------------------------------
+	-------------------------------------- FIN ITred Spa redes_sociales .CSS -----------------------------------
+	------------------------------------------------------------------------------------------------------------ */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

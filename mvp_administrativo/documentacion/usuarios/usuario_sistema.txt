@@ -1,0 +1,4 @@
+usuario_basico , usuario_basico
+usuario , usuario
+administrador , administrador
+super_administrador , super_administrador

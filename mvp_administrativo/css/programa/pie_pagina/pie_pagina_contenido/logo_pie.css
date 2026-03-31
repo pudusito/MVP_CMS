@@ -1,0 +1,116 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa logo_pie .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+    /* TITULO LOGO */
+
+        /* clase para posicionar y redimencionar la imagen */
+        .pie_logo {
+            display: block;
+            margin: auto; /* centra la imagen horizontalmente */
+            height: 7rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+            object-fit: contain; /* ajuste de la imagen dentro del contenedor */
+        }
+
+        
+      /* iPhone 12/13/14 */
+      @media (max-width: 390px) {
+        .pie_logo {
+            height: 5rem; /* tamaño eje Y */
+            width: 10rem; /* tamaño eje X */
+        }
+ 
+      }
+
+      /* Android (Samsung S20+/Pixel) */
+      @media (min-width: 391px) and (max-width: 412px) {
+        .pie_logo {
+            height: 5.5rem; /* tamaño eje Y */
+            width: 11rem; /* tamaño eje X */
+        }
+      }
+
+      /* iPad Mini/Air */
+      @media (min-width: 413px) and (max-width: 768px) {
+        .pie_logo {
+            height: 6rem; /* tamaño eje Y */
+            width: 12rem; /* tamaño eje X */
+        }
+      }
+
+      /* Android Tablet estándar */
+      @media (min-width: 769px) and (max-width: 800px) {
+        .pie_logo {
+            height: 6.5rem; /* tamaño eje Y */
+            width: 13rem; /* tamaño eje X */
+        }
+      }
+
+      /* iPad Pro 12.9" */
+      @media (min-width: 801px) and (max-width: 1024px) {
+        .pie_logo {
+            height: 7rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+        }
+      }
+
+      /* Notebook estándar */
+      @media (min-width: 1025px) and (max-width: 1366px) {
+        .pie_logo {
+            height: 8rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+        }
+      }
+
+      /* Escritorio moderno */
+      @media (min-width: 1367px) and (max-width: 1536px) {
+        .pie_logo {
+            height: 10rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+        }
+      }
+
+      /* Pantalla grande Full HD */
+      @media (min-width: 1537px) and (max-width: 1920px) {
+        .pie_logo {
+            height: 10rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+        }
+      }
+
+      /* Pantallas gigantes */
+      @media (min-width: 1921px) {
+        .pie_logo {
+            height: 7rem; /* tamaño eje Y */
+            width: 14rem; /* tamaño eje X */
+        }
+      }
+
+    
+    
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa logo_pie .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

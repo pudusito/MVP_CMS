@@ -1,0 +1,109 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa carrusel .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO CARRUSEL */
+
+    /* clase para contenedor de posicionamiento de los elementos interiores de la pagina */
+    .carrusel {
+        height: 100%; /* tamaño del eje Y */
+        width: 100%; /* tamaño del eje X */
+        position: relative; /* posicion relativa al contenedor padre */
+        margin: 0; /* sin margen */
+        padding: 0; /* sin espaciado interior */
+        box-sizing: border-box; /* Incluye padding/border en el ancho */
+    }
+
+
+/* TITULO BOTONES */
+
+    /* clase para contenedor de posicionamiento de los botones del carrusel */
+    .botones {
+        display: flex; /* posicionamiento flexible */
+        justify-content: space-between; /* centrar contenido */
+        align-items: center; /* alinear contenido al centro */
+        position: absolute; /* posicion absoluta */
+        width: 99%; /* tamaño del eje X */
+        top: 50%; /* posicion desde arriba */
+        transform: translateY(-50%); /* centrar verticalmente */
+        z-index: 2; /* indice z para posicion en capas */
+    }
+
+    /* clase darle estilo a los botones del carrusel */
+    .carrusel_prev, .carrusel_next {
+        background: rgba(255, 255, 255, 0); /* color de fondo blanco */
+        color: #000000; /* color del texto */
+        border: none; /* sin borde */
+        font-size: 2rem; /* tamaño del texto */
+        cursor: pointer; /* cursor puntero */
+        border-radius: 50%;  /* bordes redondeados */
+        left: 10px; /* mover izquierda */
+        right: 10px; /* mover derecha */
+    }
+
+    /* clase para darle estilo al pasar el mouse por encima */
+    .carrusel_prev:hover, .carrusel_next:hover {
+        color: #00e6dc; /* color de fondo azul celeste */
+        scale: 1.5; /* agrandar el boton al pasar el mouse por encima */
+    }
+
+
+/* TITULO PAGINADOR */
+
+    /* clase para contenedor de imagen */
+    .carrusel_paginador {
+        display: flex; /* posicionamiento flexible */
+        position: relative; /* posicion absoluta */
+        justify-content: center; /* centrar contenido */
+        align-items: center; /* alinear contenido al centro */
+        bottom: 1rem; /* posicion desde abajo */
+        gap: 10px; /* espacio entre elementos */
+        z-index: 3; /* indice z para posicion en capas */
+    }
+
+    /* clase para darle estilo a los puntos del paginador */
+    .paginador_dot {
+        width: 2rem; /* tamaño del eje x */
+        height: 0.1rem; /* tamaño del eje y */
+        background: rgba(0, 0, 0, 0.467); /* color de fondo blanco con transparencia */
+        display: inline-block; /* mostrar como elemento en linea */
+        cursor: pointer; /* cursor puntero */
+        transition: background 0.2s, transform 0.2s; /* transicion suave para efectos de hover */
+        border: 0.1rem solid #ffffff00; /* borde blanco */
+        border-radius: 0.1rem; /* bordes redondeados */
+    }
+
+    /* clase para darle estilo al punto activo del paginador */
+    .paginador_dot.active {
+        background: #000000; /* color de fondo blanco */
+        transform: scale(1.1, 1.0); /* agrandar el punto horizontal - vertical*/
+    }
+    
+    
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa carrusel .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

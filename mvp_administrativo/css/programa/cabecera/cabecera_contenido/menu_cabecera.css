@@ -1,0 +1,436 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa menu_cabecera .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO NAVEGACION MENU PC*/
+
+    /* clase para posicionar el menu de navegacion */
+    .navegacion {
+        display: none; /* oculto por defecto en dispositivos móviles */
+        flex-direction: row; /* disposición en fila */
+        width: 100%;  /* ancho maximo  */
+        position: relative; /* posicion relativa al padre */
+        background: transparent; /* fondo transparente */
+    } 
+
+    /* media query: muestra el menu en pantallas grandes */
+    @media (min-width: 767px) and (max-width: 1799px) {
+        .navegacion {
+            display: flex; /* mostrar en pantallas grandes */
+            justify-content: flex-start; /* posiciona al inicio del contenedor padre horizontalmente */
+            align-items: center; /* centrar contenido verticalmente */
+        }
+    }
+
+        /* media query: muestra el menu en pantallas grandes */
+    @media (min-width: 1800px) {
+        .navegacion {
+            display: flex;  /* mostrar en pantallas grandes */
+            justify-content: center; /* centrar contenido horizontalmente */
+            align-items: center; /* centrar contenido verticalmente */
+        }
+    }
+
+    /* configuracion general para botones */
+    .navegacion button {
+        background: transparent; /* fondo transparente */
+        border: none; /* sin borde */
+        color: #ffffff; /* color de texto blanco */
+        font-size: 1rem; /* tamaño de fuente */
+        cursor: pointer; /* cursor tipo puntero */
+        padding: 0.5rem 1rem; /* relleno interno */
+        font-weight: 400; /* peso de fuente */
+        letter-spacing: 0.5px; /* espaciado entre letras */
+    }
+
+    /* clase para efecto al pasar mouse por encima */
+    .navegacion button:hover {
+        color: #00ffb9; /* color de texto al pasar mouse */
+        border: 1px solid #000000; /* borde al pasar mouse */
+        border-radius: 8px; /* bordes redondeados al pasar mouse */
+    }
+
+/* TITULO BOTON INICIO PC */
+
+    .botonpc_inicio {
+        color: #ffffff; /* color de texto blanco */
+    }
+
+/* TITULO BOTON PRODUCTOS PC */
+
+    /* clase contenedora para el boton desplegable productos */
+    .productos_menu {
+        background: transparent; /* fondo transparente */
+        border: none; /* sin borde */
+    }
+
+    /* clase del boton que permite posicionar el arrow a la derecha*/
+    .botonpc_productos {
+        position: relative; /* posicionamiento relativo al padre */
+        display: flex; /* disposición en fila */
+        flex-direction: row; /* dirección de los elementos en fila */
+        align-items: center; /* alineación vertical centrada */
+        justify-content: center; /* alineación horizontal centrada */
+        color: #ffffff; /* color de texto blanco */
+    }
+
+    /* clase para igualar alineacion del boton productos menu con los botones dentro del form de nav */
+    .navegacion > form,
+    .navegacion > .productos_menu {
+        display: flex; /* disposición flexible */
+        align-items: center; /* alineación vertical centrada */
+        margin: 0 4px; /* Espaciado opcional entre botones */
+    }
+
+    /* clase para la flecha de productos */
+    .productos_menu .arrow {
+        font-size: 0.5rem; /* tamaño de fuente */
+        margin-left: 3%; /* margen izquierdo */
+    }
+
+
+/* TITULO BOTONES PRODUCTOS SUBMENU PC */
+
+    /* clase para el submenu: oculto por defecto */
+    .submenu_pc {
+        display: none; /* oculto por defecto */
+        position: absolute; /* posicionamiento absoluto */
+        left: 0%; /* posición desde la izquierda */
+        top: 100%; /* posición desde arriba */
+        min-width: 90%; /* ancho mínimo */
+        background: #fff; /* color de fondo */
+        box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.15); /* sombra */
+        z-index: 100; /* índice z para superposición */
+        border-radius: 12px; /* radio de borde */
+        flex-direction: row; /* dirección de los elementos en fila */
+        align-items: end; /* alineación vertical al inicio */
+        justify-items: center; /* alineación horizontal centrada */
+        gap: 0; /* sin espaciado entre elementos */
+        border: 1.5px solid #e0e0e0; /* borde */
+
+    }
+
+    /* media query responsivo: para tablets  */
+    @media (min-width: 768px) and (max-width: 1199px) {
+        .submenu_pc {
+            display: none; /* oculto por defecto en pantallas pequeñas */
+            position:absolute; /* posicionamiento absoluto */
+            left: -30%; /* ancho del submenu en pantallas pequeñas */
+        }
+    }
+    /* media query responsivo: para notebooks */
+    @media (min-width: 1200px) and (max-width: 1536px) {
+        .submenu_pc {
+            display: none; /* oculto por defecto en pantallas grandes */
+            position:absolute; /* posicionamiento absoluto */
+            left: -20%; /* ancho del submenu en pantallas grandes */
+        }
+    }
+
+    /* media query responsivo: para pantallas muy grandes */
+    @media (min-width: 1800px) {
+        .submenu_pc {
+            display: none; /* oculto por defecto en pantallas muy grandes */
+            position:absolute; /* posicionamiento absoluto */
+            left: 0%; /* ancho del submenu en pantallas muy grandes */
+        }
+    }
+
+    /* clase para mostrar el submenu solo cuando el padre tiene la clase .activo */
+    .productos_menu.activo .submenu_pc {
+        display: flex; /* mostrar submenu cuando el padre está activo */
+    }
+
+    /* clase para los ítems del submenú: texto alineado a la izquierda */
+    .submenu_pc .enlacepc_empresa{
+        display: flex; /* disposición flexible */
+        flex-direction: column; /* dirección de los elementos en columna */
+        align-items: center; /* alineación vertical centrada */
+        gap: 0.5vh; /* espaciado entre elementos */
+        width: 100%; /* ancho completo del contenedor */
+        font-size: 2vh; /* tamaño de la fuente */
+        padding: 2%; /* relleno interno horizontal */
+        text-align: center; /* alineación del texto centrada */
+        text-decoration: none; /* sin decoración de texto */
+        font-weight: 400; /* peso de fuente */
+        color: #000000; /* color de texto */
+    }
+
+    /* clase para estilo visual del submenu al pasar el mouse */
+    .submenu_pc .enlacepc_empresa:hover {
+        color: #00cccc; /* color de texto al pasar mouse */
+        border-radius: 6px; /* radio de borde al pasar mouse */
+    }
+
+    /* clase para el ícono de la marca en el submenu */
+    .icono_empresa {
+        display: block; /* mostrar como bloque */
+        height: 5vh; /* redimensiona la imagen en el eje Y */
+        width: 55%; /* redimensiona la imagen en el eje X */
+        object-fit: contain; /* ajusta la imagen para que mantenga su proporción dentro del contenedor */
+        border-radius: 4px; /* borde con puntas circulares*/
+        background: #00000000; /* fondo transparente */
+        filter: grayscale(1) brightness(0.85) contrast(1.1); /* filtro para escala de grises, brillo y contraste */
+        transition: filter 0.2s; /* transición suave para el filtro */
+    }
+
+    /* clase para el ícono de la marca en el submenu al pasar el mouse */
+    .submenu_pc .enlacepc_empresa:hover .icono_empresa {
+        filter: grayscale(0) brightness(1.05) contrast(1.1); /* filtro para escala de grises, brillo y contraste al pasar mouse */
+        transform: scale(1.2); /* escala al pasar mouse */
+    }
+
+    
+    /* clase para el texto debajo del ícono en el submenú */
+    .parrafo_empresapc {
+        margin: 0; /* sin margen */
+        font-size: 1.13rem; /* tamaño de la fuente */
+        font-weight: 400; /* peso de fuente */
+        color: #000000; /* color de texto */
+        letter-spacing: 0.2px; /* espaciado entre letras */
+    }
+    
+    /* clase para texto del submenu activo al pasar el mouse*/
+    .submenu_pc .enlacepc_empresa:hover .parrafo_empresapc {
+        color: #00acac; /* color de texto al pasar mouse */
+    }
+
+
+/* TITULO BOTON EMPRESA PC */
+
+    /* clase para estilo visual del boton empresa */
+    .botonpc_empresa {
+        color: #ffffff; /* color de texto blanco */
+    }
+
+
+/* TITULO BOTON CONTACTO PC */
+
+    /* clase para estilo visual del boton contacto */
+    .botonpc_contacto {
+        color: #ffffff; /* color de texto blanco */
+    }   
+
+
+/* TITULO ICONO AMBURGUESA */
+
+    /* clase visual para la caja de menu de hamburguesa */
+    .menu_amburguesa {
+        display: flex; /* disposición en columna */
+        flex-direction: column; /* elementos apilados verticalmente */
+        justify-self: right; /* alineación al final del contenedor */
+        margin-right: 15vw;
+        width: 1.6rem; /* ancho del icono */
+        height: 1.6rem; /* alto del icono */
+        cursor: pointer; /* cursor tipo puntero */
+        z-index: 20; /* índice z para superposición */
+        border: 1px solid #fff; /* borde blanco */
+        padding: 0.5rem; /* relleno interno */
+        border-radius: 6px; /* bordes redondeados */
+    }
+
+    /* clase visual para la barra interior superior */
+    .menu_amburguesa .bar1 {
+        height: 1px; /* tamaño barra*/
+        background: #fff; /* color blanco */
+        border-radius: 2px; /* bordes redondeados */
+        margin-top: 1px; /* margen superior */
+    }
+
+    /* clase visual para barra interior medio */
+    .menu_amburguesa .bar2 {
+        height: 1px; /* tamaño barra*/
+        background: #fff; /* color blanco */
+        border-radius: 2px; /* bordes redondeados */
+        margin-top: 10px; /* margen superior */
+    }
+
+    /* clase visual para barra interior inferior */
+    .menu_amburguesa .bar3 {
+        height: 1px; /* tamaño barra*/
+        background: #fff; /* color blanco */
+        border-radius: 2px; /* bordes redondeados */
+        margin-top: 10px; /* margen superior */
+    }
+
+    /* clase visual para el botón de menú al pasar el mouse */
+    .menu_amburguesa:hover {
+        border: 1px solid #00ffb9; /* borde verde al pasar el mouse */
+    }
+
+    /* Cambia el color de todas las barras al pasar el mouse sobre el botón */
+    .menu_amburguesa:hover .bar1,
+    .menu_amburguesa:hover .bar2,
+    .menu_amburguesa:hover .bar3 {
+        background: #00ffb9; /* color verde al pasar el mouse */
+    }
+
+    /* media query para ocultar icono en desktop */
+    @media (min-width: 768px) {
+        .menu_amburguesa {
+            display: none; /* ocultar en pantallas grandes */
+        }
+    }
+
+
+/* TITULO NAVEGACION MOVIL */
+
+    /* clase contenedora de menu nav */
+    .navegacion_amburguesa {
+        display: none; /* ocultar menu por defecto en mobile */
+        margin-bottom: 2%; /* margen inferior para separar del contenido */
+
+    }
+
+    /* clase contenedora si esta activa de menu nav */
+    .navegacion_amburguesa.activo {
+        display: flex; /* mostrar como flex cuando está activo */
+        position: relative; /* posicionamiento relativo */
+        justify-content: center; /* alineación horizontal centrada */
+        top:0; /* posición superior */
+        left: 0; /* posición izquierda */
+        width: 200%; /* ancho */
+        flex-direction: column; /* dirección del flex */
+        background: #00000000; /* fondo transparente */
+        z-index: 100;    /* índice z */
+        align-items: flex-start; /* posicionamiento vertical centrado */ 
+    }
+
+    /* media query: ocultar en tablets y dispositivos más grandes */
+    @media (min-width: 768px) {
+        .navegacion_amburguesa.activo {
+            display: none !important; /* oculto por defecto en pantallas grandes */
+        }
+    }
+
+
+    /* TITULO BOTON INICIO MOVIL */
+
+    /* clase contenedora para estilos visuales para los botones */
+    .navegacion_amburguesa button {
+        background: transparent; /* fondo transparente */
+        border: none; /* sin borde */
+        color: #ffffff; /* color del texto */
+        font-size: 1rem; /* tamaño de la fuente */
+        cursor: pointer; /* cursor en forma de mano */
+        padding: 0.5rem 1rem; /* relleno interno */
+        transition: background 0.3s, color 0.3s; /* transicion suave para efectos hover */
+    }
+
+    /* clase para igualar la posicion del boton productos con los botones dentro del form del nav */
+    .navegacion_amburguesa > form,
+    .navegacion_amburguesa > .boton_productos {
+        align-items: center;
+        margin: 0 4px; /* Espaciado opcional entre botones */
+    }
+
+    /* clase para el estado al pasar el mouse sobre los botones en la navegación móvil */
+    .navegacion_amburguesa button:hover {
+        color: #00ffb9; /* color del texto al pasar el cursor */
+    }
+
+
+
+/* TITULO BOTON PRODUCTOS MOVIL */
+
+    /* clase para darle todo el largo al boton productos en movil */
+    .boton_productos {
+        width: 100%; /* ancho completo */
+    }
+
+    /* clase para tamaño de la flecha de productos */
+    .boton_productos span.arrow {
+        font-size: 0.5rem; /* tamaño de la flecha */
+        margin-left: 5%; /* margen izquierdo */
+    }
+
+/* TITULO BOTONES PRODUCTOS SUBMENU MOVIL */
+
+    /* clase para el submenu de productos en movil , oculto.*/
+    .submenu {
+        display: none; /* oculto por defecto */
+        background: #222; /* fondo del submenu */
+        border-radius: 0 0 8px 8px; /* bordes redondeados en la parte inferior */
+        padding: 0.5rem 0; /* relleno superior e inferior */
+        padding-left: 1rem; /* relleno izquierdo para alinear con el botón */;
+        position: static; /* posicionamiento estático */
+        z-index: 10; /* índice z */
+        gap: 0.5rem; /* espacio entre los elementos del submenu */
+
+    }
+
+    /* clase para mostrar el submenu solo cuando el padre tiene la clase .activo */
+    .submenu.activo {
+        display: flex; /* mostrar como flex cuando está activo */
+        flex-direction: column; /* dirección del flex */
+        position: relative; /* posicionamiento relativo */
+        box-sizing: border-box; /* ajuste del tamaño del cuadro */
+        border: 1px solid #ffffff; /* borde blanco */
+        border-radius: 8px; /* bordes redondeados */
+        background: #ffffff00; /* fondo transparente */
+        margin: 2%; /* margen */
+        margin-top: 1%; /* margen superior */
+        margin-bottom: 1%; /* margen inferior */
+        width: 96%; /* ancho */
+    }
+
+    /* clase para los ítems del submenú en movil: texto alineado a la izquierda */
+    .enlacemovil_empresa {
+        text-align: left; /* alineación del texto a la izquierda */
+        width: 100%; /* ancho completo */
+        color: #ffffff; /* color del texto */
+        font-size: 1rem; /* tamaño de la fuente */
+        cursor: pointer; /* cursor en forma de mano */
+        text-decoration: none; /* sin subrayado */
+    }
+
+    /* clase para el estilo visual del enlace del submenu al pasar el mouse */
+    .enlacemovil_empresa:hover {
+        color: #00ffb9; /* color del texto al pasar el cursor */
+    }
+
+
+/* TITULO BOTON EMPRESA MOVIL */
+
+    .botonmovil_empresa {
+        color: #ffffff; /* color del texto */
+    }
+
+
+/* TITULO BOTON CONTACTO MOVIL */
+
+    .botonmovil_contacto {
+        color: #ffffff; /* color del texto */
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa menu_cabecera .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

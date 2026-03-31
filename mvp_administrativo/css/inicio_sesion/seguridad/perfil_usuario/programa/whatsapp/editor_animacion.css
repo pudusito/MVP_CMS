@@ -1,0 +1,133 @@
+
+/* ----------------------------------------------------------------------------------------------------------------- */
+/* -------------------------------------------- INICIO editor_animacion .CSS --------------------------------------- */
+/* ----------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO BODY */
+
+	/* etiqueta raíz del documento y body del iframe del editor*/
+	html,
+	body{
+		margin: 0;                                          /* elimina margen por defecto */
+		padding: 0;                                         /* elimina padding por defecto */
+		width: 200px;                                       /* ancho fijo del iframe */
+		height: 190px;                                      /* alto fijo del iframe */
+		overflow: hidden;                                   /* evita scroll dentro del iframe */
+		background: transparent;                            /* fondo transparente para integrarse con el contenedor padre */
+		font-family: "Segoe UI", Arial, sans-serif !important; /* fuente base del editor */
+	}
+
+/* TITULO VALORES POR DEFECTO */
+
+	/* Sin código */
+
+/* TITULO OBTENCIÓN DE CONFIGURACIÓN (BD) */
+
+	/* Sin código */
+
+/* TITULO CONTENEDOR PRINCIPAL EDITOR ANIMACIÓN */
+
+	/* contenedor principal del editor de animación */
+	.contenedor_animacion{
+		box-sizing: border-box;                              /* incluye padding/borde en el tamaño total */
+		width: 100%;                                         /* ocupa todo el ancho disponible */
+		height: 100%;                                        /* ocupa todo el alto disponible */
+		border: 2px solid #ddd;                            /* borde gris claro */
+		border-radius: 4px;                                  /* esquinas redondeadas */
+		padding: 8px;                                        /* padding interno */
+		background-color: #ffffff;                         /* fondo blanco */
+		text-align: center;                                  /* centra texto en el panel */
+		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);          /* sombra suave */
+		display: flex;                                       /* flex para ordenar contenido */
+		flex-direction: column;                              /* orden vertical */
+		gap: 8px;                                            /* separación entre bloques */
+		align-items: center;                                 /* centra horizontalmente */
+		overflow: hidden;                                    /* recorta contenido sobrante */
+		position: relative;                                  /* base para elementos absolutos internos */
+	}
+
+/* TITULO ENCABEZADO DEL EDITOR */
+
+	/* bloque del título/encabezado */
+	.titulo_animacion{
+		display: block;                                      /* se comporta como bloque */
+		align-self: stretch;                                 /* se estira al ancho del contenedor flex */
+		text-align: center;                                  /* centra el texto */
+		background-color: #ccc;                            /* fondo gris */
+		color: #000;                                       /* texto negro */
+		font-weight: 400;                                    /* peso normal */
+		font-size: 16px;                                     /* tamaño del título */
+		line-height: 1.2;                                    /* altura de línea compacta */
+		padding: 12px 8px;                                   /* padding del encabezado */
+		margin: -8px -8px 8px -8px;                          /* compensa padding del contenedor + deja margen inferior */
+		border-bottom: 1px solid #d6d6d6;                  /* separador inferior */
+	}
+
+	/* párrafo dentro del encabezado */
+	.titulo_animacion p{
+		margin-block: 0;                                     /* elimina margen vertical por defecto */
+	}
+
+/* TITULO CONTROLES DE ANIMACIÓN */
+
+	/* bloque que agrupa los controles del editor */
+	.bloque_animacion{
+		width: 100%;                                         /* ocupa todo el ancho */
+		display: flex;                                       /* flex para apilar controles */
+		flex-direction: column;                              /* orden vertical */
+		gap: 8px;                                            /* separación entre controles */
+		align-items: center;                                 /* centra horizontalmente */
+		justify-content: flex-start;                         /* alinea contenido hacia arriba */
+		padding: 6px 4px;                                    /* padding interno */
+	}
+
+	/* etiqueta descriptiva del control */
+	.label_animacion{
+		width: 100%;                                         /* ocupa todo el ancho */
+		font-size: 12px;                                     /* tamaño pequeño */
+		color: #000;                                       /* color negro */
+		text-align: center;                                  /* centra el texto */
+	}
+
+	/* select para elegir tipo de animación */
+	.select_animacion{
+		width: 140px;                                        /* ancho fijo */
+		padding: 6px 8px;                                    /* padding interno */
+		font-size: 12px;                                     /* tamaño de texto */
+		border: 1px solid #ccc;                            /* borde gris */
+		border-radius: 4px;                                  /* redondeo */
+		background-color: #fff;                            /* fondo blanco */
+		cursor: pointer;                                     /* cursor de selección */
+		transition: all 0.2s ease-in-out;                    /* transición suave */
+	}
+
+	/* estado focus del select */
+	.select_animacion:focus{
+		outline: none;                                       /* quita outline por defecto */
+		border-color: #007bff;                             /* borde azul */
+		box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);        /* sombra azul */
+	}
+
+	/* texto de ayuda/nota bajo el control */
+	.hint_animacion{
+		font-size: 11px;                                     /* tamaño más pequeño */
+		color: #555;                                       /* gris medio */
+		padding: 2px 6px;                                    /* padding para “chip” de ayuda */
+		line-height: 1.2;                                    /* altura de línea compacta */
+	}
+
+/* TITULO VARIABLES PARA JAVASCRIPT */
+
+	/* Sin código */
+
+/* TITULO CARGA DE JAVASCRIPT */
+
+	/* Sin código */
+
+
+	
+/* -----------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- FIN editor_animacion .CSS -----------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */

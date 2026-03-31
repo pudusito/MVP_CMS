@@ -1,0 +1,372 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- INICIO agregar_marcas .CSS --------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO SECCION AGREGAR CAJA */
+
+    /* clase contenedora de todo el modulo para cambiar marcas */
+    .agregar_marcas_contenedor {
+        width: 100%; /* ancho contenedor */
+        height: 100%; /* alto contenedor en vh para valor absoluto necesario para abarcar todo el alto */
+        margin: 0 auto;  /* quita el margen predeterminado */
+        padding: 5vh 0; /* margen eje y */
+        background: #00193c00; /* sin fondo */
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* direccion en columna #recordar que inverte eje */
+        align-items: center; /* alinea horizontalmente */
+        justify-content: center; /* alinea verticalmente */
+        gap: 1vh; /* espacio entre elementos */
+    }
+
+
+/* TITULO CONSULTAS FORMULARIO AGREGAR MARCAS */
+
+    /* sin estilos */
+
+
+/* TITULO MODAL MENSAJE DE GUARDAR CON EXITO */
+
+    /* clase contenedora para posicionar en el viewport */
+    .modal_exito_crear_contenedor {
+    display: none; /* oculta por defecto */
+    position: fixed; /* posicion fija */
+    top: 0; /* posiciona en la parte superior */
+    left: 0; /* posiciona a la izquierda */
+    width: 100%; /* ancho total */
+    height: 100%; /* alto total */
+    background: rgba(0, 0, 0, 0.432); /* fondo */
+    display: none; /* Por defecto oculto */
+    align-items: center; /* centra verticalmente */ 
+    justify-content: center; /* centra horizontalmente */
+    z-index: 9999; /* posiciona en una capa superior */
+    }
+
+    /* clase marco contenedor para tamaño y diseño del minimodal */
+    .modal_exito_crear_contenido {
+        background: #fff; /* fondo blanco */
+        padding: 4vh 5vh; /* espacio interno para tamaño del minimodal */
+        border-radius: 1vh; /* bordes redondeados */
+        text-align: center; /* centra el texto dentro del minimodal */
+        position: relative; /* necesario para posicionar el botón de cerrar dentro del minimodal */
+        color: #000000; /* color del texto */
+    }
+
+    /* clase para el botón de cerrar el minimodal */
+    .modal_exito_crear_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 0.5vh; /* posiciona en la parte superior */
+        right: 0.5vh; /* posiciona a la derecha */
+        font-size: 2vh; /* tamaño de la letra */
+        cursor: pointer; /* cursor de mano para indicar que es clickeable */
+    }
+
+/* TITULO MODAL MENSAJE DE GUARDAR ERROR */
+
+    /* clase contenedora para posicionar en el viewport */
+    .modal_error_crear_contenedor {
+    display: flex; /* disposicion flexible */
+    position: fixed; /* posicion fija para que se mantenga en el mismo lugar al hacer scroll */
+    z-index: 9999; /* posiciona en una capa superior */
+    left: 0; /* posiciona a la izquierda */
+    top: 0;  /* posiciona arriba */
+    width: 100vw; /* ancho maximo del viewport */ 
+    height: 100vh; /* altura maxima del viewport */
+    background: rgba(0,0,0,0.3); /* fondo */
+    align-items: center; /* centra verticalmente */
+    justify-content: center; /* centra horizontalmente */
+    }
+    
+    /* clase para el contenido del modal de error */
+    .modal_error_crear_contenido {
+        background: #fff3f3; /* fondo */
+        color: #c00; /* color del texto */
+        border: 0.3vh solid #c00; /* borde */
+        padding: 3vh 4vh; /* espaciado interno para tamaño del modal */
+        border-radius: 1vh; /* bordes redondeados */
+        position: relative; /* necesario para posicionar el botón de cerrar dentro del modal */
+        min-width: 250px; /* ancho mínimo para asegurar que el contenido se vea bien en pantallas pequeñas */
+        text-align: center; /* centra el texto dentro del modal */
+    }
+
+    /* clase para el botón de cerrar el modal de error */
+    .modal_error_crear_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 0.5vh; /* posiciona en la parte superior */
+        right: 0.5vh; /* posiciona a la derecha */
+        font-size: 2vh; /* tamaño de la letra */
+        cursor: pointer; /* cursor de mano para indicar que es clickeable */
+    }
+
+
+
+/* TITULO FORMULARIO AGREGAR MARCAS*/
+
+    /* clase contenedora para posicionar en el viewport */
+    .seccion_agregar_marca {
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* direccion en columna #recordar que inverte eje */
+        justify-content: center; /* centra verticalmente */
+        align-items: center; /* centra horizontalmente */
+        gap: 2vh; /* espacio entre los elementos de la sección */
+        position: relative; /* necesario para posicionar elementos hijos de forma absoluta dentro de esta sección */
+        width: 80%; /* ancho maximo para el contenedor de las cajas, con el media query nos servira para definir el ancho de las cajas */
+        height: 100%; /* alto completo del contenedor padre */
+    }
+
+    /* media querys para responsividad de la caja */
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        .seccion_agregar_marca {
+            width: 90%; /* ancho maximo para el contenedor de las cajas */
+        }
+
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .seccion_agregar_marca {
+            width: 80%; /* ancho maximo para el contenedor de las cajas */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        .seccion_agregar_marca {
+            width: 70%; /* ancho maximo para el contenedor de las cajas */
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .seccion_agregar_marca {
+            width: 60%; /* ancho maximo para el contenedor de las cajas */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+                
+        .seccion_agregar_marca {
+            width: 60%; /* ancho maximo para el contenedor de las cajas */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+                
+        .seccion_agregar_marca {
+            width: 30%; /* ancho maximo para el contenedor de las cajas */
+            flex-direction: row; /* cambia la dirección a fila para pantallas más grandes */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .seccion_agregar_marca {
+            width: 30%; /* ancho maximo para el contenedor de las cajas */
+            flex-direction: row; /* cambia la dirección a fila para pantallas más grandes */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                
+        .seccion_agregar_marca {
+            width: 20%; /* ancho maximo para el contenedor de las cajas */
+            flex-direction: row; /* cambia la dirección a fila para pantallas más grandes */
+        }
+    }
+    
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .seccion_agregar_marca {
+            width: 20%; /* ancho maximo para el contenedor de las cajas */
+            flex-direction: row; /* cambia la dirección a fila para pantallas más grandes */
+        }
+    }
+
+
+/* TITULO AGREGAR CAJA */
+
+    /* clase contenedora para tamaño y estilo de caja */
+    .agregar_marca_caja {
+        display: none; /* oculta por defecto */
+        flex-direction: column; /* dirección en columna */
+        justify-content: center; /* centra verticalmente */
+        align-items: center; /* centra horizontalmente */
+        width: 100%; /* ancho completo */
+        height: 21rem; /* altura fija para mantener consistencia visual, se puede ajustar según el diseño deseado */
+        min-height: 21rem; /* altura mínima para asegurar que el contenido se vea bien en pantallas pequeñas */
+        box-sizing: border-box; /* incluye el borde y el padding en el ancho y alto especificados */
+        border: 0.3vh solid #d2d2d2; /* borde */
+        border-radius: 1vh; /* bordes redondeados */
+        color: #ffffff; /* color del texto */
+        background: #00193c; /* fondo */
+        overflow: hidden; /* oculta cualquier contenido que se salga de la caja */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* sombra de borde para dar profundidad */
+        transition: background 0.3s; /* transición suave para el cambio de fondo al pasar el mouse */
+        position: relative; /* necesario para posicionar elementos hijos de forma absoluta dentro de esta caja */
+    }
+
+    /* clase visual al pasar el mouse por arriba */
+    .agregar_marca_caja:hover {
+        background: #002949; /* fondo */
+    }
+
+
+/* TITULO AGREGAR NOMBRE CAJA */
+
+    /* clase para estilos visuales del subtitulo de la caja */
+    .agregar_marca_nombre {
+        margin: 0; /* quita el margen predeterminado */
+        font-weight: bold; /* negrita para destacar el título */
+        text-align: center; /* centra el texto dentro del contenedor */
+        border-bottom: 3px solid #d2d2d2; /* borde inferior para separar visualmente el título del contenido */
+        display: flex; /* disposicion flexible */
+        align-items: center; /* centrar verticalmente */
+        justify-content: center; /* centrar horizontalmente */
+        height: 7vh; /* altura fija para mantener consistencia visual, se puede ajustar según el diseño deseado */
+        transition: color 0.3s, transform 0.3s; /* transición suave para el cambio de color y efecto al pasar el mouse */
+        width: 100%; /* ancho completo del contenedor de la caja */
+        position: relative; /* necesario para posicionar elementos hijos de forma absoluta dentro de este contenedor */
+    }
+
+    /* clase para el contenedor del input de nombre */
+    .agregar_nombre {
+        width: 80%; /* ancho del contenedor del input */
+        height: 5vh; /* altura del contenedor del input */
+        display: flex; /* mostrar como flex */
+        align-items: center; /* centrar verticalmente el contenido */
+        justify-content: center; /* centrar horizontalmente el contenido */
+        background: #ffffff00; /* fondo transparente */
+        border:none; /* sin borde */
+        text-align: center; /* centrar el texto dentro del input */
+        font-size: 2vh; /* tamaño de la letra */
+        color: #fff;
+    }
+
+    /* clase para el texto por defecto del input */
+    .agregar_nombre::placeholder {
+        color: #fff;
+    }
+
+
+
+/* TITULO AGREGAR IMAGEN CAJA */
+
+    /* clase para el contenedor de la imagen */
+    .agregar_marca_imagen {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa */
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* dirección en columna */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        position: relative; /* posición relativa para posicionamiento interno */
+        overflow: hidden; /* ocultar cualquier parte de la imagen que se salga del contenedor */
+    }
+
+    /* clase para la imagen dentro de empresa_1 */
+    .agregar_marca_caja img {
+        width: 100%;      /* ocupa todo el ancho del contenedor */
+        height: 100%;     /* ocupa todo el alto del contenedor */
+        object-fit: contain; /* mantiene proporción y muestra toda la imagen */
+        max-width: 90%;    /* tamaño máximo opcional */
+        max-height: 90%;   /* tamaño máximo opcional */
+        display: block; /* eliminar espacio debajo de la imagen */
+        margin: 0; /* eliminar márgenes predeterminados */
+        position: relative; /* posición relativa para efectos */
+        z-index: 10; /* asegurar que la imagen esté por encima de otros elementos dentro del contenedor */
+    }
+
+    .agregar_marca_imagen input[type="file"] {
+        text-align: center; /* centrar el texto dentro del input */
+        display: none; /* ocultar el input de archivo */
+    }
+
+
+/* TITULO AGREGAR DESCRIPCION CAJA */
+
+    .agregar_marca_descripcion {
+        width: 100%;
+        height: 10vh;
+        display: flex; /* mostrar como flex */
+        align-items: end; /* centrar verticalmente el contenido */
+        justify-content: center; /* centrar horizontalmente el contenido */
+        background: #ffffff00; /* fondo transparente */
+    }
+    
+    .agregar_descripcion {
+        width: 100%; /* ancho */
+        height: 100%; /* altura */
+        background: #ffffff00; /* fondo transparente */
+        font-size: 1.2vh; /* tamaño de la letra */
+        justify-self: center;
+        border-top: 0.3vh solid #fff;
+        text-align: center; /* justifica el texto dentro del textarea */
+        display: flex;
+        resize: none; /* Opcional: para que no se pueda redimensionar */
+        color: #fff;
+    }
+
+    /* clase para color del texto del placeholder */
+    .agregar_descripcion::placeholder {
+        color: #fff;
+    }
+
+
+
+/* TITULO AGREGAR BOTON GUARDAR CAJA  */
+
+    /* clase para contenedor con estilos visuales el botón dentro de la caja */
+    .agregar_marca_guardar {
+        height: auto; /* altura automática */
+        width: 100%; /* ancho completo del contenedor de la caja */
+        display: flex; /* disposicion flexible */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        border-top: 2px solid #d2d2d2; /* borde superior para separar visualmente el botón del contenido */
+        background: #00193c; /* fondo */
+        transition: background 0.3s; /* transición suave para el cambio de fondo al pasar el mouse */
+    }
+
+    /* clase estilo al pasar el mouse por arriba */
+    .agregar_marca_caja:hover .agregar_marca_guardar {
+        background: #002949; /* fondo al pasar el mouse por la caja, el botón también cambia de fondo para mantener la coherencia visual */
+    }
+
+     /* clase para el botón dentro de la caja */
+    .agregar_guardar {
+        padding: 2%;/* espaciado del boton para su tamaño */
+        margin: 1vh; /* margen para separar el botón de otros elementos dentro del contenedor del botón */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* grosor de la letra */
+        background: #00294900; /* fondo transparente */
+        color: #00cccc; /* color del texto */
+        border: 1px solid #00cccc; /* borde */
+        border-radius: 4px; /* bordes redondeados */
+        cursor: pointer; /* cursor de mano para indicar que es clickeable */
+        text-decoration: none; /* sin subrayado para enlaces */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transición suave para cambios de color, borde y efecto al pasar el mouse */
+    }
+
+    /* clase estilo al pasar el mouse por encima del botón */
+    .agregar_guardar:hover {
+        transform: scale(1.05); /* efecto de aumento de tamaño al pasar el mouse */
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- FIN agregar_marcas .CSS -----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

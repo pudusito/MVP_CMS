@@ -1,0 +1,239 @@
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   --------------------------------------------- INICIO editor_imagen .CSS -----------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */
+
+/* TITULO BODY */
+
+	/* estilos base del documento dentro del iframe/editor */
+	html, body{
+		margin: 0;                                             /* elimina margen por defecto */
+		padding: 0;                                            /* elimina padding por defecto */
+		width: 200px;                                          /* fija el ancho del iframe */
+		height: 400px;                                         /* fija el alto del iframe */
+		overflow: hidden;                                      /* evita scroll dentro del iframe */
+		background: transparent;                               /* fondo transparente para integrarse con el contenedor padre */
+		font-family: "Segoe UI", Arial, sans-serif !important; /* fuente principal del editor */
+		box-sizing: border-box;                                /* incluye padding/borde dentro del cálculo de tamaños */
+	}
+
+/* TITULO CONTENEDOR PRINCIPAL EDITOR DE IMAGEN */
+
+	/* contenedor principal del editor de imágenes */
+	.contenedor_principal_editor_imagen_whatsapp{
+		width: 200px;                                           /* ancho del panel */
+		height: 390px;                                          /* alto del panel (puede exceder el body, según implementación) */
+
+		box-sizing: border-box;                                 /* evita desbordes por padding/bordes */
+		background: #ffffff;                                  /* fondo blanco del panel */
+		border: 1px solid #d6d6d6;                            /* borde gris para delimitar */
+
+		display: flex;                                          /* usa flexbox para ordenar secciones */
+		flex-direction: column;                                 /* apila secciones en columna */
+		gap: 8px;                                               /* separación entre secciones */
+
+		padding: 8px;                                           /* padding interno general */
+		overflow: hidden;                                       /* oculta cualquier desborde */
+	}
+
+	/* sección genérica dentro del editor */
+	.seccion_editor_imagen_whatsapp{
+		width: 100%;                                            /* ocupa todo el ancho */
+		display: flex;                                          /* flex para centrar contenido */
+		justify-content: center;                                /* centra horizontalmente */
+	}
+
+	/* contenedor de cada bloque de subida */
+	.contenedor_subida_imagen_whatsapp{
+		width: 100%;                                            /* ocupa todo el ancho disponible */
+		border: 1px solid #e3e3e3;                            /* borde suave para separar visualmente */
+		padding: 8px;                                           /* espacio interno */
+		box-sizing: border-box;                                 /* padding/borde no aumentan el ancho */
+
+		display: flex;                                          /* flex para ordenar contenido */
+		flex-direction: column;                                 /* orden vertical */
+		gap: 8px;                                               /* separación entre elementos */
+
+		align-items: center;                                    /* centra horizontalmente */
+		text-align: center;                                     /* centra texto */
+
+		background: #ffffff;                                  /* fondo blanco */
+	}
+
+	/* etiqueta/título del bloque de subida */
+	.etiqueta_editor_imagen_whatsapp{
+		width: 100%;                                            /* ocupa todo el ancho para centrarse bien */
+		font-size: 12px;                                        /* tamaño de letra pequeño */
+		font-weight: 600;                                       /* semi-negrita */
+		color: #111;                                          /* color oscuro */
+	}
+
+	/* fila con botones/acciones de subida */
+	.fila_subida_imagen_whatsapp{
+		display: flex;                                          /* organiza en línea */
+		align-items: center;                                    /* centra verticalmente */
+		justify-content: center;                                /* centra horizontalmente */
+		gap: 8px;                                               /* espacio entre botones */
+	}
+
+/* TITULO ENCABEZADO DEL EDITOR */
+
+	/* encabezado superior del editor */
+	.titulo_editor_imagen_whatsapp{
+		width: calc(100% + 16px);                               /* aumenta ancho para compensar padding del contenedor */
+		margin: -8px -8px 0 -8px;                               /* “pega” el header a los bordes del contenedor */
+
+		background: #cccccc;                                  /* fondo gris del encabezado */
+		border-bottom: 1px solid #d6d6d6;                     /* línea inferior separadora */
+
+		padding: 12px 8px;                                      /* padding del encabezado */
+		text-align: center;                                     /* centra el texto */
+
+		font-size: 16px;                                        /* tamaño del título */
+		font-weight: 400;                                       /* peso normal */
+		color: #000;                                          /* texto negro */
+		line-height: 1.2;                                       /* altura de línea compacta */
+	}
+
+	/* párrafo dentro del encabezado */
+	.titulo_editor_imagen_whatsapp p{
+		margin: 0;                                              /* elimina márgenes del <p> */
+	}
+
+/* TITULO SUBIDA LOGO BOTÓN FLOTANTE */
+
+	/* botón cuadrado para subir imagen */
+	.boton_subir_imagen_whatsapp{
+		position: relative;                                     /* base para tooltip absoluto */
+		width: 34px;                                            /* ancho del botón */
+		height: 34px;                                           /* alto del botón */
+
+		display: flex;                                          /* flex para centrar el ícono */
+		align-items: center;                                    /* centra vertical */
+		justify-content: center;                                /* centra horizontal */
+
+		background: #ffffff;                                  /* fondo blanco */
+		border: 1px solid #dcdcdc;                            /* borde gris claro */
+		cursor: pointer;                                        /* cursor tipo botón */
+		box-sizing: border-box;                                 /* evita desbordes por borde */
+	}
+
+	/* estado hover del botón subir */
+	.boton_subir_imagen_whatsapp:hover{
+		border-color: #bdbdbd;                                /* borde un poco más oscuro */
+		background: #f7f7f7;                                  /* fondo gris suave */
+	}
+
+	/* ícono dentro del botón subir */
+	.boton_subir_imagen_whatsapp img{
+		width: 18px;                                            /* ancho del ícono */
+		height: 18px;                                           /* alto del ícono */
+	}
+
+	/* tooltip que aparece sobre el botón subir */
+	.tooltip_subir_imagen_whatsapp{
+		visibility: hidden;                                     /* oculto por defecto */
+		opacity: 0;                                             /* invisible por opacidad */
+
+		position: absolute;                                     /* se posiciona respecto al botón (relative) */
+		bottom: 120%;                                           /* aparece arriba del botón */
+		left: 50%;                                              /* centra horizontalmente */
+		transform: translateX(-50%);                            /* centra exacto por transform */
+
+		background: #000;                                     /* fondo negro */
+		color: #fff;                                          /* texto blanco */
+		font-size: 12px;                                        /* tamaño de texto */
+		white-space: nowrap;                                    /* evita salto de línea */
+
+		padding: 5px 7px;                                       /* padding interno */
+		transition: opacity 0.2s ease-in-out;                   /* transición suave de opacidad */
+		z-index: 50;                                            /* asegura que quede por encima */
+	}
+
+	/* muestra tooltip al pasar el mouse */
+	.boton_subir_imagen_whatsapp:hover .tooltip_subir_imagen_whatsapp{
+		visibility: visible;                                    /* se vuelve visible */
+		opacity: 1;                                             /* aparece con opacidad */
+	}
+
+/* TITULO SUBIDA LOGO CABECERA CHAT */
+
+	/* Sin código */
+
+/* TITULO ACCIONES (RESTAURAR / ORIGINALES) */
+
+	/* contenedor para botones restaurar/originales */
+	.contenedor_acciones_imagen_whatsapp{
+		width: 100%;                                            /* ocupa todo el ancho */
+		display: flex;                                          /* flex para apilar */
+		flex-direction: column;                                 /* orden vertical */
+		gap: 6px;                                               /* separación entre botones */
+		box-sizing: border-box;                                 /* evita desbordes */
+	}
+
+	/* botón originales y restaurar */
+	.boton_restaurar_imagen_whatsapp,
+	.boton_originales_imagen_whatsapp{
+		width: 100%;                                            /* ocupa todo el ancho */
+		height: 34px;                                           /* alto fijo */
+
+		display: flex;                                          /* flex para centrar contenido */
+		align-items: center;                                    /* centra vertical */
+		justify-content: center;                                /* centra horizontal */
+		gap: 8px;                                               /* espacio entre ícono y texto */
+
+		cursor: pointer;                                        /* cursor de botón */
+		font-size: 12px;                                        /* tamaño del texto */
+		font-weight: 600;                                       /* semi-negrita */
+
+		box-sizing: border-box;                                 /* cálculo de caja consistente */
+		position: relative;                                     /* base para posibles tooltips/elementos internos */
+	} 
+
+	/* estilo específico: restaurar */
+	.boton_restaurar_imagen_whatsapp{
+		background: #f5f5f5;                                  /* fondo gris claro */
+		border: 1px solid #dcdcdc;                            /* borde gris */
+		color: #333;                                          /* texto gris oscuro */
+	}
+
+	/* hover restaurar */
+	.boton_restaurar_imagen_whatsapp:hover{
+		background: #ececec;                                  /* fondo más oscuro */
+		border-color: #bbb;                                   /* borde más marcado */
+	} 
+
+	/* estilo específico: originales */
+	.boton_originales_imagen_whatsapp{
+		background: #25D366;                                  /* verde tipo WhatsApp */
+		border: 1px solid #20b358;                            /* borde verde más oscuro */
+		color: #ffffff;                                       /* texto blanco */
+	}
+
+	/* hover originales */
+	.boton_originales_imagen_whatsapp:hover{
+		background: #1ebe5b;                                  /* verde más oscuro */
+		border-color: #169c48;                                /* borde verde aún más oscuro */
+	}
+
+	/* icono dentro de restaurar */
+	.boton_restaurar_imagen_whatsapp img,
+	.boton_originales_imagen_whatsapp img{
+		width: 16px;                                            /* ancho del icono */
+		height: 16px;                                           /* alto del icono */
+	}
+
+	/* texto dentro de los botones */
+	.texto_boton_accion_imagen_whatsapp{
+		font-size: 12px;                                        /* tamaño de letra */
+		font-weight: 600;                                       /* semi-negrita */
+		color: inherit;                                         /* hereda el color del botón (para restaurar/originales) */
+	}
+
+/* TITULO CARGA DE JAVASCRIPT */
+
+	/* Sin código */
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   ------------------------------------------------ FIN editor_imagen .CSS -----------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */

@@ -1,0 +1,84 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa bannercontacto .CSS ----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO BANNER CONTACTO */
+
+    /* clase para posicionar las imagenes */
+    .contacto_imagen {
+        width: 100%; /* ancho completo */
+        height: 30rem; /* altura fija */
+        position: relative; /* posicionamiento relativo */
+        display: inline-block; /* visualización en línea con bloque */
+        overflow: hidden; /* ocultar contenido desbordado */
+        box-sizing: border-box; /* ajuste del tamaño del cuadro */
+    }
+
+    /* clase para la imagen del banner */
+    .banner_contacto {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa del contenedor */
+        display: block; /* mostrar como bloque */
+        position: relative; /* posicionamiento relativo */
+        z-index: 1; /* índice z para superposición */
+        object-fit: cover; /* ajuste de la imagen dentro del contenedor */
+        filter: grayscale(.5); /* filtro de escala de grises */
+    }
+
+    /* clase para la imagen decorativa de lineas */
+    .lineas {
+        position: absolute; /* posicionamiento absoluto */
+        left: 0; /* posición desde la izquierda */
+        bottom: 0; /* posición desde abajo */
+        width: 100%; /* ancho completo */
+        height: 30%; /* altura relativa */
+        z-index: 2; /* índice z para superposición */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+    }
+
+    /* clase para el titulo */
+    .contacto_titulo {
+        position: relative; /* posicionamiento relativo */
+        left: 50%; /* posición desde la izquierda */
+        top: 0; /* posición desde arriba */
+        transform: translateX(-50%); /* transformación para centrar horizontalmente */
+        color: #fff; /* color de texto blanco */
+        font-size: 2rem; /* tamaño de fuente */
+        font-weight: 400; /* peso de fuente */
+        z-index: 3; /* índice z para superposición */
+        text-align: center; /* alineación de texto centrada */
+        width: 100%; /* ancho completo */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+        margin: -1rem; /* margen negativo para ajustar el espacio */
+        padding: 1rem; /* relleno interno */
+        padding-bottom: 3rem; /* relleno inferior */
+        background: black; /* color de fondo negro */
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa bannercontacto .CSS ------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

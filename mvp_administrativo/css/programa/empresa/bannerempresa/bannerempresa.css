@@ -1,0 +1,84 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa bannerempresa .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TiTULO BANNER EMPRESA */
+
+    /* clase contenedora para posicionar las imagenes */
+    .empresa_imagen {
+        width: 100%; /* ancho completo */
+        height: 30rem; /* altura fija */
+        position: relative; /* posición relativa a su contenedor padre*/
+        display: inline-block; /* mostrar como bloque en línea */
+        overflow: hidden; /* ocultar contenido desbordado */
+        box-sizing: border-box; /* incluir borde y padding en el tamaño total */
+    }
+
+    /* clase para el banner empresa */
+    .banner_empresa {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa del contenedor padre */
+        display: block; /* mostrar como bloque */
+        position: relative; /* posición relativa a su contenedor padre */
+        z-index: 1; /* índice z para control de apilamiento */
+        object-fit: cover; /* ajustar la imagen para cubrir el contenedor */
+        filter: grayscale(.5); /* aplicar escala de grises al 50% */
+    }
+
+    /* clase para las lineas decorativas */
+    .lineas {
+        position: absolute; /* posición absoluta para posicionar dentro del contenedor relativo */
+        left: 0; /* alineado a la izquierda */
+        bottom: 0; /* alineado a la parte inferior */
+        width: 100%; /* ancho completo */
+        height: 30%; /* altura completo al contenedor padre */
+        z-index: 2; /* índice z para control de apilamiento */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+    }
+
+    /* clase para el titulo principal */
+    .empresa_titulo {
+        position: relative; /* posición relativa a su contenedor padre */
+        left: 50%; /* centrar horizontalmente */
+        top: 0; /* alineado a la parte superior */
+        transform: translateX(-50%); /* centrar horizontalmente */
+        color: #fff; /* color del texto */
+        font-size: 2rem; /* tamaño de fuente */
+        font-weight: 400; /* grosor de fuente */
+        z-index: 3; /* índice z para control de apilamiento */
+        text-align: center; /* alinear texto al centro */
+        width: 100%; /* ancho completo */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+        margin: -1rem; /* margen negativo */
+        padding: 1rem; /* relleno */
+        padding-bottom: 3rem; /* relleno inferior */
+        background: black; /* color de fondo */
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa bannerempresa .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

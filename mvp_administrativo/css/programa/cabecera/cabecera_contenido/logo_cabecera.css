@@ -1,0 +1,69 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa logo_cabecera .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO LOGO */
+
+    /* clase contenedor marco para posicionamiento interior del logo */
+    .logo {
+        padding: 5% 0 ; /* espacio interno alrededor del contenido */
+        padding-left: 5%; /* espacio interno a la izquierda */
+        display: flex; /* posicionamiento flexible */
+        justify-content: flex-start; /* posicionamiento horizontal al inicio */
+        height: 100%; /* altura completa del contenedor */
+    }
+    
+    /* clase para redimencionar y darle tamaño a la imagen */
+    .logo img {
+        height: 100%; /* tamaño Y  */
+        width: 4rem; /* tamaño X */
+        object-fit: contain; /* ajuste de la imagen dentro del contenedor */
+        box-sizing: border-box; /* incluir padding y border en el tamaño */
+        border-radius: 16px; /* bordes redondeados */
+    }
+
+    /* media query pata pantallas grandes */
+    @media (min-width: 768px) {
+
+         .logo {
+            padding: 0;
+            padding-left: 5%; /* espacio interno a la izquierda */
+            margin-top: 1rem; /* margen superior para separar del borde */
+            margin-bottom: 1rem; /* margen inferior para separar del borde */
+        }
+
+        .logo img {
+            width: 7rem; /* tamaño X */
+        }
+    }
+
+    
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa logo_cabecera .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

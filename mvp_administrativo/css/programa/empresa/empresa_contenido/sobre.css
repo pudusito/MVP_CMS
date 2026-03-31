@@ -1,0 +1,134 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa sobre .CSS -------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO TEXTO SOBRE LA EMPRESA */
+
+    /* clase para el contenedor principal del contenido de la empresa */
+    .empresa_contenido {
+        display: flex; /* usar flexbox para el diseño del contenedor */
+        flex-direction: column; /* organizar el contenido en una columna */
+        background: #00000000; /* color de fondo transparente */
+        justify-content: center; /* centrar el contenido horizontalmente */
+        align-items: center; /* centrar el contenido verticalmente */
+        border-radius: 18px; /* radio de borde para esquinas redondeadas */
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.25); /* sombra del contenedor */
+        padding: 48px 36px 36px 36px; /* espacio interno del contenedor */
+        border: 1.5px solid rgba(255,255,255,0.08); /* borde del contenedor */
+        margin: 5%; /* margen para separar del borde de la página */
+        
+    }
+    
+    @media (max-width: 700px) {
+        .empresa_contenido {
+            padding: 24px 10px 18px 10px; /* ajuste de padding para pantallas pequeñas */
+        }
+    }
+    /* clases para separar los diferentes bloques de texto dentro del contenido de la empresa */
+    .primer_texto, .segundo_texto, .tercer_texto {
+        margin-bottom: 32px; /* espacio inferior para separar bloques de texto */
+
+    }
+    
+    /* clase para estilos visuales de los parrafos */
+    .primer_texto p, .segundo_texto p, .tercer_texto p {
+        font-size: 1.18rem; /* tamaño de fuente */
+        line-height: 1.7; /* altura de línea */
+        margin: 0 0 18px 0; /* margen inferior para separar párrafos */
+        color: #e0e0e0; /* color del texto */
+        text-align: justify; /* justificación del texto para un aspecto más profesional */
+        text-align-last: start /* alinea la última línea a la izquierda para evitar grandes espacios en blanco en párrafos justificados */;
+    }
+
+    /* media query: Ajustes del parrafo para pantallas pequeñas */
+    @media (max-width: 700px) {
+        .primer_texto p, .segundo_texto p, .tercer_texto p {
+            font-size: 1rem; /* tamaño de fuente */
+            text-align: start ; /* justificación del texto para un aspecto más profesional */
+            text-align-last: start /* alinea la última línea a la izquierda para evitar grandes espacios en blanco en párrafos justificados */;
+        }
+    }
+
+    /* clase para el texto en negrita dentro del primer bloque de texto */
+    .primer_texto strong {
+        color: #00ffb9; /* color del texto */
+        font-size: 1.25rem; /* tamaño de fuente */
+        letter-spacing: 1px; /* espacio entre letras */
+    }
+
+    /* clase para el subtitulo del tercer bloque de texto */
+    .tercer_texto h2 {
+        color: #00ffb9; /* color del texto */
+        font-size: 1.5rem; /* tamaño de fuente */
+        margin-bottom: 18px; /* espacio inferior para separar del siguiente bloque */
+        letter-spacing: 1.5px; /* espacio entre letras */
+        text-shadow: 0 2px 8px rgba(0,210,255,0.08); /* sombra del texto */
+        font-weight: 700; /* peso de fuente */
+        padding-left: 12px; /* espacio izquierdo para el título */
+    }
+
+    /* media query: ajuste del titulo para pantallas pequeñas */
+    @media (max-width: 700px) {
+        .tercer_texto h2 {
+            font-size: 1.1rem; /* tamaño de fuente */
+            padding-left: 8px; /* espacio izquierdo para el título */
+        }
+    }
+
+    /* clase para los parrafos dentro del tercer bloque de texto */
+    .tercer_texto p {
+        font-size: 1.13rem; /* tamaño de fuente */
+        color: #c7ecee; /* color del texto */
+    }
+
+
+    /* clase para animar la aparición del contenedor principal del contenido de la empresa */
+    .empresa_contenido {
+        animation: fadeInUp 1.2s cubic-bezier(.23,1.01,.32,1) both;
+    }
+
+    /* Animación para la aparición del contenedor principal */
+    @keyframes fadeInUp {
+        0% {
+            opacity: 0; /* opacidad inicial: completamente transparente */
+            transform: translateY(40px); /* desplazamiento inicial hacia abajo */
+        }
+        100% {
+            opacity: 1; /* opacidad final: completamente visible */
+            transform: translateY(0); /* sin desplazamiento */
+        }
+    }
+
+    /* Sutiles líneas divisorias */
+    .primer_texto, .segundo_texto {
+        border-bottom: 1px solid rgba(255,255,255,0.07); /* línea divisoria sutil */
+        padding-bottom: 18px; /* espacio inferior para separar del siguiente bloque */
+    }
+
+
+   
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa sobre .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

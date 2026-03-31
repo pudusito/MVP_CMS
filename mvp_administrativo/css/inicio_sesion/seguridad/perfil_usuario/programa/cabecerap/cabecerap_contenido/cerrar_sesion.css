@@ -1,0 +1,70 @@
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- INICIO cerrar_sesion .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+   
+
+/* TITULO BOTON CERRAR SESION */
+
+    /* clase para el boton cerrar sesion */
+    .cabecerap_boton_cerrar_sesion {
+        grid-column: 3; /* disposicion en grilla en la tercera columna */
+        grid-row: 1; /* disposicion en grilla en la primera fila */
+        justify-self: end; /* horizontal al final */
+        align-self: start; /* vertical al inicio */
+        margin-top: 1vh; /* margen superior para evitar que choque con el navegador*/
+        background: #77000070;  /* color de fondo */
+        color: white; /* color del texto */
+        border: 0.1vh solid rgba(255, 255, 255, 0.185); /* sin borde */
+        padding: 5% 5%; /* relleno interno para aumentar el tamaño del botón */
+        border-radius: 5px 0px 0px 5px; /* bordes redondeados solo en el lado izquierdo */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        font-size: 1.3vh; /* tamaño de fuente relativo al ancho de la pantalla */
+        white-space: nowrap; /* evitar que el texto se divida en varias líneas */
+        
+    }
+
+    /* clase para el efecto del boton al pasar el mouse por arriba */
+    .cabecerap_boton_cerrar_sesion:hover {
+        background: #b71c1c; /* color de fondo */
+        color: #000; /* color del texto */
+    }
+
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) {
+
+        .cabecerap_boton_cerrar_sesion {
+            font-size: 2.2vh; /* tamaño de fuente */
+            padding: 2% 3%; /* relleno interno para aumentar el tamaño del botón */
+        }
+    }
+
+
+    .texto_sesion_activa {
+        font-size: 1vh; /* tamaño de fuente */
+        color: #fff; /* color del texto */
+        margin-top: 0.5vh; /* margen superior para separar el texto del botón */
+        border: 0.1vh solid transparent; /* borde blanco alrededor del texto */
+        padding: 0.1vh 0.5vh; /* relleno interno para aumentar el tamaño del texto */
+        border-radius: 0.5vh; /* bordes redondeados */
+        display: inline-block; /* mostrar el texto como un bloque en línea */
+        white-space: nowrap; /* evitar que el texto se divida en varias líneas */
+        background: #00ff6a54;
+    }
+
+    @media (min-width: 769px) {
+
+        .texto_sesion_activa {
+            font-size: 1.2vh; /* tamaño de fuente */
+            padding: 0.2vh 0.8vh; /* relleno interno para aumentar el tamaño del texto */
+        }
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------ FIN cerrar_sesion .CSS -------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

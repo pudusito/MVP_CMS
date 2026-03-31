@@ -1,0 +1,174 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa inicio .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+   
+/* TITULO CONTENIDO INICIO */
+
+   /* clase contenedora para los estilos de inicio */
+      .inicio_contenedor {
+         display:flex; /* disposicion flexible */
+         position:relative; /* posicion relativa al body */
+         flex-direction: column; /* direccion de los elementos en columna */
+         justify-content: center; /* centrar elementos horizontalmente */
+         align-items: center; /* centrar elementos verticalmente */
+         gap: 2rem; /* espacio entre elementos */
+         margin-bottom: 10%; /* margen inferior */
+         width: 100%; /* tamaño del eje X */
+      }
+
+
+      /* responsive media query */
+      /* iPhone 12/13/14 */
+      @media (max-width: 390px) {
+         /* contenedor de inicio en pantallas ultra pequeñas de celular */
+          .inicio_contenedor {
+              gap: 5vh; /* espacio entre elementos */
+              margin-bottom: 12%; /* margen inferior para iPhone */
+          }
+      }
+
+      /* Android (Samsung S20+/Pixel) */
+      @media (min-width: 391px) and (max-width: 412px) {
+          /* contenedor de inicio en pantallas pequeñas de celular */
+          .inicio_contenedor {
+              gap: 5vh; /* espacio entre elementos */
+              margin-bottom: 11%; /* margen inferior para Android */
+          }
+      }
+
+      /* iPad Mini/Air */
+      @media (min-width: 413px) and (max-width: 768px) {
+          /* contenedor de inicio en pantallas medianas de celular */
+          .inicio_contenedor {
+              gap: 1.5rem; /* espacio entre elementos */
+              margin-bottom: 10%; /* margen inferior para iPad Mini/Air */
+          }
+      }
+
+      /* Android Tablet estándar */
+      @media (min-width: 769px) and (max-width: 800px) {
+         /* contenedor de inicio en pantallas grandes de celular y tabletas pequeñas */
+          .inicio_contenedor {
+              gap: 2rem; /* espacio entre elementos */
+              margin-bottom: 9%; /* margen inferior para Android Tablet estándar */
+          }
+      }
+
+      /* iPad Pro 12.9" */
+      @media (min-width: 801px) and (max-width: 1024px) {
+           /* contenedor de inicio en pantallas de tabletas y notebooks pequeñas */
+          .inicio_contenedor {
+              gap: 2.2rem; /* espacio entre elementos */
+              margin-bottom: 8%; /* margen inferior para iPad Pro 12.9" */
+          }
+      }
+
+      /* Notebook estándar */
+      @media (min-width: 1025px) and (max-width: 1366px) {
+            /* contenedor de inicio en pantallas de notebooks estándar */
+          .inicio_contenedor {
+              gap: 2.5rem; /* espacio entre elementos */
+              margin-bottom: 7%; /* margen inferior para notebooks estándar */
+          }
+      }
+
+      /* Escritorio moderno */
+      @media (min-width: 1367px) and (max-width: 1536px) {
+            /* contenedor de inicio en pantallas de notebook grandes*/
+          .inicio_contenedor {
+              gap: 2.8rem; /* espacio entre elementos */
+              margin-bottom: 6%; /* margen inferior para escritorio moderno */
+          }
+      }
+
+      /* Pantalla grande Full HD */
+      @media (min-width: 1537px) and (max-width: 1920px) {
+         /* contenedor de inicio en pantallas de escritorio grandes y monitores Full HD */
+          .inicio_contenedor {
+              gap: 3rem; /* espacio entre elementos */
+              margin-bottom: 5%; /* margen inferior para pantallas grandes Full HD */
+          }
+      }
+
+      /* Pantallas gigantes */
+      @media (min-width: 1921px) {
+          /* contenedor de inicio en pantallas gigantes ultra hd */
+          .inicio_contenedor {
+              gap: 3.5rem; /* espacio entre elementos */
+              margin-bottom: 4%; /* margen inferior para pantallas gigantes */
+          }
+      }
+
+
+/* TITULO BOTONES SUBIR/BAJAR PAGINA */
+
+    /* clase para estilo visual y posicionamiento del boton */
+    .boton_arriba {
+        display: none; /* oculto por defecto */
+        position: fixed; /* posicion fija para mantener en scroll */
+        top: 1vh; /* posiciona arriba */
+        right: 1vw; /* posiciona a la derecha */
+        width: 4vh; /* ancho para tamaño del boton */
+        height: 4vh; /* alto para tamaño del boton */
+        border-radius: 50%; /* convierte en circulo */
+        border: none; /* sin borde */
+        background: #0056b3; /* color del fondo de el boton */
+        color: #fff; /* color del texto */
+        font-size: 2vh; /* tamaño de la fuente */
+        cursor: pointer; /* muestra el cursor para indicar que es clickeable */
+        z-index: 1000; /* posiciona en una capa superior */
+    }
+
+    /* clase para estilo visual al pasar el mouse por arriba del boton */
+    .boton_arriba:hover {
+        background: #00e5e5; /* fondo */
+        transform: scale(1.1); /* aumenta de tamaño */
+    }
+
+
+    /* clase para estilo visual y posicionamiento del boton */
+    .boton_abajo {
+        position: fixed; /* posicion fija para mantener el scroll */
+        bottom: 1vh; /* posiciona abajo */
+        right: 1vw; /* posiciona a la derecha */
+        width: 4vh; /* ancho para el tamaño de el boton */
+        height: 4vh; /* alto para el tamaño de el boton */
+        border-radius: 50%; /* convierte en circulo */
+        border: none; /* sin borde */
+        background: #0056b3; /* color del fondo de el boton */
+        color: #fff; /* color del texto */
+        font-size: 2vh; /* tamaño de la fuente */
+        cursor: pointer; /* muestra el cursor para indicar que es clickeable */
+        z-index: 1000; /* posiciona en una capa superior */
+    }
+
+    /* clase para estilo visual al pasar el mouse por arriba del boton */
+    .boton_abajo:hover {
+        background: #00e5e5; /* fondo */
+        transform: scale(1.1); /* aumenta de tamaño */
+    }
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa inicio .CSS --------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

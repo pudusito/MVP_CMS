@@ -1,0 +1,509 @@
+
+/* ----------------------------------------------------------------------------------------------------------------- */
+/* ----------------------------------------------- INICIO editor_color .CSS ---------------------------------------- */
+/* ----------------------------------------------------------------------------------------------------------------- */
+
+/* TITULO BODY */
+
+	/* etiqueta raíz y cuerpo del documento */
+	html,
+	body{
+		margin: 0;                                                                  /* elimina márgenes por defecto */
+		padding: 0;                                                                 /* elimina padding por defecto */
+		width: 200px;                                                               /* ancho fijo del iframe */
+		height: 390px;                                                              /* alto fijo del iframe */
+		overflow: hidden;                                                           /* evita scroll dentro del iframe */
+		background: transparent;                                                    /* fondo transparente para integrarse al contenedor padre */
+		font-family: "Segoe UI", Arial, sans-serif !important;                      /* fuente base del editor */
+	}
+
+/* TITULO FONDO COLOR */
+
+	/* contenedor principal del editor de color/fondo */
+	.contenedor_cambiar_fondo{
+		position: relative;                                                         /* base para posicionar tooltips y modal */
+		box-sizing: border-box;                                                     /* incluye borde y padding en el tamaño final */
+		width: 200px;                                                               /* ancho del panel */
+		min-height: 251px;                                                          /* alto mínimo del panel */
+		margin: 0 auto;                                                             /* centra horizontalmente */
+		padding: 8px;                                                               /* padding interno */
+		border: 2px solid #ddd;                                                   /* borde gris claro */
+		border-radius: 4px;                                                         /* esquinas redondeadas */
+		background-color: #ffffff;                                                /* fondo blanco */
+		text-align: center;                                                         /* centra texto dentro del panel */
+		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);                                 /* sombra suave */
+		display: flex;                                                              /* flex para ordenar contenido */
+		flex-direction: column;                                                     /* organización vertical */
+		align-items: center;                                                        /* centra horizontalmente */
+		gap: 4px;                                                                   /* separación entre bloques */
+		overflow: hidden;                                                           /* oculta desbordes */
+	}
+
+/* TITULO EDITOR COLOR */
+
+	/* encabezado/título del editor */
+	.titulo_fondo{
+		display: block;                                                             /* comportamiento tipo bloque */
+		width: calc(100% + 16px);                                                   /* compensa el padding lateral del contenedor */
+		margin: -8px -8px 8px -8px;                                                 /* pega el título a los bordes superiores */
+		padding: 12px 8px;                                                          /* padding interno */
+		background-color: #ccc;                                                   /* fondo gris */
+		color: #000;                                                              /* color del texto */
+		text-align: center;                                                         /* centra el texto */
+		font-weight: 400;                                                           /* peso normal */
+		font-size: 16px;                                                            /* tamaño del título */
+		line-height: 1.2;                                                           /* altura de línea compacta */
+		border-bottom: 1px solid #d6d6d6;                                         /* línea separadora inferior */
+	}
+
+	/* párrafo dentro del título */
+	.titulo_fondo p{
+		margin-block: 0;                                                            /* elimina margen vertical por defecto del párrafo */
+	}
+
+	/* fila donde van botón/modal y selector de modo */
+	.fila_botones_fondo{
+		display: flex;                                                              /* alinea elementos en fila */
+		flex-direction: row;                                                        /* dirección horizontal */
+		justify-content: center;                                                    /* centra horizontalmente */
+		align-items: center;                                                        /* centra verticalmente */
+		width: 100%;                                                                /* ocupa todo el ancho */
+		margin: 8px 0;                                                              /* separación arriba y abajo */
+		padding: 4px;                                                               /* padding interno */
+		gap: 0;                                                                     /* sin separación extra */
+	}
+
+/* TITULO BOTON MODAL */
+
+	/* contenedor del botón para abrir modal */
+	.contenedor_boton_agregar_color{
+		position: relative;                                                         /* base para tooltip */
+		display: flex;                                                              /* flex para organizar contenido */
+		flex-direction: column;                                                     /* organización vertical */
+		align-items: center;                                                        /* centra horizontalmente */
+		justify-content: flex-start;                                                /* alinea arriba */
+		min-height: 34px;                                                           /* asegura alto mínimo del bloque */
+		margin: 0;                                                                  /* sin margen */
+	}
+
+	/* botón del ícono que abre el modal */
+	#boton_abrir_modal_color{
+		display: inline-flex;                                                       /* permite centrar el ícono */
+		align-items: center;                                                        /* centra verticalmente */
+		justify-content: center;                                                    /* centra horizontalmente */
+		padding: 4px;                                                               /* aumenta zona clickeable */
+		margin: 0;                                                                  /* sin margen */
+		line-height: 0;                                                             /* evita espacio extra bajo la imagen */
+		background: none;                                                           /* sin fondo */
+		border: none;                                                               /* sin borde */
+		cursor: pointer;                                                            /* cursor de botón */
+		transition: transform 0.2s ease, opacity 0.2s ease;                         /* transición suave */
+	}
+
+	/* efecto hover del botón modal */
+	#boton_abrir_modal_color:hover{
+		opacity: 0.8;                                                               /* baja opacidad */
+		transform: scale(1.1);                                                      /* agranda levemente */
+	}
+
+	/* imagen/icono dentro del botón modal */
+	#boton_abrir_modal_color img{
+		display: block;                                                             /* evita espacio inline inferior de la imagen */
+		width: 20px;                                                                /* ancho del icono */
+		height: 20px;                                                               /* alto del icono */
+	}
+
+/* TITULO SELECTOR MODO COLOR */
+
+	/* contenedor del select de modo de color */
+	.contenedor_selector_modo_color{
+		position: relative;                                                         /* base para tooltip */
+		display: flex;                                                              /* flex para centrar select */
+		justify-content: center;                                                    /* centra horizontalmente */
+		align-items: center;                                                        /* centra verticalmente */
+		width: 100%;                                                                /* ocupa todo el ancho */
+		margin: 4px 0;                                                              /* separación vertical */
+		padding: 2px;                                                               /* padding interno */
+	}
+
+	/* select para elegir el campo/color a modificar */
+	.select_modo_color{
+		width: 140px;                                                               /* ancho fijo */
+		padding: 4px 8px;                                                           /* padding interno */
+		font-size: 12px;                                                            /* tamaño del texto */
+		border: 1px solid #ccc;                                                   /* borde gris */
+		border-radius: 4px;                                                         /* esquinas redondeadas */
+		background-color: #ffffff;                                                /* fondo blanco */
+		cursor: pointer;                                                            /* cursor de selección */
+		transition: all 0.2s ease-in-out;                                           /* transición suave */
+	}
+
+	/* estado focus del select */
+	.select_modo_color:focus{
+		outline: none;                                                              /* quita outline por defecto */
+		border-color: #007bff;                                                    /* borde azul */
+		box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);                               /* sombra azul */
+	}
+
+/* TITULO CONTENEDOR TABLA DE COLORES */
+
+	/* contenedor wrapper de la tabla de colores */
+	.contenedor-colores{
+		margin: 4px auto;                                                           /* centra y da margen vertical */
+		padding: 4px;                                                               /* padding interno */
+		width: 100%;                                                                /* ocupa ancho disponible */
+		max-width: 180px;                                                           /* limita ancho máximo */
+		border-radius: 4px;                                                         /* esquinas redondeadas */
+		background-color: #fff;                                                   /* fondo blanco */
+		display: flex;                                                              /* flex para centrar la tabla */
+		justify-content: center;                                                    /* centra horizontalmente */
+		align-items: center;                                                        /* centra verticalmente */
+	}
+
+	/* variante oculta del contenedor */
+	.contenedor-colores.oculto{
+		display: none;                                                              /* oculta completamente el contenedor */
+	}
+
+	/* tabla dentro del contenedor */
+	.contenedor-colores table{
+		margin: 0 auto;                                                             /* centra la tabla */
+	}
+
+	/* celdas de la tabla de colores */
+	.contenedor-colores td{
+		padding: 0;                                                                 /* sin padding para cuadrícula compacta */
+	}
+
+	/* estilos globales para tablas */
+	table{
+		border-collapse: collapse;                                                  /* une bordes y evita espacios entre celdas */
+	}
+
+	/* cuadrito de color clickeable */
+	.color{
+		display: inline-block;                                                      /* permite ancho y alto fijo */
+		width: 10px;                                                                /* ancho del cuadro */
+		height: 10px;                                                               /* alto del cuadro */
+		margin: 2px;                                                                /* separación entre cuadros */
+		cursor: pointer;                                                            /* cursor de selección */
+		border: 2px solid #ddd;                                                   /* borde suave */
+		border-radius: 2%;                                                          /* leve redondeo */
+		background-color: inherit;                                                  /* hereda color desde inline o JS */
+		transition: transform 0.2s;                                                 /* animación suave en hover */
+	}
+
+	/* hover del cuadrito de color */
+	.color:hover{
+		transform: scale(1.1);                                                      /* agranda levemente */
+	}
+
+	/* fila/contenedor del color seleccionado actual */
+	#fila_color_seleccionado{
+		display: inline-block;                                                      /* se ajusta al contenido */
+		margin: 10px;                                                               /* separación alrededor */
+		padding: 2px;                                                               /* padding interno */
+		border: 2px solid gray;                                                   /* borde gris */
+		border-radius: 50%;                                                         /* forma circular */
+	}
+
+	/* círculo que muestra el color seleccionado */
+	.color_seleccionado{
+		display: inline-block;                                                      /* permite tamaño fijo */
+		width: 15px;                                                                /* ancho */
+		height: 15px;                                                               /* alto */
+		cursor: pointer;                                                            /* cursor interactivo */
+		border: 3px solid white;                                                  /* borde blanco para contraste */
+		border-radius: 50%;                                                         /* forma circular */
+		background-color: inherit;                                                  /* hereda el color actual */
+		transition: transform 0.2s;                                                 /* animación suave */
+	}
+
+/* TITULO AREA DE VISTA PREVIA */
+
+	/* caja demo/preview si se usa visualmente */
+	.demo{
+		display: inline-block;                                                      /* se ajusta al contenido */
+		width: 15vw;                                                                /* ancho relativo al viewport */
+		height: 8vh;                                                                /* alto relativo al viewport */
+		max-width: 500px;                                                           /* limita ancho máximo */
+		margin-top: 15px;                                                           /* separación superior */
+		padding: 20px;                                                              /* padding interno */
+		background-color: #fff;                                                   /* fondo blanco */
+		border: 2px solid #ddd;                                                   /* borde gris */
+		border-radius: 10px;                                                        /* redondeo */
+	}
+
+/* TITULO CONTENEDOR MODAL */
+
+	/* overlay general del modal */
+	.modal{
+		display: none;                                                              /* oculto por defecto */
+		position: absolute;                                                         /* cubre el contenedor padre */
+		top: 0;                                                                     /* arriba */
+		left: 0;                                                                    /* izquierda */
+		width: 100%;                                                                /* ancho completo */
+		height: 100%;                                                               /* alto completo */
+		max-width: 100%;                                                            /* evita desbordes */
+		padding-top: 8px;                                                           /* separación superior */
+		background-color: rgba(0, 0, 0, 0.4);                                     /* fondo oscuro semitransparente */
+		box-sizing: border-box;                                                     /* caja consistente */
+		cursor: default;                                                            /* cursor normal */
+		z-index: 100;                                                               /* por encima del editor */
+		align-items: flex-start;                                                    /* alinea contenido arriba */
+		justify-content: flex-start;                                                /* alinea contenido a la izquierda */
+		overflow-y: auto;                                                           /* permite scroll vertical si hace falta */
+		overflow-x: hidden;                                                         /* evita scroll horizontal */
+	}
+
+	/* inputs, selects y textareas dentro del modal */
+	#modal_selector_color_whatsapp input,
+	#modal_selector_color_whatsapp select,
+	#modal_selector_color_whatsapp textarea{
+		font-size: 16px !important;                                                 /* fuerza tamaño cómodo y legible */
+	}
+
+	/* contenedor específico e interno del modal */
+	#modal_selector_color_whatsapp,
+	#modal_selector_color_whatsapp .modal-contenido{
+		overflow-x: hidden !important;                                              /* bloquea scroll horizontal */
+	}
+
+	/* contenido interno del modal con scroll vertical */
+	#modal_selector_color_whatsapp .modal-contenido{
+		overflow-y: auto !important;                                                /* permite scroll vertical */
+	}
+
+	/* todos los elementos internos del modal */
+	#modal_selector_color_whatsapp .modal-contenido *{
+		box-sizing: border-box !important;                                          /* evita overflow por padding y bordes */
+		max-width: 100% !important;                                                 /* evita que excedan el ancho del modal */
+	}
+
+	/* caja principal del contenido del modal */
+	.modal-contenido{
+		position: relative;                                                         /* base para elementos internos */
+		z-index: 1001;                                                              /* por encima del overlay */
+		width: 95% !important;                                                      /* ancho casi completo */
+		max-width: 320px !important;                                                /* ancho máximo */
+		max-height: 90% !important;                                                 /* alto máximo visible */
+		margin: 0;                                                                  /* sin margen */
+		padding: 16px !important;                                                   /* padding interno */
+		background-color: white;                                                  /* fondo blanco */
+		border-radius: 10px;                                                        /* redondeo */
+		box-shadow: 0 0 20px #0003;                                               /* sombra suave */
+		display: flex;                                                              /* flex para organizar contenido */
+		flex-direction: column;                                                     /* organización vertical */
+		align-items: center;                                                        /* centra horizontalmente */
+		overflow: auto !important;                                                  /* permite scroll interno si es necesario */
+		animation: fadeIn 0.3s ease-in-out;                                         /* animación de entrada */
+	}
+
+	/* botón/click para cerrar el modal */
+	.cerrar{
+		float: right;                                                               /* intenta alinearse a la derecha */
+		cursor: pointer;                                                            /* cursor de botón */
+		font-size: 24px;                                                            /* tamaño grande */
+		font-weight: bold;                                                          /* negrita */
+	}
+
+	/* hover del botón cerrar */
+	.cerrar:hover{
+		color: #ff0000;                                                           /* cambia a rojo */
+	}
+
+	/* clase para indicar error/alerta con vibración */
+	.vibrar{
+		animation: vibrar 0.4s ease-in-out;                                         /* animación de vibración */
+		border: 3px solid red;                                                    /* borde rojo */
+		box-shadow: 0px 0px 15px rgba(255, 0, 0, 0.7);                            /* sombra roja */
+	}
+
+	/* contenedor general del picker y layout flex */
+	.color-picker,
+	.color-picker-flex{
+		width: 100% !important;                                                     /* ocupa todo el ancho disponible */
+		max-width: 320px !important;                                                /* limita ancho máximo */
+	}
+
+	/* caja base del color picker */
+	.color-picker{
+		padding: 15px;                                                              /* padding interno */
+		background: #fff;                                                         /* fondo blanco */
+		border-radius: 8px;                                                         /* redondeo */
+		text-align: center;                                                         /* centra texto */
+	}
+
+	/* layout para canvas y controles */
+	.color-picker-flex{
+		display: flex;                                                              /* flex para columnas */
+		flex-direction: row;                                                        /* columnas en fila */
+		justify-content: center;                                                    /* centra el conjunto */
+		align-items: flex-start;                                                    /* alinea arriba */
+		flex-wrap: wrap !important;                                                 /* permite bajar en pantallas pequeñas */
+		gap: 32px;                                                                  /* separación entre columnas */
+	}
+
+	/* columna del canvas */
+	.columna-canvas{
+		display: flex;                                                              /* flex */
+		flex-direction: column;                                                     /* organización vertical */
+		align-items: center;                                                        /* centra contenido */
+
+		width: 100% !important;                                                     /* ocupa ancho disponible */
+		min-width: 0 !important;                                                    /* evita overflow en flex */
+		max-width: 100% !important;                                                 /* no excede el ancho */
+	}
+
+	/* columna de controles del picker */
+	.columna-controles{
+		display: flex;                                                              /* flex */
+		flex-direction: column;                                                     /* organización vertical */
+		gap: 8px !important;                                                        /* separación entre controles */
+
+		width: 100% !important;                                                     /* ocupa ancho disponible */
+		min-width: 0 !important;                                                    /* evita overflow */
+		max-width: 100% !important;                                                 /* no excede el ancho */
+	}
+
+	/* canvas dentro del modal */
+	#modal_selector_color_whatsapp canvas{
+		display: block !important;                                                  /* fuerza comportamiento de bloque */
+		width: 100% !important;                                                     /* ancho completo */
+		max-width: 300px !important;                                                /* máximo ancho del canvas */
+		height: 200px !important;                                                   /* alto fijo */
+		margin: 0 auto 8px auto !important;                                         /* centra y deja margen abajo */
+		cursor: crosshair;                                                          /* cursor de selección de color */
+		border: 1px solid #ccc;                                                   /* borde del canvas */
+	}
+
+	/* input range dentro del contenedor slider */
+	.contenedor_slider input{
+		width: 100%;                                                                /* ocupa todo el ancho */
+	}
+
+	/* vista previa del color seleccionado */
+	.preview{
+		width: 100%;                                                                /* ancho completo */
+		height: 40px;                                                               /* alto fijo */
+		margin: 6px 0 !important;                                                   /* margen vertical */
+		border: 1px solid #000;                                                   /* borde negro */
+	}
+
+	/* wrapper de canvas, preview y slider */
+	.contenedor_canvas_preview_slider{
+		margin: 0 !important;                                                       /* elimina margen */
+		padding: 0 !important;                                                      /* elimina padding */
+	}
+
+	/* títulos h3 dentro del modal */
+	#modal_selector_color_whatsapp h3{
+		margin: 6px 0 6px 0 !important;                                             /* margen compacto */
+	}
+
+	/* párrafos dentro del modal */
+	#modal_selector_color_whatsapp p{
+		margin: 4px 0 !important;                                                   /* margen compacto */
+	}
+
+	/* contenedor de opciones/modelos de color */
+	.contenedor_opciones_modelos_color{
+		margin-top: 10px !important;                                                /* separación superior */
+	}
+
+	/* input del valor hexadecimal */
+	#campo_valor_hexadecimal_color{
+		font-size: 16px;                                                            /* tamaño legible */
+	}
+
+	/* contenedor de botones aceptar/cancelar */
+	.contenedor_botones_aceptar_cancelar{
+		display: flex;                                                              /* flex para organizar botones */
+		flex-direction: column;                                                     /* apila botones en columna */
+		align-items: center;                                                        /* centra horizontalmente */
+		justify-content: center;                                                    /* centra verticalmente */
+		gap: 8px;                                                                   /* separación entre botones */
+		margin-top: 6px !important;                                                 /* separación superior */
+	}
+
+	/* botón aceptar y cancelar */
+	#boton_aceptar_color,
+	#boton_cancelar_color{
+		width: 140px;                                                               /* ancho fijo */
+		margin: 0 !important;                                                       /* sin margen */
+		padding: 8px 24px;                                                          /* padding interno */
+		text-align: center;                                                         /* centra texto */
+		font-size: 16px;                                                            /* tamaño legible */
+	}
+
+	/* tooltip general y tooltip del selector modo */
+	.tooltiptext,
+	.tooltip_modo_color{
+		visibility: hidden;                                                         /* oculto por defecto */
+		opacity: 0;                                                                 /* invisible por opacidad */
+		position: absolute;                                                         /* se posiciona sobre el contenedor */
+		left: 50%;                                                                  /* centra horizontalmente */
+		bottom: 120%;                                                               /* aparece arriba del elemento */
+		top: auto;                                                                  /* asegura que no use top */
+		transform: translateX(-50%);                                                /* centra exacto */
+		padding: 5px 8px;                                                           /* padding interno */
+		background-color: #000;                                                   /* fondo negro */
+		color: #fff;                                                              /* texto blanco */
+		text-align: center;                                                         /* centra el texto */
+		font-size: 12px;                                                            /* tamaño del texto */
+		white-space: nowrap;                                                        /* evita salto de línea */
+		border-radius: 5px;                                                         /* esquinas redondeadas */
+		transition: opacity 0.25s ease-in-out;                                      /* transición suave */
+		z-index: 9999;                                                              /* por encima de todo */
+		pointer-events: none;                                                       /* evita interferencia con hover y click */
+	}
+
+	/* muestra tooltip del botón agregar color y selector modo */
+	.contenedor_boton_agregar_color:hover .tooltiptext,
+	.contenedor_selector_modo_color:hover .tooltip_modo_color{
+		visibility: visible;                                                        /* lo hace visible */
+		opacity: 1;                                                                 /* opacidad completa */
+	}
+
+	/* flecha del tooltip general y del selector modo */
+	.tooltiptext::after,
+	.tooltip_modo_color::after{
+		content: "";                                                                /* crea el triángulo */
+		position: absolute;                                                         /* absoluto dentro del tooltip */
+		top: 100%;                                                                  /* lo ubica debajo del tooltip */
+		left: 50%;                                                                  /* centra horizontalmente */
+		transform: translateX(-50%);                                                /* centra exacto */
+		border-width: 5px;                                                          /* tamaño del triángulo */
+		border-style: solid;                                                        /* estilo sólido */
+		border-color: #000 transparent transparent transparent;                   /* triángulo apuntando hacia abajo */
+	}
+
+/* TITULO CARGA DE JAVASCRIPT */
+
+	/* animación de entrada del modal */
+	@keyframes fadeIn{
+		from{ opacity: 0; transform: scale(0.9); }                                  /* inicia transparente y más pequeño */
+		to{ opacity: 1; transform: scale(1); }                                      /* termina visible y con tamaño normal */
+	}
+
+	/* animación de vibración para error */
+	@keyframes vibrar{
+		0%{ transform: translateX(0); }                                             /* inicio */
+		20%{ transform: translateX(-8px); }                                         /* izquierda */
+		40%{ transform: translateX(8px); }                                          /* derecha */
+		60%{ transform: translateX(-6px); }                                         /* izquierda */
+		80%{ transform: translateX(6px); }                                          /* derecha */
+		100%{ transform: translateX(0); }                                           /* vuelve al centro */
+	}
+
+	/* ajustes para pantallas pequeñas */
+	@media (max-width: 520px){
+		#modal_selector_color_whatsapp .color-picker-flex{
+			flex-direction: column !important;                                      /* pone columnas una debajo de otra */
+			align-items: center !important;                                         /* centra contenido */
+		}
+	}
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   ------------------------------------------------ FIN editor_color .CSS ------------------------------------------ 
+   ----------------------------------------------------------------------------------------------------------------- */

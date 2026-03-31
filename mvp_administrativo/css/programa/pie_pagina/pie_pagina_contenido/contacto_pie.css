@@ -1,0 +1,93 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa contacto_pie .CSS ------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO PIE CONTACTO */
+
+    /* contenedor interior para posicionamiento de contacto */
+    .pie_contacto {
+        display: flex; /* posicionamiento flexible */
+        flex-direction: column; /* direccion de elementos en columna */
+        align-content: flex-start; /* posicionamiento vertical central */
+        justify-content: flex-start; /* posicionamiento horizontal central */
+        gap: 0.5rem; /* espacio entre los elementos */
+    }
+
+
+/* TITULO TITULO PIE CONTACTO */
+
+    /* clase para estilo de titulo contacto */
+    .pie_titulo_contacto {
+        margin: 0; /* sin margen */
+        margin-bottom:0.5rem; /* margen inferior */
+    }
+
+
+/* TITULO ENLACE TELEFONO */
+
+    /* clase para el estilo de parrafo de numero de contacto */
+    .pie_numero_contacto {
+        font-size: 1rem; /* tamaño de la fuente */   
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        color: #fff; /* color de la fuente (letras) */
+        letter-spacing: 1px; /* espaciado entre letras */
+        margin: 0; /* sin margen */
+    }
+
+    .pie_numero_contacto:hover {
+        color: #00ffb9; /* color del texto al pasar el mouse */
+        text-decoration: underline; /* subrayado al pasar el mouse */
+    }
+    
+
+/* TITULO ENLACE EMAIL */
+
+    /* clase para el estilo de parrafo de email contacto */
+    .pie_email_contacto {
+        font-size: 1rem; /* tamaño de la fuente */   
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        color: #fff; /* color de la fuente (letras) */
+        letter-spacing: 1px; /* espaciado entre letras */
+        margin: 0; /* sin margen */
+    } 
+
+    .pie_email_contacto:hover {
+        color: #00ffb9; /* color del texto al pasar el mouse */
+        text-decoration: underline; /* subrayado al pasar el mouse */
+    }
+
+    /* Cuando cualquier enlace tenga hover, también afecta al título */
+    .pie_contacto:hover .pie_titulo_contacto,
+    .pie_contacto:focus-within .pie_titulo_contacto,
+    .pie_contacto .enlace_inicio:hover ~ .pie_titulo_contacto {
+        color: #00ffb9;
+    }
+
+    
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa contacto_pie .CSS --------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

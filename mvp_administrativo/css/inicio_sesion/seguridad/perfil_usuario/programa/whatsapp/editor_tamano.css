@@ -1,0 +1,193 @@
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   --------------------------------------------- INICIO editor_tamano .CSS -----------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */
+
+/* TITULO CARGA DE ESTILOS */
+
+	/* Sin código */
+
+/* TITULO BODY */
+
+	/* estilos base para el documento del iframe/editor */
+	html, body{
+		margin: 0;                                               /* elimina margen por defecto del navegador */
+		padding: 0;                                              /* elimina padding por defecto del navegador */
+		width: 200px;                                            /* fija el ancho del documento (tamaño del iframe) */
+		height: 190px;                                           /* fija el alto del documento (tamaño del iframe) */
+		overflow: hidden;                                        /* evita scroll dentro del iframe */
+		background: transparent;                                 /* fondo transparente para integrarse con el contenedor padre */
+		font-family: "Segoe UI", Arial, sans-serif !important;   /* fuente principal del editor */
+	}
+
+/* TITULO VALORES POR DEFECTO */
+
+	/* Sin código */
+
+/* TITULO OBTENCIÓN DE CONFIGURACIÓN (BD) */
+
+	/* Sin código */
+
+/* TITULO CONTENEDOR PRINCIPAL EDITOR TAMAÑO */
+
+	/* contenedor principal del editor de tamaños */
+	.contenedor_editor_tamano_whatsapp{
+		box-sizing: border-box;                                  /* incluye borde y padding dentro del ancho/alto */
+		width: 100%;                                             /* ocupa todo el ancho disponible */
+		height: 100%;                                            /* ocupa todo el alto disponible */
+
+		border: 2px solid #ddd;                                /* borde gris claro para delimitar el panel */
+		padding: 8px;                                            /* espacio interno del contenido */
+		background-color: #ffffff;                             /* fondo blanco del panel */
+		text-align: center;                                      /* centra el texto de los elementos */
+		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);              /* sombra suave para elevar el panel */
+		border-radius: 4px;                                      /* esquinas levemente redondeadas */
+
+		display: flex;                                           /* usa flexbox para organizar el contenido */
+		flex-direction: column;                                  /* apila los elementos en columna */
+		gap: 6px;                                                /* separación entre bloques */
+		align-items: center;                                     /* centra horizontalmente los hijos */
+
+		overflow: visible;                                       /* permite que elementos sobresalgan si es necesario */
+		position: relative;                                      /* base para elementos posicionados/absolutos internos */
+	}
+
+/* TITULO ENCABEZADO DEL EDITOR */
+
+	/* bloque del título/encabezado del editor */
+	.titulo_editor_tamano_whatsapp{
+		display: block;                                          /* se comporta como bloque */
+		align-self: stretch;                                     /* estira para ocupar todo el ancho del contenedor flex */
+
+		text-align: center;                                      /* centra el texto */
+		background-color: #ccc;                                /* fondo gris del encabezado */
+		color: #000;                                           /* texto negro */
+		font-weight: 400;                                        /* peso normal */
+		font-size: 16px;                                         /* tamaño de letra */
+		line-height: 1.2;                                        /* altura de línea para compactar */
+		padding: 12px 8px;                                       /* padding superior/inferior y laterales */
+
+		margin: -8px -8px 6px -8px;                              /* expande sobre el padding del contenedor y deja separación inferior */
+		border-bottom: 1px solid #d6d6d6;                      /* línea inferior separadora */
+	}
+
+	/* párrafos dentro del encabezado */
+	.titulo_editor_tamano_whatsapp p{
+		margin-block: 0;                                         /* elimina margen vertical por defecto del <p> */
+	}
+
+/* TITULO CONTROLES DE TAMAÑO (SELECTOR + SLIDERS) */
+
+	/* bloque que agrupa todos los controles */
+	.bloque_controles_tamano_whatsapp{
+		width: 100%;                                             /* ocupa todo el ancho del contenedor */
+		display: flex;                                           /* flex para organizar el contenido */
+		flex-direction: column;                                  /* apila controles en columna */
+		gap: 8px;                                                /* separación entre selector y slider */
+		align-items: center;                                     /* centra horizontalmente */
+		justify-content: flex-start;                             /* alinea hacia arriba */
+		padding: 2px;                                            /* padding interno leve */
+	}
+
+/* TITULO SELECTOR DE OBJETO A EDITAR */
+
+	/* etiqueta del selector */
+	.etiqueta_selector_tamano_whatsapp{
+		font-size: 12px;                                         /* tamaño de letra pequeño */
+		color: #000;                                           /* color negro */
+		text-align: center;                                      /* centra el texto */
+		width: 100%;                                             /* ocupa todo el ancho */
+	}
+
+	/* select principal (estilo tipo editor_animacion) */
+	.selector_tamano_whatsapp{
+		width: 160px;                                            /* ancho similar al slider */
+		height: 32px;                                            /* altura cómoda para click */
+		border: 1px solid #cfcfcf;                             /* borde gris */
+		border-radius: 6px;                                      /* bordes redondeados */
+		padding: 6px 10px;                                       /* padding interno */
+		font-size: 12px;                                         /* tamaño de letra */
+		background: #fff;                                      /* fondo blanco */
+		outline: none;                                           /* quita borde azul fuerte */
+		cursor: pointer;                                         /* cursor de interacción */
+	}
+
+/* TITULO SLIDERS */
+
+	/* grupo individual: label + slider + valor */
+	.grupo_selector_tamano{
+		width: 100%;                                             /* ocupa todo el ancho disponible */
+		display: flex;                                           /* flex para apilar elementos del grupo */
+		flex-direction: column;                                  /* orden vertical */
+		align-items: center;                                     /* centra elementos */
+		gap: 3px;                                                /* separación entre label/slider/valor */
+		padding: 2px 0;                                          /* padding vertical leve */
+	}
+
+	/* estado oculto (cuando no es el seleccionado) */
+	.grupo_selector_tamano_oculto{
+		display: none;                                           /* oculta completamente el grupo */
+	}
+
+	/* etiqueta (texto) del slider */
+	.etiqueta_tamano_whatsapp{
+		font-size: 12px;                                         /* tamaño de letra pequeño */
+		color: #000;                                           /* color negro */
+		text-align: center;                                      /* centra el texto */
+		width: 100%;                                             /* ocupa todo el ancho para centrar correctamente */
+	}
+
+	/* slider (input type="range") */
+	.selector_rango_tamano_whatsapp{
+		width: 160px;                                            /* ancho fijo del control */
+		cursor: pointer;                                         /* cursor de interacción */
+	}
+
+	/* contenedor del valor numérico (input + px) */
+	.valor_tamano_whatsapp{
+		display: flex;                                           /* pone input y px en línea */
+		align-items: center;                                     /* centra verticalmente */
+		gap: 6px;                                                /* separación entre input y px */
+		font-size: 12px;                                         /* tamaño pequeño */
+		color: #000;                                           /* color negro */
+		line-height: 1.1;                                        /* altura de línea compacta */
+	}
+
+	/* input del selector (con datalist) */
+	.input_tamano_whatsapp{
+		width: 80px;                                             /* ancho del input (compacto) */
+		height: 26px;                                            /* altura cómoda */
+		border: 1px solid #cfcfcf;                             /* borde gris */
+		border-radius: 6px;                                      /* bordes redondeados */
+		padding: 0 8px;                                          /* padding interno */
+		font-size: 12px;                                         /* tamaño de letra */
+		outline: none;                                           /* quita outline fuerte */
+		box-sizing: border-box;                                  /* asegura medidas consistentes */
+		text-align: center;                                      /* centra el número */
+	}
+
+	/* texto "px" al lado del input */
+	.texto_pixeles_whatsapp{
+		font-size: 12px;                                         /* tamaño pequeño */
+		color: #000;                                           /* negro */
+	}
+
+	/* texto informativo: rango permitido debajo del input */
+	.rango_tamano_whatsapp{
+		font-size: 11px;                                         /* texto un poco más pequeño para que no compita con el input */
+		color: #666;                                           /* gris suave para que se vea “pro” y no cargue */
+		margin-top: 2px;                                         /* separa un poquito del input */
+		line-height: 1.1;                                        /* compacto */
+	}
+
+/* TITULO VARIABLES PARA JAVASCRIPT */
+
+	/* Sin código */
+
+/* TITULO CARGA DE JAVASCRIPT */
+
+	/* Sin código */
+
+/* ----------------------------------------------------------------------------------------------------------------- 
+   ----------------------------------------------- FIN editor_tamano .CSS ------------------------------------------
+   ----------------------------------------------------------------------------------------------------------------- */

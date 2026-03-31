@@ -1,0 +1,1359 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa empresa_2 .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO SECCION EMPRESA 2 */
+
+    /* clase contenedora para tamaño y posicion*/
+    .empresa_2_contenedor {
+          width:80%; /* ancho completo */
+          margin: 5% auto; /* centrar horizontalmente */
+          box-sizing: border-box; /* incluir padding y border en el tamaño */
+          background: #00000000; /* fondo transparente */
+    }
+
+
+/* TITULO TEXTO DESCRIPTIVO EMPRESA 2 */
+
+    /* clase para el parrafo dentro de empresa_2 */
+    .empresa_2_texto {
+        width: 100%; /* ancho completo */
+        padding: 0% 5%; /* espacio interno */
+        padding-bottom: 5%; /* espacio interno inferior */
+        margin: 0; /* eliminar márgenes predeterminados */
+        box-sizing: border-box; /* incluir padding y border en el tamaño */
+        font-size: 2.5vh; /* tamaño de fuente */
+        line-height: 1.6; /* altura de línea */
+        color: #ffffff; /* color del texto */
+        text-align: justify; /* justifica el texto */
+        text-align-last: start; /* Centra la última línea */
+        white-space: normal;      /* Permite saltos de línea automáticos */
+        overflow-wrap: break-word;/* Fuerza el salto de palabra si es necesario */
+        word-break: break-word;   /* Rompe palabras largas si es necesario */
+    }
+
+    /* media query para moviles */
+    @media (max-width: 767px) {
+
+        /* centra el texto en moviles */
+        .empresa_2_texto {
+            text-align: center; /* centra el texto */
+            text-align-last: center; /* centra la última línea */
+            font-size: 1.5vh;
+        }
+
+    }
+
+    /* clase para el mensaje de error en la descripción */
+    .error_descripcion {
+        color: #ff0000; /* color rojo para el mensaje de error */
+        font-size: 1.5vh; /* tamaño de fuente para el mensaje de error */
+        text-align: center; /* centrar el texto del mensaje de error */
+        margin: 5vh 0vw; /* margen inferior para separar del contenido */
+    }
+
+
+/* TITULO TITULO CAJAS EMPRESA 2 */
+
+    /* clase para el titulo dentro de empresa_2 */
+    .empresa_2_titulo {
+        font-size: 2vh; /* tamaño de fuente */
+        font-weight: 600; /* peso de fuente */
+        color: #ffffff; /* color del texto */
+        margin: 0; /* eliminar márgenes predeterminados */
+        text-align: center; /* alinear texto al centro */
+        overflow-wrap: break-word; /* permitir que las palabras se dividan para evitar desbordamientos */
+        word-break: break-word; /* permitir que las palabras se dividan para evitar desbordamientos */
+        white-space: normal; /* permitir que las palabras se dividan para evitar desbordamientos */
+    }
+
+
+/* TITULO CAJAS EMPRESA 2 */
+
+    /* clase contenedora de las cajas de productos para empresa_2 */
+    .empresa_2_items_contenedor {
+        display: flex; /* contenedor flexible para las cajas */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: flex-start; /* alinear al inicio verticalmente */
+        gap: 3vh; /* espacio entre las cajas */
+        margin: 3vh 0; /* margen vertical */
+        flex-wrap: wrap; /* permitir que las cajas se envuelvan */
+    }   
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor {
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(1, 1fr); /* tres columnas de igual tamaño */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor {
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(2, 1fr); /* tres columnas de igual tamaño */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor {
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(2, 1fr); /* tres columnas de igual tamaño */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+        
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor {
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(3, 1fr); /* tres columnas de igual tamaño */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor {
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(3, 1fr); /* tres columnas de igual tamaño */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+            margin-left: 5vh; /* margen izquierdo */
+            margin-right: 5vh; /* margen derecho */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor { 
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(3, 1fr); /* tres columnas de igual tamaño */
+            gap: 3vh; /* espacio entre las cajas */
+            margin-left: 5vh; /* margen izquierdo */
+            margin-right: 5vh; /* margen derecho */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+
+        /* clase contenedora de las cajas de productos para empresa_2 */
+        .empresa_2_items_contenedor { 
+            display: grid; /* disposicion del contenedor en cuadricula   */
+            grid-template-columns: repeat(3, 1fr); /* tres columnas de igual tamaño */
+            gap: 3vh; /* espacio entre las cajas */
+            margin-left: 5vh; /* margen izquierdo */
+            margin-right: 5vh; /* margen derecho */
+            justify-items: center; /* centrar horizontalmente los items dentro de cada celda */
+        }
+    }
+
+
+    /* clase para estilo visual de la caja */
+    .empresa_2_caja {
+        display: grid; /* mostrar como cuadrícula */
+        grid-template-rows: 0.1fr 1fr 0.1fr; /* definir tres filas con proporciones específicas */
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura fija */
+        border: 1px solid #d2d2d2; /* borde sólido de 1px color gris claro */
+        border-radius: 8px; /* bordes redondeados */
+        color: #ffffff; /* color del texto */
+        background: #00193c; /* color de fondo */
+        border: 2px 2px 2px 0 solid #d2d2d2; /* borde personalizado */
+        overflow: hidden; /* ocultar cualquier parte de la imagen que se salga del contenedor */
+        aspect-ratio: 1/1; /* mantener proporción cuadrada */
+    }
+
+    /* clase para el efecto al pasar el mouse en la caja */
+    .empresa_2_caja:hover {
+        background: #002949; /* color de fondo al pasar el cursor */
+        color: #00ffb9; /* color del texto al pasar el cursor */
+    }
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        .empresa_2_caja {
+            width: 100%; 
+            height: 100%; 
+        }
+    }
+    
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+
+        .empresa_2_caja {
+            width: 100%; 
+            height: 100%; 
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+
+        .empresa_2_caja {
+            width: 90%;
+            height: 90%; 
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+
+        .empresa_2_caja {
+            width: 100%; 
+            height: 100%; 
+        }
+    }
+    
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+        
+        .empresa_2_caja {
+            width: 100%; 
+            height: 100%; 
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+                
+        .empresa_2_caja {
+            width: 100%; 
+            height: 100%; 
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .empresa_2_caja {
+            width: 90%; 
+            height: 90%; 
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                
+        .empresa_2_caja {
+            width: 90%; 
+            height: 90%; 
+        }
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .empresa_2_caja {
+            width: 90%; 
+            height: 90%; 
+        }
+    }
+
+    /* clase para el titulo dentro de empresa_2 */
+    .empresa_2_cajatitulo {
+        padding-top: 2%; /* espaciado interno superior */
+        padding-bottom: 2%; /* espaciado interno inferior */
+        font-size: 2vh; /* tamaño de fuente */
+        font-weight: bold; /* grosor de fuente */
+        text-align: center; /* alinear texto al centro */
+        border-bottom: 3px solid #d2d2d2; /* borde inferior */
+    }
+
+    /* clase para el contenedor de la imagen */
+    .empresa_2_imagen {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa */
+        display: flex; /* mostrar como flex */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        position: relative; /* posición relativa para posicionamiento interno */
+        overflow: hidden; /* ocultar cualquier parte de la imagen que se salga del contenedor */
+    }
+
+    /* clase para la imagen dentro de empresa_2 */
+    .empresa_2_imagen img {
+        width: 90%;      /* ocupa todo el ancho del contenedor */
+        height: 90%;     /* ocupa todo el alto del contenedor */
+        display: block; /* eliminar espacio debajo de la imagen */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+
+    /* clase para el efecto al pasar el mouse sobre la imagen */
+    .empresa_2_imagen img:hover {
+        transform: scale(1.05); /* aumentar el tamaño de la imagen al pasar el mouse */
+        transition: transform 0.3s ease; /* transición suave para el efecto de zoom */
+    }
+
+    /* clase para el contenedor del boton dentro de empresa_2 */
+    .empresa_2_boton {
+        height: 50px; /* altura fija para el botón */
+        width: 100%; /* ancho completo */
+        position:relative; /* posición relativa para posicionamiento interno */
+        display: flex ;  /* mostrar como flex */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        border-top: 2px solid #d2d2d2; /* borde superior */
+    }
+
+    /* clase para el boton "ver mas" dentro de empresa_2 */
+    .empresa_2_ver_mas {
+        height: 70%; /* altura completa del contenedor */
+        width: auto; /* ancho automático */
+        position:relative; /* posición relativa para posicionamiento interno */
+        display: flex ; /* mostrar como flex */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        font-size: 1.5vh; /* tamaño de fuente */
+        text-align: center; /* alinear texto al centro */
+        text-decoration: none; /* sin decoración de texto */
+        font-weight: 500; /* grosor de fuente */
+        border: 1px solid #00cccc; /* sin borde */
+        border-radius: 8px; /* bordes redondeados */
+        background: none; /* sin fondo */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+        color: #00cccc; /* color del texto */
+    }
+
+    /* clase para el estilo visual al pasar el mouse sobre el boton */
+    .empresa_2_ver_mas:hover {
+        background: #00ffb9; /* color de fondo azul oscuro al pasar el mouse */
+        color: #000; /* color del texto al pasar el mouse */
+    }
+
+
+/* TITULO PAGINADOR */
+
+        /* clase para el contenedor del paginador */
+        .empresa_2_paginador {
+            display: flex; /* mostrar como flex */
+            justify-content: center; /* centrar horizontalmente */
+            align-items: center; /* centrar verticalmente */
+            gap: 1vh; /* espacio entre los enlaces del paginador */
+            margin-top: 3vh; /* margen superior para separar del contenido */
+        }
+    
+        /* clase para los enlaces del paginador */
+        .empresa_2_paginador a {
+            padding: 0.5vh 1vh; /* espacio interno para los enlaces */
+            text-decoration: none; /* sin decoración de texto */
+            color: #ffffff; /* color del texto de los enlaces */
+            border: 1px solid #d2d2d2; /* borde sólido de 1px color gris claro */
+            border-radius: 4px; /* bordes redondeados para los enlaces */
+            transition: background-color 0.2s, color 0.2s; /* transición suave para el cambio de color y fondo */
+        }
+    
+        /* clase para el estilo visual al pasar el mouse sobre los enlaces del paginador */
+        .empresa_2_paginador a:hover {
+            background-color: #00193c; /* color de fondo al pasar el mouse sobre los enlaces */
+            color: #fff; /* color del texto al pasar el mouse sobre los enlaces */
+        }
+
+        @media (min-width: 768px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .empresa_2_paginador {
+                grid-column: 1 / span 2; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+        @media (min-width: 1200px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .empresa_2_paginador {
+                grid-column: 1 / span 3; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+
+        .error_producto {
+            color: #ff0000; /* color rojo para el mensaje de error */
+            font-size: 1.5vh; /* tamaño de fuente para el mensaje de error */
+            text-align: center; /* centrar el texto del mensaje de error */
+            width: auto;
+            justify-self: center;
+        }
+
+        @media (min-width: 768px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .error_producto {
+                grid-column: 1 / span 2; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+        @media (min-width: 1200px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .error_producto {
+                grid-column: 1 / span 3; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+        .error_marca {
+            color: #ff0000; /* color rojo para el mensaje de error */
+            font-size: 1.5vh; /* tamaño de fuente para el mensaje de error */
+            text-align: center; /* centrar el texto del mensaje de error */
+            margin-top: 2vh; /* margen superior para separar del contenido */
+        }
+
+        @media (min-width: 768px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .error_marca {
+                grid-column: 1 / span 2; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+        @media (min-width: 1200px) {
+
+            /* clase para el contenedor del paginador en pantallas grandes */
+            .error_marca {
+                grid-column: 1 / span 3; /* ocupar las dos columnas(horizontal) */
+                grid-row: 4; /* colocar el paginador en la cuarta fila */
+            }
+        }
+
+
+
+/* TITULO MODAL EMPRESA 2 */
+
+    /* clase Modal fondo para fondo negro y posicionamiento*/
+    .empresa_2_modal {
+        display: none; /* no muestra por defecto */
+        position: fixed; /* posición fija para que el modal se mantenga en su lugar */
+        z-index: 2000; /* nivel de apilamiento para que el modal esté por encima de otros elementos */
+        left: 0; /* posicion para centrar horizontal */
+        top: 0; /* posicion para centrar vertical */
+        width: 100vw; /* ancho total completo de la ventana */
+        height: 100vh; /* altura total completa de la ventana */
+        background: #000000ce; /* fondo negro semi-transparente */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        animation: fadeInModalBg 0.3s; /* animación de aparición del fondo del modal */
+    }
+    
+    /* keyframe para animacion */
+    @keyframes fadeInModalBg {
+      from { background: rgba(0, 25, 60, 0); } /* inicio de la animación con fondo transparente */
+      to   { background: rgba(0, 25, 60, 0.85); } /* fin de la animación con fondo semi-transparente */
+    }
+
+
+/* TITULO MARCO MODAL EMPRESA 2 */
+
+    /* clase modal con fondo blanco para separar elementos interiores */
+    .empresa_2_modal_contenido {
+        background: #fff; /* fondo blanco para el contenido del modal */
+        margin: 0 auto; /* centrar horizontalmente */
+        padding: 1% 1%; /* espacio interno alrededor del contenido */
+        border-radius: 18px; /* bordes redondeados */
+        width: 90vw; /* ancho máximo del modal */
+        height: 70vh; /* altura automática para ajustarse al contenido */
+        gap: 2vh; /* espacio entre los elementos del modal */
+        text-align: center; /* alinear texto al centro */
+        position: relative; /* posición relativa para posicionamiento interno */
+        display: flex; /* disposicion flexible  */             
+        flex-direction: column; /* Columna vertical */
+        align-items: center; /* Centrado horizontal */
+        justify-content: start; /* Arriba */
+        overflow: auto; /* permitir desplazamiento si el contenido excede la altura máxima */
+        animation: modalPopIn 0.35s cubic-bezier(.68,-0.55,.27,1.55); /* animación de aparición del modal */
+        padding: 2vh 1vw; /* espacio interno */
+        z-index: 999; /* nivel de apilamiento */
+    }
+    
+    /* keyframe para animacion */
+    @keyframes modalPopIn {
+        0%   { transform: scale(0.8) translateY(40px); opacity: 0; }  /* estado inicial de la animación */
+        100% { transform: scale(1) translateY(0); opacity: 1; } /* estado final de la animación */
+    }
+
+    @media (min-width: 1200px) {
+
+        .empresa_2_modal_contenido {
+            display: grid; /* disposicion en cuadricula */
+            grid-template-rows: auto auto auto auto; /* definir filas con proporciones específicas */
+            grid-template-columns: 1fr 1fr; /* definir dos columnas de tamaño automático */
+            width: 80vw; /* ancho del modal ajustado para pantallas grandes */
+            height: 70vh; /* altura del modal ajustada para pantallas grandes */
+            column-gap: 2vh; /* espacio entre columnas */
+            align-items: start; /* alinear los elementos al inicio verticalmente */
+            overflow: hidden; /* ocultar el desbordamiento para evitar scroll en pantallas grandes */
+        }
+    }
+
+
+/* TITULO BOTON CERRAR MODAL */
+
+    /* clase para estilos visuales y posicionamiento de el botón cerrar modal*/
+    .empresa_2_modal_cerrar {
+        color: #000000; /* color del texto del botón cerrar */
+        position: absolute; /* posición absoluta para colocar el botón en la esquina */
+        top: 12px; /* posición en la esquina superior derecha junto a right*/ 
+        right: 22px; /* posición en la esquina superior derecha */
+        font-size: 3vh; /* tamaño de fuente del botón cerrar */
+        font-weight: bold; /* grosor de fuente del botón cerrar */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+        z-index: 10; /* nivel de apilamiento para que el botón esté por encima de otros elementos */
+    }
+
+    /* clase para efecto visual al pasar el mouse por arriba */
+    .empresa_2_modal_cerrar:hover {
+        color: #ff0055; /* color del texto del botón cerrar al pasar el mouse */
+    }
+
+
+/* TITULO CODIGO MODAL */
+
+    /* clase para posicionamiento del texto identificador del codigo */
+    .empresa_2_modal_codigo {
+        position: relative; /* posición relativa para posicionamiento interno */
+        font-size: 1.5vh; /* tamaño de fuente del código del modal */
+        font-weight: 400; /* grosor de fuente del código del modal */
+        color: #000000; /* color del texto del código del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del código del modal */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+
+    /* clase para estilo visual del texto del codigo */
+    .codigo_label {
+        font-size: 2vh; /* tamaño de fuente de la etiqueta del código del modal */
+        font-weight: bold; /* grosor de fuente de la etiqueta del código del modal */
+        color: #000000; /* color del texto de la etiqueta del código del modal */
+    }
+
+    @media (min-width: 1200px) {
+
+        .codigo_label {
+            font-size: 3vh; /* tamaño de fuente de la etiqueta del código del modal ajustado para pantallas grandes */;
+        }
+
+        .empresa_2_modal_codigo {
+          grid-column: 2 / 2; /* ocupa la primer fila(horizontal) */
+          grid-row: 1; /* ocupa la primer columna(vertical) */
+          justify-self: center; /* alinear el código a la izquierda dentro de su celda */
+          align-self: center; /* centrar el código verticalmente dentro de su celda */
+          font-size: 2vh; /* tamaño de fuente del código del modal ajustado para pantallas grandes */
+        }
+    }
+    
+
+/* TITULO TITULO MODAL */
+
+    /* clase para posicionamiento y estilo visual del titulo del modal */
+    .empresa_2_modal_titulo {
+        margin: 0;
+        padding: 0;
+        position: relative; /* posición relativa para posicionamiento interno */
+        top: 0; /* mantener el título en su posición original */
+        font-size: 3vh; /* tamaño de fuente del título del modal */
+        font-weight: 700; /* grosor de fuente del título del modal */
+        color: #00193c; /* color del texto del título del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras del título del modal */
+    }
+
+        /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        .empresa_2_modal_titulo { 
+          grid-column: 1 / 2; /* ocupa las dos columnas(horizontal) */
+          grid-row: 1 ; /* ocupa la segunda fila(vertical) */
+          justify-self: center;  /* centrar el título horizontalmente dentro de su celda */
+          align-self: end;
+        }
+    }
+
+
+/* TITULO SUBTITULO MODAL */
+
+    /* clase para contenedor del subtítulo del modal */
+    .empresa_2_subtitulo_contenedor {
+        align-items: center;
+        justify-items: center;
+        position: relative;
+        width: 95%;
+        height: 5vh;
+    }
+
+    .empresa_2_subtitulo_marco {
+        display: flex;
+        flex-direction: row;
+        height: 100%;
+        overflow-y: auto;
+    }
+
+
+
+    /* clase para estilo visual del subtítulo del modal */
+    .empresa_2_modal_subtitulo {
+        display: -webkit-box; /* disposicion de caja navegador */
+        -webkit-box-orient: vertical; /* orientacion vertical */
+        overflow: hidden; /* desborde oculto */
+        text-overflow: ellipsis; /* mostrar puntos suspensivos al cortar el texto */
+        word-break: break-word; /* permite ajustar el texto haciendolo pasar a la siguiente linea */
+        position: relative; /* Necesario para el botón absoluto */
+        font-size: 2vh;
+        color: #000000;
+        margin: 0;
+        padding: 0;
+        padding-right: 5vh; /* espacio para el botón "ver más" */
+    }
+
+    /* clase para posicionar y ocultar el boton ver mas */
+    .boton_mas_subtitulo {
+        display: none;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        align-self: end;
+        background: none;
+        border: none;
+        color: #00cccc;
+        font-weight: bold;
+        font-size: 2vh;
+        cursor: pointer;
+        text-decoration: underline;
+        padding: 0;
+        margin: 0;
+        z-index: 2;
+    }
+
+
+    /* clase para cambiar el estilo visual al pasar el mouse */
+    .boton_mas_subtitulo:hover {
+        scale: 1.1; /* aumentar ligeramente el tamaño del botón al pasar el mouse */
+    }
+    
+    /* clase para estado expandido del subtítulo */
+    .empresa_2_modal_subtitulo.is-expanded {
+        -webkit-line-clamp: unset;
+        overflow: visible;
+        display: inline;
+        white-space: normal;
+        padding-right: 0;
+        height: 5vh;
+    }
+
+    .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+        position: static;
+        display: inline;
+        vertical-align: baseline;
+        padding-left: 2%;
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+                
+        /* clase para el responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 1; /* limita el maximo de lineas de texto*/
+        }
+
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {        
+        
+        /* clase para el responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        /* clase para el responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        /* clase responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+
+        /* clase para el boton ver mas */
+        .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+            padding-left: 2%;
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+                
+        /* clase responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+                
+        /* clase para el boton ver mas */
+        .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+            padding-left: 2%;
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+                
+        .empresa_2_subtitulo_contenedor {
+            grid-column: 1 / 2; /* ocupa las dos columnas(horizontal) */
+            grid-row: 2 ; /* ocupa la tercer fila(vertical) */
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+        }
+
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+            text-align: justify; /* justificar el texto del subtítulo del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea del subtítulo del modal en pantallas grandes */
+            padding: 0%;
+            padding-right: 4vh; /* espacio interno derecho para el boton mas */
+        } 
+
+        .empresa_2_subtitulo_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: end;
+        }
+
+        .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+            padding-left: 2%;
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .empresa_2_subtitulo_contenedor {
+            grid-column: 1 / 2; /* ocupa las dos columnas(horizontal) */
+            grid-row: 2 ; /* ocupa la tercer fila(vertical) */
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+        }
+
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 3; /* limita el maximo de lineas de texto*/
+            text-align: justify; /* justificar el texto del subtítulo del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea del subtítulo del modal en pantallas grandes */
+            padding: 0%;
+            padding-right: 5vh; /* espacio interno derecho para el boton mas */
+        }
+                
+        .empresa_2_subtitulo_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: end;
+        }
+
+        .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+            padding-left: 2%;
+        }
+
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                
+        .empresa_2_subtitulo_contenedor {
+            grid-column: 1 / 2; /* ocupa las dos columnas(horizontal) */
+            grid-row: 2 ; /* ocupa la tercer fila(vertical) */
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+        }
+
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto */
+            text-align: justify; /* justificar el texto del subtítulo del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea del subtítulo del modal en pantallas grandes */
+            padding: 0%;
+            padding-right: 4vh; /* espacio interno derecho para el boton mas */
+        }  
+                
+        .empresa_2_subtitulo_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: end;
+        }
+
+        .empresa_2_modal_subtitulo.is-expanded .boton_mas_subtitulo {
+            padding-left: 2%;
+        }
+        
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+        
+        /* clase responsive del subtitulo */
+        .empresa_2_modal_subtitulo {
+            -webkit-line-clamp: unset; /* elimina el maximo de lineas de texto en pantallas grandes */
+            overflow: visible;  /* permite desborde al mostrar */
+            text-align: justify; /* Justifica el texto en pantallas más grandes */
+        }
+        
+    }
+
+    
+/* TITULO IMAGEN MODAL */
+
+
+    /* clase para el contenedor principal de la imagen y el carrusel del modal */
+    .empresa_2_modal_imagen_contenedor {
+        position: relative; /* posición relativa para posicionamiento interno */
+        display: flex; /* disposición flexible para centrar la imagen */
+        align-items: center; /* centrar verticalmente la imagen */
+        justify-content: center; /* centrar horizontalmente la imagen */
+        flex-direction: column; /* organizar la imagen y el carrusel en columna */
+        gap: 1vh; /* espacio entre los elementos */
+        width: 100%; /* ancho del contenedor*/
+        height: 100%; /* alto del contenedor*/
+    }
+
+    @media (min-width: 1200px) {
+
+        /* posiciona en el modal responsivo */
+        .empresa_2_modal_imagen_contenedor {
+          grid-column: 1; /* ocupa la primera columna(horizontal) */
+          grid-row: 3 ; /* ocupa la cuarta fila(vertical) */
+        }
+    }
+
+
+    /* clase marco contenedor para estilo visual */
+    .empresa_2_modal_imagen_marco {
+        display: flex; /* posicion flexible */
+        flex-direction: column; /* organizar en columna */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        width: 95%; /* ancho del marco de la imagen del modal */
+        height: 100%; /* alto del marco de la imagen del modal */
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.308); /* sombra para dar profundidad al marco de la imagen del modal */
+        background: #ffffff; /* fondo blanco para el marco de la imagen del modal */
+    }
+
+    /* clase contenedora de la imagen del modal para evitar desbordes */
+    .empresa_2_img_contenedor {
+        width: 80%; /* ancho del contenedor de la imagen del modal */
+        height: 30vh; /* alto del contenedor de la imagen del modal */
+        overflow: hidden; /* ocultar el contenido que desborda */
+        flex: 0 0 auto; /* evita que el contenedor se encoja o crezca según la imagen */
+    }
+
+    /* clase para ajustar el tamaño de la imagen y posicionarla */
+    .empresa_2_modal_imagen {
+        width: 100%; /* ancho de la imagen del modal */
+        height: 80%; /* alto de la imagen del modal */
+        object-fit: contain; /* ajustar el tamaño de la imagen para que entre en su contenedor */
+        object-position: center center; /* posicionar la imagen en el centro */
+        transform: translateY(12.5%); /* ajustar la posición vertical de la imagen para centrarla dentro del marco */
+        
+    }
+
+    /* clase contenedora del carrusel*/
+    .carrusel_contenedor {
+        display: flex; /* posición flexible */
+        flex-direction: row; /* organizar en fila */
+        align-items: center; /* centrar verticalmente */
+        justify-content: center; /* centrar horizontalmente */
+        width: 100%; /* ancho del contenedor del carrusel */
+        height: 100%; /* alto del contenedor del carrusel */
+        gap: 0.5vh; /* espacio entre las imágenes del carrusel */
+    }
+
+    /* clase contenedor marco de las imágenes del carrusel para evitar desbordes*/
+    .carrusel_imagenes {
+        align-items: center; /* centrar verticalmente */
+        overflow: hidden; /* ocultar el contenido que desborda */
+        width: fit-content; /* ajustar el ancho al contenido de las imágenes del carrusel */
+    }
+
+
+    /* clase para las miniaturas del carrusel */
+    .carrusel_imagenes img.carrusel_miniatura {
+      width: 5vh; /* ancho de las miniaturas del carrusel */
+      height: 5vh; /* alto de las miniaturas del carrusel */
+      object-fit: cover; /* ajustar el tamaño de las miniaturas para que entren en su contenedor */
+      border: 0.5vh solid transparent; /* borde transparente para las miniaturas del carrusel */
+      margin: 0 0.5vh; /* margen horizontal para las miniaturas del carrusel */
+      cursor: pointer; /* cursor puntero para indicar interactividad */
+    }
+
+    .carrusel_imagenes img.carrusel_miniatura.active {
+      border-color: #000000; /* color del borde para la miniatura activa */
+    }
+
+    .carrusel_imagenes img.carrusel_miniatura:hover {
+      border-color: #3b21af; /* color del borde para la miniatura al pasar el mouse */
+
+    }
+
+     /* clase para el estilo visual de las flechas del carrusel */
+     .carrusel_anterior {
+        font-size: 3vh; /* tamaño de fuente de las flechas del carrusel */
+        color: #00193c; /* color de las flechas del carrusel */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        background: transparent; /* fondo transparente para las flechas del carrusel */
+        border: 0.5vh solid transparent; /* borde transparente para las flechas del carrusel */
+    }
+
+    .carrusel_siguiente {
+        font-size: 3vh; /* tamaño de fuente de las flechas del carrusel */
+        color: #00193c; /* color de las flechas del carrusel */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        background: transparent; /* fondo transparente para las flechas del carrusel */
+        border: 0.5vh solid transparent; /* borde transparente para las flechas del carrusel */
+    }
+   
+
+/* TITULO DESCRIPCION MODAL */
+
+    .empresa_2_descripcion_contenedor {
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* organizar los elementos en columna */
+        align-items: center; /* centrar horizontalmente */
+        gap: 1vh; /* espacio entre la descripción y el botón "ver más" */
+        width: 100%; /* ancho completo del contenedor de la descripción del modal */
+        height: auto; /* altura automática para ajustarse al contenido de la descripción del modal */
+    }
+
+
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+        .empresa_2_descripcion_contenedor {
+            grid-column: 2 / 2; /* ocupa la segunda columna(horizontal) */
+            grid-row: 3 / span 2; /* ocupa la cuarta fila(vertical) */
+            justify-self: center; /* centrar la descripción horizontalmente dentro de su celda */
+            align-self: start; /* centrar la descripción verticalmente dentro de su celda */
+            justify-content: center; /* centrar el contenido dentro del contenedor de la descripción */
+            text-align: center; /* alinear el texto de la descripción a la izquierda */
+        }
+    }
+
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .empresa_2_descripcion_contenedor {
+            grid-column: 2 / 2; /* ocupa la segunda columna(horizontal) */
+            grid-row: 3 / span 2; /* ocupa la cuarta fila(vertical) */
+            justify-self: center; /* centrar la descripción horizontalmente dentro de su celda */
+            align-self: start; /* centrar la descripción verticalmente dentro de su celda */
+            justify-content: center; /* centrar el contenido dentro del contenedor de la descripción */
+            text-align: center; /* alinear el texto de la descripción a la izquierda */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+
+        .empresa_2_descripcion_contenedor {
+            grid-column: 2 / 2; /* ocupa la segunda columna(horizontal) */
+            grid-row: 3 / span 2; /* ocupa la cuarta fila(vertical) */
+            justify-self: center; /* centrar la descripción horizontalmente dentro de su celda */
+            align-self: start; /* centrar la descripción verticalmente dentro de su celda */
+            justify-content: center; /* centrar el contenido dentro del contenedor de la descripción */
+            text-align: center; /* alinear el texto de la descripción a la izquierda */
+        }
+    }
+
+
+    .empresa_2_descripcion_texto {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-items: center;
+        position: relative; /* posición relativa para posicionamiento interno */
+        width: 90%; /* ancho completo del contenedor de la ficha técnica del modal */
+        height: 15vh;  /* alto */
+        overflow-y: auto; /* permitir desplazamiento vertical si el contenido excede la altura del contenedor de la descripción del modal */
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+        .empresa_2_descripcion_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: center;
+            padding: 0;
+            padding-left: 2%;
+            padding-right: 5%;
+        }
+    }
+    
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .empresa_2_descripcion_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: center;
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                                 
+        .empresa_2_descripcion_texto {
+            display: flex;
+            flex-direction: row;
+            align-items: end;
+            justify-content: center;
+            padding: 0;
+            padding-left: 2%;
+            padding-right: 5%;
+        }
+    }
+
+
+
+    /* clase para posicionamiento y estilo visual de Descripción del modal */
+    .empresa_2_modal_descripcion {
+        display: -webkit-box; /* disposicion de caja navegador */
+        -webkit-box-orient: vertical; /* orientacion vertical */
+        overflow: hidden; /* desborde oculto */
+        text-overflow: ellipsis; /* mostrar puntos suspensivos al cortar el texto */
+        word-break: break-word; /* permite ajustar el texto haciendolo pasar a la siguiente linea */
+        top: 0%; /* ajustar la posición vertical de la descripción */
+        font-size: 2vh; /* tamaño de fuente de la descripción del modal */
+        font-weight: 400; /* grosor de fuente de la descripción del modal */
+        color: #000000; /* color del texto de la descripción del modal */
+        letter-spacing: 0.5px; /* espaciado entre letras de la descripción del modal */
+        position: relative; /* posición relativa para posicionamiento interno */
+        text-align: center; /* justificar el texto de la descripción del modal */
+        text-align-last: start; /* centrar la última línea de la descripción del modal */
+        align-self: center; /* alinear la descripción al inicio verticalmente */
+        margin:0; /* eliminar márgenes predeterminados */
+        padding-right: 2vh; /* espacio para el botón "ver más" */
+    }
+
+
+    /* clase para posicionar y ocultar el boton ver mas */
+    .boton_mas_descripcion {
+        display: none;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        align-self: end;
+        background: none;
+        border: none;
+        color: #00cccc;
+        font-weight: bold;
+        font-size: 2vh;
+        cursor: pointer;
+        text-decoration: underline;
+        padding: 0;
+        margin: 0;
+        z-index: 2;
+    }
+
+
+    /* clase para cambiar el estilo visual al pasar el mouse */
+    .boton_mas_descripcion:hover {
+        scale: 1.1; /* aumentar ligeramente el tamaño del botón al pasar el mouse */
+    }
+
+
+    /* clase boton más para estado expandido de la descripción */
+    .empresa_2_modal_descripcion.is-expanded {
+        -webkit-line-clamp: unset;
+        overflow: visible;
+        display: inline;
+        white-space: normal;
+        padding-right: 0;
+    }
+
+
+    .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+        position: static;
+        display: inline;
+        vertical-align: baseline;
+        padding-left: 2%;
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+        
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 2; /* limita el maximo de lineas de texto*/
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 3; /* limita el maximo de lineas de texto*/
+        }
+
+        .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+            padding-left: 2%;
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 3; /* limita el maximo de lineas de texto*/
+        }
+                
+        .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+            padding-left: 2%;
+        }
+    }
+    
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 4; /* limita el maximo de lineas de texto*/
+            text-align: justify; /* justificar el texto de la descripción del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea de la descripción del modal en pantallas grandes */
+            padding-right: 4vh;
+        }
+
+        .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+            padding-left: 2%;
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 4; /* limita el maximo de lineas de texto*/
+            text-align: justify; /* justificar el texto de la descripción del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea de la descripción del modal en pantallas grandes */
+            padding: 0;
+            padding-left: 2%;
+            padding-right: 5%;
+        }
+
+        .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+            padding-left: 2%;
+        }
+    }
+
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: 5; /* limita el maximo de lineas de texto*/
+            text-align: justify; /* justificar el texto de la descripción del modal en pantallas grandes */
+            text-align-last: start; /* centrar la última línea de la descripción del modal en pantallas grandes */
+            padding-right: 4vh; /* espacio interno derecho para el boton mas */
+        }
+                                 
+        .empresa_2_modal_descripcion.is-expanded .boton_mas_descripcion {
+            padding-left: 2%;
+        }
+
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .empresa_2_modal_descripcion {
+            -webkit-line-clamp: unset; /* elimina el maximo de lineas de texto en pantallas grandes */
+            overflow: visible; /* permite desborde al mostrar */
+            text-align: justify; /* Justifica el texto en pantallas más grandes */
+        }
+        
+    }
+
+/* TITULO FICHA TECNICA MODAL */
+
+    /* clase para posicionar la tabla de la ficha tecnica */
+    .empresa_2_modal_ficha_tecnica {
+        display: flex; /* mostrar como flex */
+        margin-top: 2vh;
+        color: black; /* color del texto para el checkbox y la etiqueta */
+        font-size: 2vh; /* tamaño de fuente para el checkbox y la etiqueta */
+        font-weight: 500; /* grosor de fuente para el checkbox y la etiqueta */
+        cursor: pointer; /* cursor puntero para indicar interactividad */
+        width: 90%; /* ancho completo del contenedor de la ficha técnica del modal */
+        height: 20vh;
+        overflow-y: auto; /* permitir desplazamiento vertical si el contenido excede la altura del contenedor de la ficha técnica del modal */
+        transform: translateX(2.5%);
+        scrollbar-color: #000000 #00193c00; /* Firefox */
+    }
+
+    @media (min-width: 1200px) {
+
+        .empresa_2_modal_ficha_tecnica {
+          grid-column: 2; /* ocupa las dos columnas(horizontal) */
+          grid-row: 4; /* ocupa la sexta fila(vertical) */
+          justify-self: center; /* centrar la ficha técnica horizontalmente dentro de su celda */
+          align-self: start; /* alinear la ficha técnica al inicio verticalmente dentro de su celda */
+        }
+    }
+
+    /* clase para la tabla */
+    .empresa_2_ficha_tecnica_tabla {
+        width: 90%; /* ancho de la tabla */
+        border-collapse: collapse; /* colapsar bordes de la tabla para estilo visual*/
+        border-radius: 10px; /* bordes redondeados de la tabla */
+        background: #f4f8fa; /* color de fondo de la tabla */
+        overflow: hidden; /* ocultar cualquier parte de la tabla que se salga del contenedor */
+        box-shadow: 0 2px 12px #00193c22; /* sombra de la tabla */
+        font-size: 2vh; /* tamaño de fuente de la tabla */
+    }
+
+    /* clase para ajustar el tamaño de las celdas de la tabla */
+    .empresa_2_ficha_tecnica_tabla th,
+    .empresa_2_ficha_tecnica_tabla td {
+        padding: 0.7rem 1rem;   /* espacio interno para celdas de la tabla */
+        text-align: left;   /* alinear el texto de las celdas a la izquierda */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .empresa_2_ficha_tecnica_tabla th {
+        background: #00193c; /* color de fondo para los encabezados de la tabla */
+        color: #fff; /* color del texto para los encabezados de la tabla */
+        font-weight: 600; /* grosor de fuente para los encabezados de la tabla */
+        border-bottom: 2px solid #00cccc; /* borde inferior para los encabezados de la tabla */
+    }
+
+    /* color de fondo para las celdas pares de la tabla */
+    .empresa_2_ficha_tecnica_tabla tr:nth-child(even) { 
+        background: #e6f7fa; /* color de fondo para filas pares de la tabla */
+    }
+
+    /* color de fondo para las celdas impares de la tabla */
+    .empresa_2_ficha_tecnica_tabla tr:nth-child(odd) {
+        background: #f4f8fa; /* color de fondo para filas impares de la tabla */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .empresa_2_ficha_tecnica_tabla td {
+        color: #00193c; /* color del texto para las celdas de la tabla */
+        border-bottom: 1px solid #d2d2d2; /* borde inferior para las celdas de la tabla */
+    }
+
+    /* clase para efectos visuales de la tabla */
+    .empresa_2_ficha_tecnica_tabla tr:last-child td {
+        border-bottom: none; /* eliminar el borde inferior para la última fila de la tabla */
+    }
+
+
+
+/* TITULO CREADO EN MODAL*/
+
+    /* clase para dar estilo visual y posicionar la fecha de ingreso */
+    .empresa_2_modal_creado_en {
+        position: relative; /* posición relativa para posicionamiento interno */
+        font-size: 2vh; /* tamaño de fuente de la fecha de ingreso */
+        font-weight: 300; /* grosor de fuente de la fecha de ingreso */
+        color: #000000; /* color del texto de la fecha de ingreso */
+        letter-spacing: 0.5px; /* espaciado entre letras de la fecha de ingreso */
+        align-self: end; /* con flex direction se inverte, alinea el eje horizontal al final */
+        justify-self: start; /* alinea el eje vertical a la izquierda */
+        margin: 0; /* eliminar márgenes predeterminados */
+    }
+    
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+
+        .empresa_2_modal_creado_en  {
+          grid-column: 1 / 2; /* ocupa la primera columna(horizontal) */
+          grid-row: 4 / 4; /* ocupa la sexta fila(vertical) */
+        }
+
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa empresa_2 .CSS -----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

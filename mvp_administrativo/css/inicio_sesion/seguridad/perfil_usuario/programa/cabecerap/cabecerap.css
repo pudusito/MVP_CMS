@@ -1,0 +1,100 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- INICIO cabecerap .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+   
+/* TITULO LLAMADO A LOS PHP CABECERAP */
+
+    /* clase contenedora para posicionar los elementos interiores */
+    .cabecerap_contenedor {
+        height: 18vh; /* altura del contenedor */
+        width: 100%; /* ancho completo del contenedor */
+        font-family: 'Segoe UI', Arial, sans-serif; /* tipo de fuente */
+        color: #fff; /* color del texto */
+        background: rgb(0, 0, 48); /* fondo blanco con opacidad */
+        padding: 0; /* espacio interno para separar el contenido de los bordes */
+        padding-top: 0.5vw; /* espacio interno para separar el contenido de los bordes */
+        position: relative; /* para posicionar elementos hijos de manera relativa */
+        overflow: hidden; /* para ocultar cualquier contenido que se desborde del contenedor */
+        display: grid; /* para organizar los elementos en una cuadrícula */
+        grid-template-columns: 1fr 2fr 1fr; 
+        grid-template-rows: auto auto; 
+        gap: 0.5vw; /* espacio entre los elementos de la cuadrícula */
+        align-items: center; /* para alinear los elementos verticalmente al centro */
+        justify-items: stretch; /* para alinear los elementos horizontalmente al centro */
+        padding-bottom: 1%; /* espacio interno para separar el contenido de los bordes */
+        border-bottom: 1px solid #fff; /* borde inferior blanco */
+    }
+
+    
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+                
+        .cabecerap_contenedor {
+            height: 15vh; /* altura del contenedor */ 
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .cabecerap_contenedor {
+            height: 15vh; /* altura del contenedor */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        .cabecerap_contenedor {
+            height: 20vh; /* altura del contenedor */
+        }
+    }
+
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .cabecerap_contenedor {
+            height: 15vh; /* altura del contenedor */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+                
+        .cabecerap_contenedor {
+            height: 15vh; /* altura del contenedor */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+
+        /* sin clase responsiva */
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {           
+        
+        /* sin clase responsiva */
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+        
+        /* sin clase responsiva */
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+        
+        /* sin clase responsiva */        
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- FIN cabecerap .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

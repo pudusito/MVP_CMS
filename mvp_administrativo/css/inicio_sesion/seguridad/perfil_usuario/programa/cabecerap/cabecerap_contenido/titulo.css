@@ -1,0 +1,89 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ---------------------------------------------INICIO titulo .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* TITULO MARCO CONTENEDOR TITULO */
+
+    /* clase contenedora para posicionamiento en el viewport */
+    .cabecerap_titulo_contenedor {
+        display: grid; /* disposition en grilla */
+        grid-column: 2; /* disposicion en grilla en la segunda columna */
+        grid-row: 1; /* disposicion en grilla en la primera fila */
+        grid-template-columns: auto auto; /* dos columnas de ancho automático */
+        align-items: center; /* alineación vertical */
+        justify-content: center; /* alineación horizontal */
+        width: 100%; /* ancho completo del contenedor */
+    }
+
+    
+/* TITULO TITULO CABECERA */
+
+    /* clase contenedora para estilos visuales del titulo */
+    .cabecerap_titulo {
+        grid-column: 1; /* disposicion en grilla en la primera columna */
+        text-align: right; /* alineación del texto a la derecha */
+        margin: 0 0.5vw 0 0; /* margen derecho para separar del logo */
+        font-size: 2vw; /* tamaño de fuente */
+        font-weight: 700; /* negrita */
+        letter-spacing: 0.1em; /* espacio entre letras */
+        margin: 0; /* eliminar margen predeterminado */
+        justify-self: end; /* alineación horizontal al final de su celda */ 
+        align-self: center; /* alineación vertical al centro de su celda */
+        white-space: nowrap; /* evitar que el texto se divida en varias líneas */
+    }
+
+        /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+        
+        .cabecerap_titulo {
+            font-size: 1.5vh; /* tamaño de fuente */
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .cabecerap_titulo {
+            font-size: 1.6vh; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        .cabecerap_titulo {
+            font-size: 1.6vh; /* tamaño de fuente */
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) {
+                
+        .cabecerap_titulo {
+            font-size: 2vh; /* tamaño de fuente */
+        }
+    }
+
+
+/* TITULO LOGO CABECERA */
+
+    /* clase para redimencionar y posicionar el logo */
+    .cabecerap_logo {
+        grid-column: 2; /* disposicion en grilla en la segunda columna */
+        margin-left: 0.5vw; /* margen izquierdo para separar del titulo */
+        width: 3vw; /* ancho del logo */
+        min-width: 32px; /* ancho mínimo del logo */
+        max-width: 60px; /* ancho máximo del logo */
+        height: auto; /* altura automática para mantener proporción */
+        justify-self: start; /* alineación horizontal al inicio de su celda */
+        align-self: center; /* alineación vertical al centro de su celda */
+        margin-right: 1vw; /* margen derecho para separar del borde del contenedor */
+    }
+
+    
+
+/* -------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- FIN titulo .CSS -----------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+

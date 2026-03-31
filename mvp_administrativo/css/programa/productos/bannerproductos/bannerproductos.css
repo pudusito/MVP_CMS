@@ -1,0 +1,83 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa bannerproductos .CSS ---------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO BANNER PRODUCTOS */
+
+    /* clase contenedora para tamaño del banner */
+    .producto_imagen {
+        width: 100%; /* ancho completo */
+        height: 30rem; /* altura fija */
+        position: relative; /* posicionamiento relativo */
+        display: inline-block; /* display en línea bloque */
+        overflow: hidden; /* ocultar desbordamiento */
+        box-sizing: border-box; /* incluir padding y border en el tamaño */
+    }
+
+    /* clase para la imagen del banner */
+    .banner_producto {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa */
+        display: block; /* display en bloque */
+        position: relative; /* posicionamiento relativo */
+        z-index: 1; /* orden en la pila de elementos */
+        object-fit: cover; /* ajustar la imagen para cubrir el contenedor */
+        filter: grayscale(.5); /* aplicar escala de grises al 50% */
+    }
+
+    /* clase para la imagen de lineas del banner */
+    .lineas {
+        position: absolute; /* posicionamiento absoluto para posicionar dentro del contenedor relativo */
+        left: 0; /* alineado a la izquierda */
+        bottom: 0; /* alineado a la parte inferior */
+        width: 100%; /* ancho completo */
+        height: 30%; /* altura completa al contenedor padre */
+        z-index: 2; /* orden en la pila de elementos */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+    }
+
+/* TITULO TITULO PRINCIPAL PRODUCTOS */
+
+    /* clase para el titulo del banner */
+    .producto_titulo {
+        position: relative; /* posicionamiento relativo para posicionar dentro del contenedor relativo */
+        color: #fff; /* color del texto */
+        font-size: 2rem; /* tamaño de fuente */
+        font-weight: 400; /* grosor de fuente */
+        z-index: 3; /* orden en la pila de elementos */
+        text-align: center; /* alinear texto al centro */
+        width: 100%; /* ancho completo */
+        pointer-events: none; /* deshabilitar eventos del puntero */
+        margin:0; /* eliminar margen por defecto */
+        margin-top: -1vh; /* ajustar margen inferior para mejorar la posición del título */
+        padding: 3vh 0vh; /* espacio interno inferior para mejorar la legibilidad del título */
+        background: black; /* fondo negro */
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa bannerproductos .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

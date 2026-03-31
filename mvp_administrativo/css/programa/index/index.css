@@ -1,0 +1,64 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa index .CSS -------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO CONFIGURACIONES GLOBALES */
+
+   /* configuracion global del html */
+   html {
+      height: 100vh; /* view height al 100% */
+      width: 100vw; /* view width al 100% */
+      background: #000028; /* color de fondo azul celeste */
+      margin: 0; /* sin margen */
+      padding: 0; /* sin padding */
+      display:block; /* posicionar elementos uno sobre otro verticalmente */
+      scrollbar-width: thin; /* ancho del scrollbar automático */
+      scrollbar-color: #009999 #2c2c2c; /* colores del scrollbar */
+   }
+
+   /* configuracion global del body */
+   body {
+      position: relative; /* posicionamiento relativo */
+      font-family: arial, sans-serif; /* tipo de letra arial o sans-serif */
+      color: white; /* color del texto blanco */
+      margin: 0; /* sin margen */
+      padding: 0; /* sin padding */
+      overflow-x: hidden; /* desborde en eje X oculto */
+   }
+
+
+/* TITULO VERSIONADO */
+
+   /* sin estilos */
+
+
+/* TITULO INCLUDES DE LA PAGINA */
+
+   /* sin estilos */
+
+   
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa index .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

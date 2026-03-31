@@ -1,0 +1,214 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa inicio_sesion .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO CONTENEDOR INICIO DE SESION */
+
+    /* clase contenedor para posicionar en el navegador, centrar sus elementos y darle color al fondo  */
+    .contenedor_inicio_sesion {
+        display: flex; /* mostrar en disposicion flexible */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        height: 100vh; /* altura mínima para asegurar ocupar toda la ventana del navegador */
+        background: #000028; /* color de fondo azul oscuro */
+    }
+
+
+/* TITULO MARCO FORMULARIO INICIO SESION */
+
+    /*clase para caja contenedora para el formulario de inicio de sesion */
+    .formulario_inicio_sesion {
+        display: flex; /* mostrar en disposicion flexible */
+        flex-direction: column; /* organizar elementos en columna */
+        background: #fff; /* color de fondo blanco */
+        padding: 3% 5%; /* espacio interno alrededor del contenido */
+        border-radius: 8px; /* bordes redondeados */
+        width: 320px; /* ancho fijo */
+        border: 2px solid #ffffff; /* borde gris claro */
+        gap: 1rem; /* espacio entre elementos dentro del formulario */
+    }
+
+    /* media query: pantallas de celular */
+    @media (min-width: 0px) and (max-width: 767px) {
+        
+        /* responsive para el contenedor formulario y darle espaciado a la caja blanca */
+        .formulario_inicio_sesion {
+            margin-left: 1rem; /* margen izquierdo para pantallas pequeñas */
+            margin-right: 1rem; /* margen derecho para pantallas pequeñas */
+        }
+    }
+
+/* TITULO LOGO INICIO SESION */
+
+    /* clase para logo de inicio de sesion  */
+    .logo_inicio_sesion {
+        width: 40%; /* Ajusta el tamaño máximo de la imagen */
+        height: 40%; /* Ajusta el tamaño máximo de la imagen */
+        top:0; /* al borde superior del todo */
+        position : relative; /* posicion relative al contenedor padre */
+        left: 50%; /*  ajusta la posicion desde la izquierda */
+        transform: translate(-50%); /* Centra la imagen horizontalmente */
+        object-fit: contain; /* Ajusta la imagen para que se contenga dentro del área asignada */
+    }
+
+    /* media query: para pantallas medianas */
+    @media (min-width: 768px) and (max-width: 1799px) {
+        .logo_inicio_sesion {
+            width: 50%; /* Ajusta el tamaño máximo de la imagen para pantallas medianas */
+            height: 50%; /* Ajusta el tamaño máximo de la imagen para pantallas medianas */
+        }
+    }
+
+    /* media query: para pantallas grandes */
+    @media (min-width: 1800px) {
+        .logo_inicio_sesion {
+            width: 50%; /* Ajusta el tamaño máximo de la imagen para pantallas grandes */
+            height: 50%; /* Ajusta el tamaño máximo de la imagen para pantallas grandes */
+        }
+    }
+
+
+/* TITULO TITULO INICIO SESION  */
+
+    /* clase para el título dentro del formulario de inicio de sesión */
+    .formulario_inicio_sesion h2 {
+        text-align: center; /* centrar el texto */
+        color: #333; /* color del texto */
+    }
+
+
+/* TITULO INPUTS INICIO DE SESION */
+
+    /* clase para el grupo de inputs dentro del formulario */
+    .input_group {
+        margin-bottom: 1.2rem; /* espacio inferior entre grupos de inputs */
+    }
+
+    /* clase para las etiquetas dentro de los grupos de inputs */
+    .input_group label {
+        display: block; /* mostrar como bloque */
+        color: #555; /* color del texto */
+    } 
+
+    /* clase para los campos de entrada dentro de los grupos de inputs */
+    .input_group input {
+        width: 100%; /* ancho completo */
+        padding: 0; /* sin espaciado interno */
+        padding-top: 0.6rem; /* espacio interno */
+        border: 1px solid #ccc; /* borde gris claro */
+        border-radius: 4px; /* bordes redondeados */
+        font-size: 1rem; /* tamaño de fuente */
+    }
+
+/* TITULO BOTON INICIAR SESION */
+
+    /* clase para el botón de envío dentro del formulario */
+    button[type="submit"] {
+        width: 100%; /* ancho completo */
+        padding: 0.7rem; /* espacio interno */
+        background: #006147; /* color de fondo verde oscuro */
+        color: #fff; /* color del texto blanco */
+        border: none; /* sin borde */
+        border-radius: 4px; /* bordes redondeados */
+        font-size: 1.1rem; /* tamaño de fuente */
+        cursor: pointer; /* cursor en forma de puntero */
+        transition: background 0.2s; /* transición suave para el cambio de fondo */
+    }
+
+    /* clase para el estado hover del botón de envío dentro del formulario */
+    button[type="submit"]:hover {
+        background: #00ffb9; /* color de fondo verde claro al pasar el cursor */
+        color: #000; /* color del texto negro al pasar el cursor */
+    }
+
+    
+/*  TITULO BOTON VOLVER A INICIO */
+
+    /* clase para el botón de volver al inicio */
+    .boton_volver_inicio{
+        display: block; /* mostrar como bloque */
+        position: absolute; /* posición absoluta */
+        top:0; /* al borde superior del todo */
+        left:0; /* al borde izquierdo del todo */
+        margin: 1rem; /* espacio alrededor */
+        padding: 0rem 1rem 0rem 1rem; /* espacio interno */
+        background: #006147; /* color de fondo verde oscuro */
+        color: #fff; /* color del texto blanco */
+        border-radius: 4px; /* bordes redondeados */
+        text-decoration: none; /* sin subrayado */
+        font-size: 1.1rem; /* tamaño de fuente */
+        text-align: center; /* centrar el texto */
+    }
+
+    /* clase para el estado hover del botón de volver al inicio */
+    .boton_volver_inicio:hover {
+        background: #00ffb9; /* color de fondo verde claro al pasar el cursor */
+        color: #000; /* color del texto negro al pasar el cursor */
+    }
+
+    /* clase para estilo visual del mensaje de error al iniciar sesion */
+    .error_inicio_sesion {
+        color: red; /* color del texto */
+        text-align: center; /* centrar el texto */
+        margin-top: 1vh; /* espaciado superior para evitar superposición */
+    }
+
+
+/* TITULO MENSAJE SESION CERRADA */
+
+    .mensaje_sesion_cerrada_modal {
+        position: fixed; /* posición fija */
+        top: 0; /* al borde superior */
+        left: 0; /* al borde izquierdo */
+        right: 0; /* al borde derecho */
+        bottom: 0; /* al borde inferior */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente */
+        z-index: 9999; /* nivel de pila */
+        display: flex; /* disposicion flexible */
+        align-items: center; /* alinear elementos verticalmente */
+        justify-content: center; /* centrar elementos horizontalmente */
+    }
+    
+    .mensaje_sesion_cerrada_contenido {
+        background: #fff; /* fondo blanco */
+        padding: 32px 40px; /* espacio interno */
+        border-radius: 12px; /* bordes redondeados */
+        box-shadow: 0 4px 24px rgba(0,0,0,0.18); /* sombra */
+        color: #218838; /* color del texto */
+        font-size: 1.3em; /* tamaño de fuente */
+        font-weight: bold; /* peso de fuente */
+        text-align: center; /* centrar el texto */
+        min-width: 280px; /* ancho mínimo */
+        max-width: 90vw; /* ancho máximo */
+        animation: modalFadeIn 0.4s; /* animación de aparición */
+        position: relative; /* posición relativa */
+    }
+
+    .modal_exito_sesion_cerrada {
+        position: absolute; /* posición absoluta */
+        top: 1vh; /* al borde superior */
+        right: 1vh; /* al borde derecho */
+        font-size: 2vh; /* tamaño de fuente */
+        color: #ff0000; /* color del texto */
+        cursor: pointer; /* cursor de puntero */
+        font-weight: bold; /* peso de fuente */
+        transition: color 0.2s; /* transición de color */
+    }
+
+    .modal_exito_sesion_cerrada:hover {
+        color: #155724; /* color del texto al pasar el cursor */
+    }
+
+    /* animación de aparición del modal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.8); opacity: 0; }
+        to   { transform: scale(1); opacity: 1; }
+    }
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa inicio_sesion .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+

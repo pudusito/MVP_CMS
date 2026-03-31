@@ -1,0 +1,489 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* ------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa whatsapp .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------ */
+
+
+/* TITULO OBTENCION DE DATOS */
+
+	/* sin estilos */
+
+
+/* TITULO LOGOS (FALLBACKS) */
+
+	/* sin estilos */
+
+/* TITULO VALORES POR DEFECTO */
+
+	/* sin estilos */
+
+/* TITULO VARIABLES CSS (CONFIG DESDE BD) */
+
+	/* aquí se guardan colores y tamaños generales para usarlos en todo el WhatsApp */
+	:root{
+
+		/* colores base del WhatsApp */
+		--whatsapp-color: var(--whatsapp_color_principal, #25D366);
+		--fondo-ventana: var(--whatsapp_color_fondo_ventana, #f0f0f0);
+		--fondo-burbuja: var(--whatsapp_color_fondo_burbuja, #e1ffc7);
+		--color-boton-chat: var(--whatsapp_color_boton_chat, #25D366);
+		--color-qr: var(--whatsapp_color_codigo_qr, #25D366);
+
+		/* colores de textos */
+		--color-texto-boton-chat: var(--whatsapp_color_texto_boton_chat, #ffffff);
+		--color-texto-mensaje: var(--whatsapp_color_texto_mensaje, #111111);
+		--color-texto-flotante: var(--whatsapp_color_texto_flotante, #1f1d1d);
+		--color-titulo-chat: var(--whatsapp_color_titulo_chat, #ffffff);
+
+		/* tamaños configurables */
+		--tam-boton: var(--whatsapp_tamano_boton, 56px);
+		--tam-logo-boton: var(--whatsapp_tamano_logotipo_boton, 58px);
+		--tam-logo-chat: var(--whatsapp_tamano_logotipo_chat, 34px);
+		--tam-texto-flotante: var(--whatsapp_tamano_texto_flotante, 14px);
+		--tam-titulo-chat: var(--whatsapp_tamano_titulo_chat, 14px);
+		--tam-mensaje: var(--whatsapp_tamano_mensaje, 17px);
+		--tam-chat-ancho: var(--whatsapp_tamano_ancho_chat, 280px);
+		--tam-header-padding: var(--whatsapp_tamano_relleno_encabezado, 10px);
+		--tam-chat-alto: var(--whatsapp_tamano_alto_chat, 180px);
+
+		/* configuración del botón cerrar (X) */
+		--color-cerrar-fondo: var(--whatsapp_color_fondo_boton_cerrar, #b3cce5);
+		--tam-cerrar: var(--whatsapp_tamano_boton_cerrar, 22px);
+	}
+
+/* TITULO INTERFAZ VISUAL WHATSAPP */
+
+	/* bloque principal del WhatsApp */
+	#whatsapp{
+		z-index: 1000 !important;                                                /* queda por encima de casi todo */
+	}
+
+	/* contenedor general del botón flotante */
+	.whatsapp_float{
+		position: fixed;                                                         /* lo fija en pantalla */
+		bottom: 10%;                                                            /* separación desde abajo */
+		right: 0vw;                                                             /* separación desde la derecha */
+		display: flex;                                                           /* permite alinear texto y botón */
+		flex-direction: column-reverse;
+		align-items: center;                                                     /* centra verticalmente */
+		gap: 12px;                                                               /* espacio entre texto y botón */
+		background: transparent;                                                 /* fondo transparente */
+		padding: 0;                                                              /* sin espacio interno */
+		z-index: 99;                                                           /* prioridad alta */
+	}
+
+	/* caja que envuelve el texto flotante */
+	.fondo-texto-flotante{
+		background: transparent;                                                 /* fondo transparente */
+		padding: 6px 10px;                                                       /* espacio interno */
+		border-radius: 6px;                                                      /* bordes redondeados */
+		cursor: pointer;                                                         /* mano al pasar */
+		-webkit-user-select: none;                                                       /* evita seleccionar el texto */
+		display: flex;                                                           /* permite alinear contenido */
+		align-items: center;                                                     /* centra verticalmente */
+		white-space: nowrap;                                                     /* evita salto de línea */
+	}
+
+	/* texto que aparece junto al botón WhatsApp */
+	#texto_boton_flotante{
+		color: var(--color-texto-flotante);                                      /* color del texto */
+		font-size: var(--tam-texto-flotante);                                    /* tamaño configurable del texto */
+		font-weight: bold;                                                       /* texto más grueso */
+		white-space: nowrap;                                                     /* evita que el texto baje de línea */
+		-webkit-user-select: none;                                                       /* evita seleccionar el texto */
+	}
+
+	/* solo cuando se edita el texto flotante */
+	#texto_boton_flotante[contenteditable="true"]{
+		-webkit-user-select: text;                                                       /* permite seleccionar el texto con el mouse */
+		cursor: text;                                                            /* cambia el cursor para escribir */
+		outline: 2px dashed #000;                                                /* muestra borde de edición */
+		box-shadow:
+			0 10px 19px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+	/* texto del botón en el preview */
+	.whatsapp_preview #texto_boton_flotante{
+		padding: 0;                                                              /* sin espacio interno */
+		margin: 0;                                                               /* sin espacio externo */
+		white-space: normal;                                                     /* permite saltos de línea */
+		word-break: break-word;                                                  /* corta palabras largas */
+		order: 1;                                                                /* se muestra antes del botón */
+	}
+
+	/* si el botón flotante se pone dentro del fullbody, se adapta para no ser fijo sino relativo al contenedor */
+	.boton_whatsapp.flotante{
+		position: relative !important;                                           /* cambia a relativo para posicionarse dentro del contenedor */
+		right: auto;                                                             /* anula el right fijo */
+		bottom: auto;                                                            /* anula el bottom fijo */
+	}
+
+	/* botón flotante de WhatsApp */
+	.boton_whatsapp{
+		width: var(--tam-boton) !important;                                      /* tamaño del botón flotante */
+		height: var(--tam-boton) !important;                                     /* mantiene forma pareja */
+		border-radius: 50%;                                                      /* lo hace redondo */
+		background: var(--whatsapp-color);                                       /* color del botón */
+		border: none;                                                            /* quita el borde */
+		z-index: 80;
+		display: flex;                                                           /* permite centrar contenido */
+		align-items: center;                                                     /* centra de arriba a abajo */
+		justify-content: center;                                                 /* centra de izquierda a derecha */
+		cursor: pointer;                                                         /* mano al pasar el mouse */
+		padding: 0;                                                              /* sin espacio interno */
+		overflow: hidden;                                                        /* corta lo que se salga del círculo */
+		box-shadow:
+			0 10px 19px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+	/* cuando pasas el mouse por el botón */
+	.boton_whatsapp:hover{
+		transform: translateY(4px);                                              /* mueve un poco el botón */
+	}
+
+	/* seleccionado cuando el botón redondo está activo */
+	.boton_whatsapp.elemento-seleccionado{
+		outline: 3px dashed #151515;                                             /* aro de selección */
+		outline-offset: -7px;                                                    /* mete el contorno hacia adentro */
+		border-radius: 50%;                                                      /* mantiene la forma redonda */
+	}
+
+	/* icono de WhatsApp dentro del botón */
+	#icono_boton_whatsapp{
+		width: var(--tam-logo-boton) !important;                                 /* tamaño del icono dentro del botón */
+		height: var(--tam-logo-boton) !important;                                /* mantiene forma pareja */
+		pointer-events: none;                                                    /* no se puede pinchar el icono */
+	}
+
+	/* elemento seleccionado para el fullbody que está al lado del botón WhatsApp */
+	.elemento-seleccionado{
+		outline: 2px dashed #000;                                                /* línea negra alrededor del elemento */
+		outline-offset: 2px;                                                     /* separa la línea del borde */
+	}
+
+/* TITULO VENTANA PRINCIPAL DEL CHAT */
+
+	/* ventana principal del chat */
+	.ventana_whatsapp{
+		width: var(--tam-chat-ancho, 280px);                                     /* ancho editable desde editor */
+		height: clamp(160px, var(--tam-chat-alto), 300px) !important;            /* min 160, valor config, max 300 */
+		position: fixed;                                                         /* fija en pantalla */
+		right: 15vw;                                                            /* separación derecha */
+		bottom: 20vh;                                                           /* separación abajo */
+		background: var(--fondo-ventana);                                        /* color de fondo */
+		border-radius: 20px;                                                     /* bordes redondos */
+		display: none;                                                           /* empieza oculta */
+		flex-direction: column;                                                  /* contenido en vertical */
+		overflow: hidden;                                                        /* no se sale del borde */
+		transition: width 0.2s ease;                                             /* suaviza cambios de ancho */
+		box-shadow:
+			0 10px 19px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+	@media (min-width: 1200px){
+		.ventana_whatsapp{
+			right: 6vw;                                                            /* separación derecha */
+			bottom: 20vh;                                                           /* separación abajo */
+		}
+	}
+
+	/* cuando la ventana está activa */
+	.ventana_whatsapp.visible{
+		display: flex;                                                           /* se muestra */
+		z-index: 100; 														 /* asegura mostrar en una capa superior */
+		
+	}
+
+	/* encabezado del chat */
+	.encabezado_ventana{
+		background: var(--whatsapp-color);                                       /* fondo verde */
+		color: #fff;                                                             /* texto blanco */
+		font-weight: 700;                                                        /* texto fuerte */
+		padding: 10px 12px;                                                      /* espacio interno */
+		padding-top: var(--tam-header-padding, 10px);                            /* padding superior editable */
+		padding-bottom: var(--tam-header-padding, 10px);                         /* padding inferior editable */
+		display: flex;                                                           /* ordena contenido */
+		align-items: center;                                                     /* centra verticalmente */
+		justify-content: center;                                                 /* centra horizontalmente */
+		gap: 10px;                                                               /* espacio entre elementos */
+		flex-wrap: wrap;                                                         /* permite bajar línea */
+		text-align: center;                                                      /* texto centrado */
+		font-family: Arial, Helvetica, sans-serif;                               /* tipo de letra */
+		max-width: 100%;                                                         /* no se pasa del ancho */
+		cursor: pointer;                                                         /* indica que se puede seleccionar */
+	}
+
+	/* textos internos del encabezado */
+	.encabezado_ventana .titulo_chat,
+	.encabezado_ventana span,
+	.encabezado_ventana div{
+		white-space: normal;                                                     /* permite saltos */
+		word-break: break-word;                                                  /* corta palabras largas */
+		line-height: 1.3;                                                        /* espacio entre líneas */
+		flex: 1;                                                                 /* ocupa el espacio disponible */
+		color: var(--color-titulo-chat);                                         /* color del texto del título */
+	}
+
+	/* logo del encabezado del chat */
+	#logotipo_chat{
+		width: var(--tam-logo-chat) !important;                                  /* tamaño del logo */
+		height: var(--tam-logo-chat) !important;                                 /* mantiene forma pareja */
+		border-radius: 50%;                                                      /* lo hace redondo */
+		object-fit: cover;                                                       /* evita deformaciones */
+		padding: -1px;                                                           /* opcional: aire alrededor */
+		box-shadow:
+			0 12px 21px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+	/* logo dentro del encabezado */
+	.logo_whatsapp{
+		height: 35px;                                                            /* tamaño del logo */
+	}
+
+	/* título del chat */
+	#titulo_chat{
+		font-size: var(--tam-titulo-chat) !important;                            /* tamaño del título */
+		color: var(--color-titulo-chat) !important;                              /* color del título */
+	}
+
+	/* botón para cerrar el chat (X) */
+	#cerrar_whatsapp{
+		cursor: pointer;                                                         /* mano al pasar el mouse */
+		background: var(--color-cerrar-fondo, #b3cce5) !important;               /* color de fondo */
+		background-color: var(--color-cerrar-fondo, #b3cce5) !important;         /* refuerzo de compatibilidad */
+		border-radius: 50% !important;                                           /* mantiene forma circular */
+		width: var(--tam-cerrar, 22px) !important;                               /* ancho del botón */
+		height: var(--tam-cerrar, 22px) !important;                              /* alto del botón */
+		display: inline-flex !important;                                         /* ajusta el botón al contenido */
+		align-items: center !important;                                          /* centra verticalmente la X */
+		justify-content: center !important;                                      /* centra horizontalmente la X */
+		font-size: calc(var(--tam-cerrar, 22px) * 0.72) !important;              /* tamaño proporcional de la X */
+		line-height: 1 !important;                                               /* evita espacio extra */
+		border: none !important;                                                 /* sin borde */
+		padding: 0 !important;                                                   /* sin espacio interno */
+		opacity: 1 !important;                                                   /* asegura visibilidad */
+		visibility: visible !important;                                          /* asegura visibilidad */
+		pointer-events: auto !important;                                         /* permite clics */
+		z-index: 999999 !important;                                              /* queda por encima de casi todo */
+		color: #fff !important;                                                  /* color blanco para la X */
+		box-shadow:
+			0 10px 19px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+    /* cuerpo del chat */
+    .cuerpo_ventana{
+        padding: 16px;                                                           /* espacio interno */
+        display: flex;                                                           /* ordena contenido */
+        flex-direction: column;                                                  /* uno debajo del otro */
+        gap: 10px;                                                               /* espacio entre mensajes */
+        background-color: var(--fondo-ventana);                                  /* color base del fondo */
+        background-repeat: no-repeat;                                            /* evita repetir la imagen */
+        background-position:
+            var(--whatsapp_fondo_ventana_chat_posicion_x, 50%)
+            var(--whatsapp_fondo_ventana_chat_posicion_y, 50%);                  /* posición configurable */
+        background-size: var(--whatsapp_fondo_ventana_chat_zoom, 100%);          /* zoom configurable */
+        font-family: Arial, Helvetica, sans-serif;                               /* tipo de letra */
+    }
+    
+	/* burbuja general del mensaje */
+	.burbuja_mensaje{
+		word-wrap: break-word;                                                   /* permite romper palabras largas */
+		align-self: flex-start;                                                  /* se alinea a la izquierda */
+		background: var(--fondo-burbuja) !important;                             /* color de fondo de las burbujas */
+		padding: 8px 12px;                                                       /* espacio interno */
+		border-radius: 8px 8px 8px 2px;                                          /* forma de burbuja */
+		font-size: 14px;                                                         /* tamaño texto */
+		line-height: 1.35;                                                       /* espacio entre líneas */
+		max-width: 85%;                                                          /* no ocupa todo el ancho */
+		color: var(--color-texto-mensaje) !important;                            /* color del texto dentro de las burbujas */
+		box-shadow:
+			0 10px 19px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+		animation: aparecerMensaje .25s ease-out;                                /* aparece suave */
+	}
+
+	/* mensajes del usuario */
+	.burbuja_mensaje.usuario{
+		align-self: flex-end;                                                    /* se va a la derecha */
+		background: #dcf8c6;                                                     /* verde claro */
+		border-radius: 8px 8px 2px 8px;                                          /* forma distinta */
+	}
+
+	/* área del mensaje */
+	#mensaje_whatsapp{
+		width: 100%;                                                             /* ocupa todo */
+		border: none;                                                            /* sin borde */
+		outline: none;                                                           /* sin borde al escribir */
+		min-height: 18px;                                                        /* altura mínima */
+		font-size: var(--tam-mensaje) !important;                                /* tamaño del texto */
+		color: var(--color-texto-mensaje) !important;                            /* color del texto */
+		resize: none;                                                            /* no se agranda */
+	}
+
+	/* contenedor del botón abrir chat */
+	.contenedor_boton{
+		align-self: flex-end;                                                    /* se comporta como mensaje alineado a la derecha */
+		margin-top: 4px;                                                         /* mínima separación */
+	}
+
+	/* contenedor del botón que sigue a la burbuja de mensaje */
+	.burbuja_mensaje + .contenedor_boton{
+		margin-top: 2px;                                                         /* pequeño espacio entre la burbuja y el botón */
+	}
+
+	/* botón para abrir el chat de WhatsApp */
+	#abrir_chat{
+		background: var(--color-boton-chat, #25d366);                            /* color de fondo o verde por defecto */
+		text-decoration: none;                                                   /* quita subrayado */
+		padding: 10px 16px;                                                      /* espacio interno */
+		margin-top: 10px;                                                        /* separa del mensaje */
+		flex-shrink: 0;                                                          /* evita que se encoja */
+		display: inline-block;                                                   /* permite ancho y alto */
+		border-radius: 20px;                                                     /* redondea esquinas */
+		box-shadow:
+			0 12px 21px rgba(0,0,0,.39),                                         /* sombra principal */
+			0 0 0 0 rgba(0,0,0,0);                                               /* reserva para animaciones */
+	}
+
+	/* botón abrir chat dentro de su contenedor */
+	.contenedor_boton .abrir_chat{
+		border-top-left-radius: 12px;                                            /* redondea esquina superior izquierda */
+		border-top-right-radius: 12px;                                           /* redondea esquina superior derecha */
+	}
+
+	/* botón visual para abrir el chat */
+	.abrir_chat{
+		display: inline-flex;                                                    /* tamaño según contenido */
+		align-items: center;                                                     /* centra vertical */
+		justify-content: center;                                                 /* centra horizontal */
+		padding: 10px 18px;                                                      /* tamaño profesional */
+		background: var(--color-boton-chat) !important;                          /* color del fondo */
+		color: var(--color-texto-boton-chat) !important;                         /* color del texto */
+		text-decoration: none;                                                   /* sin subrayado */
+		border-radius: 18px;                                                     /* estilo WhatsApp */
+		font-weight: 900;                                                        /* texto grueso */
+		font-size: 15px;                                                         /* tamaño de texto */
+		line-height: 1;                                                          /* evita saltos raros */
+		white-space: nowrap;                                                     /* no se parte el texto */
+		cursor: pointer;                                                         /* mano al pasar */
+	}
+
+	/* texto interno que está dentro del botón de abrir chat */
+	.abrir_chat .wa_texto_interno{
+		display: inline-block;                                                   /* permite que el contorno se ajuste al texto */
+	}
+
+	/* texto interno que está dentro del botón de abrir chat */
+	.abrir_chat span{
+		color: var(--color-texto-boton-chat);                                    /* color tomado desde la configuración */
+	}
+
+	/* texto del botón editable */
+	#texto_abrir_chat{
+		color: var(--color-texto-abrir-chat, #000);                              /* color del texto o negro por defecto */
+		font-weight: 600;                                                        /* texto más grueso */
+		background: none;                                                        /* sin fondo extra */
+	}
+
+	/* al pasar el mouse por el botón abrir chat */
+	.abrir_chat:hover{
+		opacity: 0.85;                                                           /* se aclara un poco */
+	}
+
+/* TITULO VENTANA CODIGO QR */
+
+	/* ventana del código QR */
+	.ventana_codigo_qr{
+		position: fixed;                                                         /* fija en pantalla */
+		display: none;                                                           /* empieza oculta */
+		border-radius: 12px;                                                     /* bordes redondos */
+		border: 1px solid var(--color-qr) !important;                            /* borde del color QR */
+		box-shadow: 0 14px 36px rgba(0,0,0,.35);                                 /* sombra fuerte */
+		padding: 12px;                                                           /* espacio interno */
+		z-index: 20;                                                             /* prioridad */
+		bottom: 315px;                                                           /* distancia desde abajo */
+		right: 147px;                                                            /* distancia desde la derecha */
+	}
+
+	@media (min-width: 1200px){
+		.ventana_codigo_qr{
+			bottom: 71vh;                                                           /* distancia desde abajo */
+			right: 6vw;                                                            /* distancia desde la derecha */
+		}
+	}
+
+	/* ventana del código QR cuando se muestra */
+	.ventana_codigo_qr.visible{
+		display: block;                                                          /* se hace visible */
+	}
+
+	/* imagen del código QR */
+	.imagen_codigo_qr{
+		height: 150px;                                                           /* alto del QR */
+	}
+
+	/* flecha del QR */
+	.ventana_codigo_qr .qr_flecha{
+		border-top-color: var(--color-qr) !important;                            /* color de la flecha */
+	}
+
+/* TITULO CONFIGURACION PARA JAVASCRIPT */
+
+	/* cuando el fondo del texto flotante está elegido */
+	.fondo_texto_flotante.elemento-seleccionado{
+		outline: 3px dashed #0078d7;                                             /* borde punteado azul alrededor */
+		outline-offset: 2px;                                                     /* separa el borde del fondo */
+	}
+
+	/* redondea el rectángulo interno del SVG */
+	#btn_whatsapp_flotante svg rect{
+		rx: 50%;                                                                 /* redondea las esquinas hacia los lados */
+		ry: 50%;                                                                 /* redondea las esquinas hacia arriba y abajo */
+	}
+
+	/* fuerza el botón original imagen/SVG a verse redondo */
+	#btn_whatsapp_flotante{
+		border-radius: 50%;                                                      /* lo hace circular */
+		overflow: hidden;                                                        /* recorta el cuadrado interno */
+		display: none !important;                                                /* lo oculta */
+	}
+
+	/* animación del botón */
+	@keyframes latido{
+		0%{ transform: scale(1); }                                               /* tamaño normal */
+		50%{ transform: scale(1.12); }                                           /* se agranda */
+		100%{ transform: scale(1); }                                             /* vuelve al tamaño normal */
+	}
+
+/* TITULO ARCHIVO JAVASCRIPT */
+
+	/* sin estilos */
+
+
+/* ------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa whatsapp .CSS -----------------------------------------
+   ------------------------------------------------------------------------------------------------------------ */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

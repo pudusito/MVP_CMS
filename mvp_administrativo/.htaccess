@@ -1,0 +1,5 @@
+# Activar motor de reescritura
+RewriteEngine On
+
+# Definir index.php como página principal
+DirectoryIndex index.php

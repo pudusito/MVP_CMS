@@ -1,0 +1,48 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa cabecera .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO CABECERA */
+
+     /* Clase contenedor para distribuir los elementos interiores */
+     .cabecera_contenedor {
+         display: grid; /* disposición en cuadrícula */
+         grid-template-columns: 1fr 1fr ; /* divide a dos columnas iguales */
+         grid-auto-rows: auto auto; /* filas automáticas según contenido */
+         position: relative; /* posicionamiento relativo */
+         align-items: center; /* posicionamiento vertical hacia abajo */
+         justify-content: center; /* posicionamiento horizontal centrado */
+         background: #ffffff00; /* color de fondo transparente */
+         gap: 0.5rem; /* espacio entre elementos */
+     }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa cabecera .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

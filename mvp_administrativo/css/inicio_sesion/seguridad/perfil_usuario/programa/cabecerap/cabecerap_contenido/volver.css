@@ -1,0 +1,80 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- INICIO volver .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO BOTON VOLVER PROGRAMA */
+
+    /* clase para  posicionamiento y estilos visuales de el boton volver */
+    .cabecerap_boton_volver {
+        grid-column: 1; /* disposicion en grilla en la primera columna */
+        grid-row: 1; /* disposicion en grilla en la primera fila */
+        justify-self: start; /* alineación horizontal al inicio de su celda */
+        align-self: start; /* alineación vertical al inicio de su celda */
+        margin-top: 1vh; /* margen superior para evitar que choque con el navegador*/
+        background: #006147; /* color de fondo */
+        color: white; /* color del texto */
+        border: 0.1vh solid rgba(255, 255, 255, 0.185); /* sin borde */
+        padding: 10% 10%; /* relleno interno para aumentar el tamaño del botón */
+        border-radius: 0 5px 5px 0px; /* bordes redondeados solo en el lado derecho */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        font-size: 3vw; /* tamaño de fuente relativo al ancho de la pantalla */
+    }
+
+    /* clase para el efecto del boton al pasar el mouse por arriba */
+    .cabecerap_boton_volver:hover {
+        background:#00ffb9; /* color de fondo */
+        color: #000000; /* color del texto */
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* sombra para dar efecto de profundidad */
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+        
+        .cabecerap_boton_volver {
+            font-size: 3vw; /* tamaño de fuente */
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .cabecerap_boton_volver {
+            font-size: 3vw; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        .cabecerap_boton_volver {
+            font-size: 3vw; /* tamaño de fuente */
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .cabecerap_boton_volver {
+            font-size: 2vw; /* tamaño de fuente */
+            padding: 3% 6%; /* relleno interno para aumentar el tamaño del botón */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) {
+                
+        .cabecerap_boton_volver {
+            font-size: 1.2vw; /* tamaño de fuente */
+            padding: 3% 6%; /* relleno interno para aumentar el tamaño del botón */
+        }
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- FIN volver .CSS -----------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

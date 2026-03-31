@@ -1,0 +1,24 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ----------------------------------------------- INICIO programa .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO COTENIDO PROGRAMA */
+
+   /* clase para asegurar que el contenedor ocupe todo el espacio disponible */
+   .programa_contenedor {
+    display: block; /* disposición block */
+    width: 100%; /* ancho del contenedor */
+    height: 100%; /* alto del contenedor */
+    justify-items: center; /* centrado horizontal */
+    align-items: center; /* centrado vertical */
+    padding: 2vh 0vh; /* espacio interno para separar el contenido del borde del contenedor */
+   }
+
+
+   
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------------ FIN programa .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

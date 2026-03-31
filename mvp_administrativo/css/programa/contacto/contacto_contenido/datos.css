@@ -1,0 +1,81 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa datos .CSS -------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO PARRAFO CONTACTO */
+
+    /* clase contenedora para el texto de contacto: espaciado y configuraciones globales*/
+    .datos_text {
+        width: 80%; /* ancho del contenedor */
+        margin: 60px auto 0 auto; /* margen superior y centrado horizontal */
+        background: #00000000; /* fondo transparente */
+        border: 1.5px solid rgba(255,255,255,0.08); /* borde sutil */
+        border-radius: 16px; /* bordes redondeados */
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.18); /* sombra sutil para profundidad */
+        padding: 40px 28px 32px 28px; /* espaciado interno */
+        animation: fadeInUp 1.1s cubic-bezier(.23,1.01,.32,1) both; /* animación de aparición */
+        margin-bottom: 3rem; /* margen inferior para separación del siguiente contenido */
+    }
+
+    /* estilo para los párrafos dentro del contenedor de texto de contacto */
+    .datos_text p {
+        font-size: 1.18rem; /* tamaño de fuente para párrafos */
+        line-height: 1.7; /* altura de línea para mejorar la legibilidad */
+        color: #e0e0e0; /* color del texto */
+        margin: 0; /* sin margen */
+        letter-spacing: 0.5px; /* espaciado entre letras para mejorar la legibilidad */
+        text-align: justify; /* justificación del texto para un aspecto más profesional */
+        text-align-last: start /* alinea la última línea a la izquierda para evitar grandes espacios en blanco en párrafos justificados */;
+    }
+
+    /* media query: ajustes para pantallas más grandes */
+    @media (min-width: 700px) {
+        .datos_text {
+            width: 50%; /* ancho reducido para pantallas más grandes */
+            padding: 2%; /* padding proporcional para mantener el diseño */
+            font-size: 1rem; /* tamaño de fuente para el contenedor */
+        }
+        .datos_text p {
+            font-size: 1.2rem; /* tamaño de fuente para párrafos en pantallas grandes */
+        }
+    }
+
+    /* animación para la aparición del texto de contacto */
+    @keyframes fadeInUp {
+        0% {
+            opacity: 0; /* opacidad inicial: completamente transparente */
+            transform: translateY(40px); /* desplazamiento inicial hacia abajo */
+        }
+        100% {
+            opacity: 1; /* opacidad final: completamente visible */
+            transform: translateY(0); /* sin desplazamiento */
+        }
+    }
+
+    
+   
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa datos .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

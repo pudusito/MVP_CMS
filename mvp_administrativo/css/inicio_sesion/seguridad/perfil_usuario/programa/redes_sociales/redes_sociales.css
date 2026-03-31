@@ -1,0 +1,231 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ----------------------------------------------- INICIO redes_sociales .CSS ----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO REDES SOCIALES */
+
+	.formulario_redes_sociales_contenedor {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+		height: 100%;
+		gap: 2vh;
+	}
+
+	/* la tabla que contiene las redes sociales */
+	.contenedor_redes_sociales_marco{
+		width: 90%;
+		border: 0.3vh solid #000;
+		border-radius: 2vh;
+		background: #00193c;
+		padding: 3vh 4vw;
+		gap: 1vh;
+	}
+
+	@media (min-width: 1200px)
+	{
+		.contenedor_redes_sociales_marco{
+			width: fit-content;
+		}
+	}
+	
+	/* las filas de la tabla */
+	tr{
+		border:solid 1px #0000    /* deja un borde invisible pero que sigue ocupando espacio */
+	}
+	
+	/* las filas para redes sociales que se van a crear */
+	tr:has(input[value=crear]){
+		background: #1934;        /* fondo verde claro */
+		border: dashed 1px #193;  /* borde intermitente y verde */
+	}
+	
+	/* las filas para redes sociales que se van a actualizar */
+	tr:has(input[value=actualizar]){
+		background: #1934;        /* fondo verde claro */
+		border: dashed 1px #193;  /* borde intermitente y verde */
+	}
+	
+	/* las filas para redes sociales que se van a eliminar */
+	tr:has(input[value=eliminar]){
+		background: #e214;        /* fondo rojo claro */
+		border: dashed 1px #e21;  /* borde intermitente y rojo */
+	}
+
+	/* las celdas de la tabla */
+	#contenedor_redes_sociales td{
+		text-align:center;         /* alinea el texto al centro */
+	}
+
+	/* contenedor de los iconos de redes sociales */
+	.contenedor_icono{
+		height:2em;                /* fija la altura del elemento */
+		width:2em;                 /* fija el ancho del elemento */
+		border: 0.3vh solid #00cccc;   /* añade un borde al contenedor */
+		border-radius: 50%;        /* redondea las esquinas para que se vea como un circulo */
+		padding:0.5em;             /* deja un espacio entre el borde del elemento y su contenido */
+		cursor: pointer;           /* cambia el icono del cursor al de una mano al pasar sobre el elemento */
+		background: #fff; 			/* fondo */
+		position: relative; 	   /* para que el + se posicione encima del circulo */
+		overflow: hidden;   	   /* recorta el overlay dentro del circulo */
+	}
+
+    /* Estilo del signo + que aparece sobre el ícono */
+    .icono_mas{
+        position: absolute; /* Posición absoluta dentro del contenedor */
+        inset: 0; /* Hace que cubra completamente el círculo */
+        display: flex; /* Usa flexbox para centrar el contenido */
+        justify-content: center; /* Centra horizontalmente el + */
+        align-items: center; /* Centra verticalmente el + */
+        border-radius: 50%; /* Mantiene la forma circular */
+        background: rgba(0,0,0,0.35); /* Fondo oscuro semitransparente */
+        color: #fff; /* Color blanco del signo + */
+        font-size: 1.4em; /* Tamaño del signo + */
+        font-weight: 700; /* Grosor del signo + */
+        pointer-events: none; /* Permite que el click pase al contenedor padre */
+        z-index: 2; /* Asegura que esté por encima de la imagen */
+    }
+
+    /* Clase para ocultar elementos */
+    .oculto{
+        display: none !important; /* Oculta el elemento completamente */
+    }
+	/* contenedor de los iconos de redes sociales, al pasar el cursor por encima */
+	.contenedor_icono:hover{
+		background:#949494;         /* oscurece el fondo */
+	}
+
+	/* iconos de redes sociales */
+	.contenedor_icono img{
+		position: relative;
+    	z-index: 1;
+		max-width:100%;           /* limita el ancho del icono al del contenedor */
+		max-height:100%;          /* limita la altura del icono al del contenedor */
+	}
+	
+	/* las entradas de texto de la tabla */
+	#contenedor_redes_sociales input{
+		height:2em;               /* fija la altura del elemtnto */
+		padding-left:0.5em;       /* deja un espacio entre el borde izquierda y el contenido */
+		border:solid 1px #ccc;  /* fija un borde a gris */
+		border-radius: 0.5em;     /* redondea las esquinas */
+	}
+	
+	/* los botones de accion para cada fila */
+	#contenedor_redes_sociales td button{
+		width:3em;                /* fija el ancho del elemento */
+		height:3em;               /* fija la altura del elemento */
+		background-size:70%;      /* reduce el tamaño del icono dentro del boton */
+		border:none;              /* quita el borde */
+		border-radius:0.5em;      /* redondea las esquinas */
+		background-repeat:no-repeat;/* previene que el icono se muestre varias veces dentro del boton */
+		background-position:50%;  /* centra el icono dentro del boton */
+		margin:0.5em;             /* deja un espacio entre el elemento y los elementos adyacentes */
+		cursor: pointer;          /* cambia el icono del cursor al de una mano al pasarlo por encima */
+	}
+	
+	/* el boton para eliminar la red social */
+	.borrar_red_social{
+		background-color:#e22; /* fija el color del fondo a rojo */
+		background-image:url("/imagenes/inicio_sesion/seguridad/perfil_usuario/programa/redes_sociales/redes_sociales_eliminar_img1.png");  /* el icono de "borrar" */
+	}
+	
+	/* el boton para eliminar la red social, al pasarle el cursor por encima */
+	.borrar_red_social:hover{
+		background-color:#f44;   /* cambia el color de fondo a un rojo ligeramente mas claro*/
+	}
+	
+
+	/* caja que agrupa los datos */
+	.contenedor_datos {                 
+		display: flex;             /* pone los elementos uno debajo del otro */
+		flex-direction: column;    /* ordena de arriba hacia abajo */
+		gap: 0.5em;                /* deja un pequeño espacio entre ellos */
+	}
+
+	/* campos que están dentro de la caja */
+	.contenedor_datos input {          
+		width: 100%;               /* usa todo el ancho disponible */
+		box-sizing: border-box;    /* evita que se pase del tamaño */
+	}
+
+	/* columna específica */
+	#contenedor_redes_sociales .col-datos { 
+		display: none;             /* la oculta */
+	}
+
+	/* ajustes para pantallas chicas */
+	@media only screen and (min-width: 1px) and (max-width: 580px) { 
+
+		/* caja del icono */
+		.contenedor_icono {            
+			height: 1.5em;         /* alto del icono */
+			width: 1.5em;          /* ancho del icono */
+			padding: 0.35em;       /* espacio alrededor */
+		}
+
+		/* caja de los datos */
+		.contenedor_datos {            
+			padding: 1em 0.35em;   /* espacio interno arriba y lados */
+		}
+		
+		/* botones dentro de la tabla */
+		#contenedor_redes_sociales td button { 
+			width: 2em;            /* ancho del botón */
+			height: 2em;           /* alto del botón */
+			margin: 0.3em;         /* espacio entre botones */
+		}
+			
+			/* Ocultar columnas Nombre y URL separadas */
+		#contenedor_redes_sociales .col-nombre,
+		#contenedor_redes_sociales .col-url {   /* columna del enlace */
+			display: none;                     /* la oculta */
+		}
+
+		/* mostrar la columna de datos unida */
+		#contenedor_redes_sociales .col-datos { 
+			display: table-cell;      /* la muestra como parte de la tabla */
+			width: 100%;              /* usa todo el ancho disponible */
+		}
+	}
+
+	/* "boton" para añadir red social*/
+	button#nueva_red_social{
+		background: #07708a;     /* fija el fondo en verde */
+		color: #ffffff;          /* fija el color del texto en blanco */
+		width:fit-content;                 /* ocupa todo el ancho del contenedor */
+		padding: 2vh 4vh;             /* deja un espacio entre el borde del elemento y el contenido */
+		margin:auto;               /* centra el elemento horizontalmente dentro de su contenedor */
+		border: none;              /* elimina el borde el elemento */
+		border-radius: 10px;       /* redondea las esquinas */
+		cursor: pointer;           /* cambia el icono del cursor al de una mano al pasar por encima del elemento */
+		font-size: 1.1em;          /* fija el tamaño de letra del elemento */
+		font-weight: 600;          /* fija la anchura del texto (negrita) */
+		text-decoration:none;      /* quita el borde inferior que los enlaces tienen por defecto */
+		text-align:center;         /* alinea el texto al centro horizontal del elemento */
+	}
+
+	.guardar_redes_submit {
+		background: #059669;   /* fija el fondo en verde */
+		color: #ffffff;        /* fija el color del texto en blanco */
+		width:fit-content;             /* ocupa todo el ancho del contenedor */
+		padding: 2vh 4vh;             /* deja un espacio entre el borde del elemento y el contenido */
+		border: none;          /* elimina el borde el elemento */
+		border-radius: 10px;   /* redondea las esquinas */
+		cursor: pointer;       /* cambia el icono del cursor al de una mano al pasar por encima del elemento */
+		font-size: 1.1em;      /* fija el tamaño de letra del elemento */
+		font-weight: 600;      /* fija la anchura del texto (negrita) */
+		text-decoration:none;  /* quita el borde inferior que los enlaces tienen por defecto */
+		text-align:center;     /* alinea el texto al centro horizontal del elemento */
+	}
+	
+
+	
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- FIN redes_sociales .CSS -----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

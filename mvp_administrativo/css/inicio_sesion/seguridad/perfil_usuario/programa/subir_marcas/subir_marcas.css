@@ -1,0 +1,167 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- INICIO subir_marcas .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO MODULO SUBIR MARCAS SECCION BOTONES */
+
+    /* clase contenedora para posicionar los botones en su propio contenedor sobre las cajas */
+    .seccion_botones_marca {
+        display: flex; /* disposicion flexible */
+        flex-direction: row; /* direccion en fila */
+        width: 70%; /* ancho maximo */
+        height: 100%; /* alto completo del contenedor padre */
+        justify-content: center; /* espacio uniforme entre los botones */
+        align-items: center; /* alinea verticalmente */
+        gap: 2vh; /* espacio entre los botones */
+    }
+
+
+
+/* TITULO BOTON SECCION AGREGAR MARCA */
+
+    /* clase para estilos visuales del boton*/
+    .seccion_agregar_marca_boton {
+        padding: 1% 1%; /* margen interno para darle tamaño al boton */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* espesor de la letra */
+        color: #ffffff; /* color de la letra */
+        background: #00cccc00; /* sin fondo */
+        border: 0.3vh solid #fff; /* borde para el boton */
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor tipo puntero al pasar por el boton */
+        text-decoration: none; /* sin subrayado */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transicion suave para cambios de color, borde y transformacion */
+        text-align: center; /* centrar el texto dentro del botón */
+    }
+
+    /* clase con logica js .activo para visual al pasar el mouse por encima y al estar en esa seccion */
+    .seccion_agregar_marca_boton:hover,
+    .seccion_agregar_marca_boton.activo {
+        color: #00cccc; /* color del texto */
+        border-color: #00cccc; /* color del borde */
+        transform: scale(1.05); /* efecto de agrandamiento al pasar el mouse o estar activo */
+    }
+
+    /* clase para estilos visuales y redimencion de la imagen */
+    .seccion_agregar_marca_boton img {
+        margin-top: 0.5vh; /* margen superior */
+        width: 2vh; /* ancho */
+        height: 2vh; /* alto */
+        object-fit: contain; /* ajusta la imagen sin distorsionarla */
+        background: #ffffff00; /* fondo transparente */
+        filter: brightness(0) invert(1); /* invierte los colores y ajusta el brillo para que la imagen sea visible sobre el fondo oscuro */
+    }
+
+
+    /* clase para estilos visuales del titulo agregar */
+    .seccion_agregar_marca_titulo {
+        display: none; /* oculto por defecto */
+        margin: 2.5vh; /* espaciado para separar */
+        font-size: 2.5vh; /* tamaño de la letra */
+        font-weight: 700; /* espesor de la letra */
+        color: #00cccc; /* color de la letra */
+        letter-spacing: 0.5px; /* espacio entre letras para mejorar la legibilidad */
+    }
+
+
+/* TITULO BOTON SECCION MODIFICAR MARCA */
+
+    /* clase para estilos visuales del boton*/
+    .seccion_modificar_marca_boton {
+        padding: 1% 1%; /* margen interno para darle tamaño al boton */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* espesor de la letra */
+        color: #ffffff; /* color de la letra */
+        background: #00cccc00; /* sin fondo */
+        border: 0.3vh solid #fff; /* borde para el boton */
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor tipo puntero al pasar por el boton */
+        text-decoration: none; /* sin subrayado */ 
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transicion suave para cambios de color, borde y transformacion */
+        text-align: center; /* centrar el texto dentro del boton */
+    }
+
+    /* clase con logica js .activo para visual al pasar el mouse por encima y al estar en esa seccion */
+    .seccion_modificar_marca_boton:hover,
+    .seccion_modificar_marca_boton.activo {
+        color: #00cccc; /* color del texto */
+        border-color: #00cccc; /* color del borde */
+        transform: scale(1.05); /* efecto de agrandamiento al pasar el mouse o estar activo */
+    }
+
+
+    /* clase para estilos visuales y redimencion de la imagen */
+    .seccion_modificar_marca_boton img {
+        margin-top: 0.5vh; /* margen superior */
+        width: 2vh; /* ancho */
+        height: 2vh; /* alto */
+        object-fit: contain; /* ajusta la imagen sin distorsionarla */
+        background: #ffffff00; /* fondo transparente */
+        filter: brightness(0) invert(1); /* invierte los colores y ajusta el brillo para que la imagen sea visible sobre el fondo oscuro */
+    }
+
+    /* clase para estilos visuales del titulo modificar */
+    .seccion_modificar_marca_titulo {
+        display: none; /* oculto por defecto */
+        margin: 2.5vh; /* espaciado para separar */
+        font-size: 2.5vh; /* tamaño de la letra */
+        font-weight: 700; /* espesor de la letra */
+        color: #00cccc; /* color de la letra */
+        letter-spacing: 0.5px; /* espacio entre letras para mejorar la legibilidad */
+    }
+
+
+/* TITULO BOTON SECCION SELECCIONAR MARCA */
+
+    /* clase para estilos visuales del boton*/
+    .seccion_seleccionar_marca_boton {
+        padding: 1% 1%; /* margen interno para darle tamaño al boton */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* espesor de la letra */
+        color: #ffffff; /* color de la letra */
+        background: #00cccc00; /* sin fondo */
+        border: 0.3vh solid #fff; /* borde para el boton */
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor tipo puntero al pasar por el boton */
+        text-decoration: none; /* sin subrayado */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transicion suave para cambios de color, borde y transformacion */
+        text-align: center; /* centrar el texto dentro del botón */
+    }
+
+    /* clase con logica js .activo para visual al pasar el mouse por encima y al estar en esa seccion */
+    .seccion_seleccionar_marca_boton:hover,
+    .seccion_seleccionar_marca_boton.activo {
+        color: #00cccc; /* color del texto */
+        border-color: #00cccc; /* color del borde */
+        transform: scale(1.05); /* efecto de agrandamiento al pasar el mouse o estar activo */
+    }
+
+    /* clase para estilos visuales y redimencion de la imagen */
+    .seccion_seleccionar_marca_boton img {
+        margin-top: 0.5vh; /* margen superior */
+        width: 2vh; /* ancho */
+        height: 2vh; /* alto */
+        object-fit: contain; /* ajusta la imagen sin distorsionarla */
+        background: #ffffff00; /* fondo transparente */
+        filter: brightness(0) invert(1); /* invierte los colores y ajusta el brillo para que la imagen sea visible sobre el fondo oscuro */
+    }
+
+    /* clase para estilos visuales del titulo seleccionar */
+    .seccion_seleccionar_marca_titulo {
+        display: none; /* oculto por defecto */
+        margin: 2.5vh; /* espaciado para separar */
+        font-size: 2.5vh; /* tamaño de la letra */
+        font-weight: 700; /* espesor de la letra */
+        color: #00cccc; /* color de la letra */
+        letter-spacing: 0.5px; /* espacio entre letras para mejorar la legibilidad */
+    }
+
+
+    
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- FIN subir_marcas .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+

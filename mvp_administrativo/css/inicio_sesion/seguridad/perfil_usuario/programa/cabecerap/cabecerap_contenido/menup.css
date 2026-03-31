@@ -1,0 +1,189 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- INICIO menup .CSS ---------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO LLAMADO A LOS MODULOS */
+
+    /* sin estilos */
+   
+
+/* TITULO MENU DE NAVEGACION PROGRAMA */
+
+    /* clase para el nav y sus estilos */
+    .cabecerap_menu_navegacion {
+        grid-row: 2; /* para posicionar el menú de navegación en la segunda fila */
+        grid-column: 1 / span 3; /* para que el menú de navegación ocupe las tres columnas */
+        order: 1; /* para posicionar el menú de navegación después del título */
+        display: flex; /* disposicion flexible */
+        justify-content: center; /* para centrar los botones horizontalmente */
+        text-align: center; /* centrar el texto */
+        gap: 1vh 1vw; /* espacio entre los botones */
+        width: 90%; /* ancho */
+        transform: translateX(5%); /* desplazar el menú 5% hacia la derecha */
+    }
+
+
+    /* clase para configuracion general de los botones */
+    .cabecerap_menu_navegacion a {
+        text-decoration: none; /* para eliminar el subrayado de los enlaces */
+        color: white; /* color blanco */
+        font-size: 2vh; /* tamaño de fuente */
+        height: 6vh; /* altura de los botones */
+        background: #005d9700; /* fondo transparente */
+        border: 0.3vh solid #d2d2d2; /* borde gris claro */
+        border-radius: 5px; /* bordes redondeados */
+        padding: 1% 1%; /* espacio interno para hacer los botones más grandes */
+        text-align: center; /* centrar el texto dentro de los botones */
+        display: flex; /* disposicion flexible */
+        align-items: center; /* centrar el texto verticalmente */
+        justify-content: center; /* centrar el texto horizontalmente */
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        .cabecerap_menu_navegacion a {
+            font-size: 3vw; /* tamaño de fuente */
+        }
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+     
+        .cabecerap_menu_navegacion a {
+            font-size: 3vw; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+     
+        .cabecerap_menu_navegacion a {
+            font-size: 3vw; /* tamaño de fuente */
+
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+
+                
+        .cabecerap_menu_navegacion a {
+            font-size: 1.7vw; /* tamaño de fuente */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+  
+        .cabecerap_menu_navegacion a {
+            font-size: 2vw; /* tamaño de fuente */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+     
+        .cabecerap_menu_navegacion a {
+            font-size: 1vw; /* tamaño de fuente */
+            height: 3vh; /* altura */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                      
+        .cabecerap_menu_navegacion a {
+            font-size: 1vw; /* tamaño de fuente */
+            height: 3vh; /* altura */
+        }
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                   
+        .cabecerap_menu_navegacion a {
+            font-size: 1vw; /* tamaño de fuente */
+            height: 3vh; /* altura */
+        }
+    }
+
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .cabecerap_menu_navegacion a {
+            font-size: 1vw; /* tamaño de fuente */
+            height: 3vh; /* altura */
+        }
+    }
+
+    /* clase para el boton de subir marcas manual */
+    .cabecerap_boton_1 {
+        margin: 0; /* elimina el margen por defecto */
+    }
+
+    /* clase para el efecto del boton al pasar el mouse por arriba */
+    .cabecerap_boton_1:hover,
+    .cabecerap_boton_1.activo {
+        color: #00ffb9; /* color del texto */
+        border-color: #00ffb9; /* color del borde */
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+    /* clase para el boton de subir productos manual */
+    .cabecerap_boton_2 {
+        margin: 0; /* elimina el margen por defecto */
+    }
+
+    .cabecerap_boton_2:hover,
+    .cabecerap_boton_2.activo {
+        color: #00ffb9; /* color del texto */
+        border-color: #00ffb9; /* color del borde */
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+    /* clase para el boton de carga masiva de productos */
+    .cabecerap_boton_3 {
+        margin: 0; /* elimina el margen por defecto */
+    }
+
+    .cabecerap_boton_3:hover,
+    .cabecerap_boton_3.activo {
+        color: #00ffb9; /* color del texto */
+        border-color: #00ffb9; /* color del borde */
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+    /* clase para el boton de redes sociales */
+    .cabecerap_boton_4 {
+        margin: 0; /* elimina el margen por defecto */
+    }
+
+    .cabecerap_boton_4:hover,
+    .cabecerap_boton_4.activo {
+        color: #00ffb9; /* color del texto */
+        border-color: #00ffb9; /* color del borde */
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+    /* clase para el boton de whatsapp */
+    .cabecerap_boton_5 {
+        margin: 0; /* elimina el margen por defecto */
+    }
+    
+    .cabecerap_boton_5:hover,
+    .cabecerap_boton_5.activo {
+        color: #00ffb9; /* color del texto */
+        border-color: #00ffb9; /* color del borde */
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- FIN menup .CSS ------------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

@@ -1,0 +1,258 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa formulario .CSS --------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+   
+
+/* TITULO CONSULTAS PHP */
+
+    /* sin estilos */
+
+
+/* TITULO MINIMODAL EXITO */
+
+    /* clase para posicionar el modal en el viewport */
+    .modal_exito {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el contenido del modal de éxito */
+    .modal_exito_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espacio interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw; /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+    /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para el botón de cerrar del modal de éxito */
+    .modal_exito_cerrar {
+        position: absolute; /* posición absoluta para colocar el botón en la esquina superior derecha */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5em; /* tamaño de fuente para el botón de cerrar */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el botón de cerrar del modal de éxito */
+    .modal_exito_cerrar:hover {
+         color: #000; /* color del botón */
+    }
+
+    /* clase para el contenido del modal de éxito */
+    .modal_exito_contenido p {
+        color: #2e7d32; /* color del texto */
+        font-size: 1.2em; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+
+/* TITULO MINIMODAL ERROR */
+
+    /* clase para posicionar el modal en el viewport */
+    .modal_error_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* asegurarse de que esté por encima de otros elementos */
+        left: 0; /* posiciona a la izquierda */
+        top: 0; /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo de la ventana */
+        height: 100vh; /* altura completa de la ventana */
+        background: rgba(0,0,0,0.4); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente el contenido */
+        justify-content: center; /* centra horizontalmente el contenido */
+    }
+
+    /* clase para el contenido del modal de error */
+    .modal_error_contenido {
+        background: #fff; /* color del fondo */
+        border-radius: 10px; /* bordes redondeados */
+        padding: 32px 24px; /* espaciado interno para el contenido */
+        box-shadow: 0 8px 32px rgba(0,0,0,0.2); /* sombra para dar profundidad */
+        text-align: center; /* centra el texto */
+        min-width: 300px; /* ancho mínimo para asegurar legibilidad */
+        max-width: 90vw; /* ancho máximo para adaptarse a pantallas pequeñas */
+        position: relative; /* para posicionar el botón de cerrar dentro del modal */
+        animation: modalFadeIn 0.3s; /* animación de aparición suave */
+    }
+
+        /* animación de entrada del minimodal */
+    @keyframes modalFadeIn {
+        from { transform: scale(0.9); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+
+    /* clase para el botón de cerrar del modal de error */
+    .modal_error_cerrar {
+        position: absolute; /* posiciona el botón de cerrar dentro del modal */
+        top: 12px; /* posiciona en la parte superior */
+        right: 18px; /* posiciona a la derecha */
+        font-size: 1.5em; /* tamaño de fuente para el botón de cerrar */
+        color: #888; /* color del botón de cerrar */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        transition: color 0.2s; /* transición suave para el cambio de color */
+    }
+
+    /* clase para el botón de cerrar del modal de error */
+    .modal_error_cerrar:hover {
+         color: #000; /* color del botón */
+    }
+
+    /* clase para el contenido del modal de error */
+    .modal_error_contenido p {
+        color: #c62828; /* color del texto */
+        font-size: 1.2em; /* tamaño de fuente */
+        margin: 0; /* eliminar margen para centrar mejor el texto */
+    }
+
+
+
+/* TITULO FORMULARIO DE CONTACTO */
+
+    /* clase contenedora para configuraciones generales del formulario */
+    .formulario_contenedor {
+        background: #00000000; /* fondo transparente */
+        height: 100%; /* altura mínima de la ventana gráfica */
+        display: flex; /* uso de flexbox para diseño flexible */
+        justify-content: center; /* centrado horizontal */
+        align-items: flex-start; /* alineación vertical al inicio */
+        padding-top: 5%;
+        padding-bottom: 5% ;
+        width: 99%;
+    }
+
+    /* contenedor del formulario para dividir los elementos interiores */
+    .formulario_contacto {
+        background: transparent; /* fondo transparente */
+        width: 80vw; /* ancho relativo al viewport */
+        max-width: 80%; /* ancho máximo */
+        margin: 0; /* centrado horizontal automático */
+        display: flex; /* uso de flexbox para diseño flexible */
+        flex-direction: column; /* dirección de los elementos en columna */
+        gap: 18px; /* espacio entre elementos */
+        color: white; /* color de texto blanco */
+    }
+
+    @media (min-width: 700px) {
+        .formulario_contacto {
+            width: 50%; /* ancho relativo al viewport para pantallas grandes */
+        }
+    }
+
+    /* clase para el título del formulario */
+    .formulario_contacto h2 {
+        text-align: center; /* alineación centrada */
+        font-size: 1.4rem; /* tamaño de fuente */
+        font-weight: 600; /* peso de fuente */
+        letter-spacing: 0.5px; /* espaciado entre letras */
+    }
+
+    /* clase para las etiquetas del formulario */
+    .formulario_contacto label {
+        font-size: 1.1rem; /* tamaño de fuente */
+        margin-bottom: 4px; /* margen inferior */
+        font-weight: 500;  /* peso de fuente */
+    }
+
+    /* clase para el campo de entrada*/
+    .formulario_contacto input {
+        padding: 1%; /* espacio interno */
+        border: 1px solid #e0e0e0; /* borde gris claro */
+        border-radius: 8px; /* borde redondeado */
+        font-size: 1rem; /* tamaño de fuente */
+        background: #fff; /* fondo blanco */
+        margin-bottom: 8px; /* margen inferior */
+        resize: none; /* no permitir redimensionar */
+        font-family: inherit; /* heredar fuente */
+    }
+
+    /* clase para el texto del campo de entrada */
+    .formulario_contacto textarea {
+        padding: 1%; /* espacio interno */
+        border: 1px solid #e0e0e0; /* borde gris claro */
+        border-radius: 8px; /* borde redondeado */
+        font-size: 1rem; /* tamaño de fuente */
+        background: #fff; /* fondo blanco */
+        margin-bottom: 8px; /* margen inferior */
+        resize: none; /* no permitir redimensionar */
+        font-family: inherit; /* heredar fuente */
+        min-height: 180px; /* altura mínima */
+        max-height: 320px; /* altura máxima */
+    }
+
+    /* clase para la información sobre los datos requeridos */
+    .formulario_info {
+        font-size: 0.95rem; /* tamaño de fuente */
+        margin-top: 8px; /* margen superior */
+    }
+
+    /* clase para estilo visual del boton enviar del formulario */
+    .formulario_boton {
+        background: #1976ed; /* color de fondo azul */
+        color: #fff; /* color de texto blanco */
+        border: none; /* sin borde */
+        border-radius: 8px; /* borde redondeado */
+        padding: 10px 32px; /* espacio interno */
+        font-size: 2vh; /* tamaño de fuente */
+        font-weight: 500; /* peso de fuente */
+        cursor: pointer; /* cursor puntero */
+        margin-top: 12px; /* margen superior */
+        transition: background 0.2s; /* transición de fondo */
+        width: auto;              /* Ajusta el ancho al contenido */
+        min-width: 0;             /* Elimina el ancho mínimo si existe */
+        display: inline-block;    /* Hace que el botón solo ocupe el espacio de su contenido */
+        align-self: center;   /* Opcional: alinea el botón a la izquierda en flexbox */
+        justify-self: center;
+    }
+
+    /* clase para estilo visual del boton al pasar el cursor */
+    .formulario_boton:hover {
+        background: #1259b2; /* color de fondo azul más oscuro al pasar el cursor */
+    }
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa formulario .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+

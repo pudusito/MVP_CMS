@@ -1,0 +1,202 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- INICIO carga_masiva .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO PHP CONSULTA PRODUCTOS */
+
+	/* sin estilos */
+
+
+/* TITULO PHP CONSULTA IMAGENES */
+
+	/* sin estilos */
+
+
+/* TITULO CARGA MASIVA */
+
+	/* clase contenedora principal */
+	.contenedor_carga_masiva {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		align-items: center; /* centrar elementos en el eje principal */
+		width: 90%; /* ancho del contenedor */
+		height: 100%; /* alto del contenedor */
+		background: #00294900; /* fondo transparente */
+		border-radius: 8px; /* bordes redondeados */
+		position: relative; /* posicion relativa para contener elementos posicionados absolutamente */
+		gap: 2vh; /* espacio entre elementos */
+	}
+
+
+/* TITULO INSTRUCCIONES PRODUCTOS */
+
+	/* clase marco contenedor para cargar productos */
+	.contenedor_cargar_productos {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		align-items: center; /* centrar elementos en el eje transversal */
+		justify-content: center; /* centrar elementos en el eje principal */
+		width: 80%; /* ancho del contenedor */
+		height: 100%; /* alto del contenedor */
+		border: 0.3vh solid #000; /* borde sólido */
+		border-radius: 2vh; /* bordes redondeados */
+		background: #00193c; /* fondo */
+		padding: 3vh 4vw; /* espacio interior */
+		gap: 1vh; /* espacio entre elementos */
+	}
+
+
+	/* clase para el título de las instrucciones de productos */
+	.titulo_instrucciones_productos {
+		font-size: 2vh; /* tamaño de fuente */
+		font-weight: bold; /* peso de la fuente */
+		justify-self: center; /* centrar elemento en el eje transversal */
+		margin: 0; /* eliminar margen */
+		text-decoration: underline; /* linea inferior */
+  		text-decoration-thickness: 0.1vh; /* grosor de la linea inferior*/
+  		text-underline-offset: 0.5vh;     /* distancia entre texto y linea inferior */
+  		text-decoration-skip-ink: auto; /* evita cortar las letras descendentes */
+	}
+
+	/* clase para las instrucciones de productos */
+	.instrucciones_productos {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		gap: 1vh; /* espacio entre elementos */
+
+	}
+
+	/* clase para los elementos de la lista de instrucciones de productos */
+	.instrucciones_productos li {
+		color: #ffffff; /* color del texto */
+		font-size: 1.5vh; /* tamaño de fuente */
+		text-align: start; /* alineación del texto */
+		text-align-last: start; /* alineación del último renglón */
+	}
+
+
+	/* clase para el botón de descarga de la plantilla CSV */
+	.onclick_plantilla_csv {
+		cursor: pointer; /* cambiar el cursor al pasar sobre el botón */
+		color: #fff; /* color del texto */
+		background: #002949; /* fondo del botón */
+		border: 0.3vh solid #000; /* borde sólido */
+		border-radius: 0.5vh; /* bordes redondeados */
+		padding: 0.5vh 1vh; /* espacio interior del botón */
+		font-size: 1.8vh; /* tamaño de fuente */
+		text-decoration: none; /* Elimina el subrayado del enlace */
+	}
+
+
+	/* clase para el formulario de carga de productos */
+	.formulario_productos {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		align-items: center; /* centrar elementos en el eje principal */
+		gap: 0.5vh; /* espacio entre elementos */
+	}
+
+	/* clase para el botón de selección de archivo CSV */
+	.onclick_seleccionar_csv {
+		cursor: pointer; /* cambiar el cursor al pasar sobre el botón */
+		color: #ffffff; /* color del texto */
+		background: #002949; /* fondo del botón */
+		border: 0.3vh solid #000; /* borde sólido */
+		border-radius: 0.5vh; /* bordes redondeados */
+		padding: 0.5vh 1vh; /* espacio interior del botón */
+		font-size: 1.8vh; /* tamaño de fuente */
+	}
+
+	/* clase para el botón de subir archivo CSV */
+	.onclick_subir_csv {
+		cursor: pointer; /* cambiar el cursor al pasar sobre el botón */
+		color: #fff; /* color del texto */
+		background: #07708a; /* fondo del botón */
+		border: 0.3vh solid transparent; /* borde transparente */
+		border-radius: 0.5vh; /* bordes redondeados */
+		padding: 0.5vh 1vh; /* espacio interior del botón */
+		font-size: 1.8vh; /* tamaño de fuente */
+	}
+
+
+/* TITULO INSTRUCCIONES IMAGENES */
+
+	/* clase marco contenedor para cargar imagenes */
+	.contenedor_cargar_imagenes {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		align-items: center; /* centrar elementos en el eje transversal */
+		justify-content: center; /* centrar elementos en el eje principal */
+		width: 80%; /* ancho del contenedor */
+		height: 100%; /* alto del contenedor */
+		border: 0.3vh solid #000; /* borde sólido */
+		border-radius: 2vh; /* bordes redondeados */
+		background: #00193c; /* fondo */
+		padding: 3vh 4vw; /* espacio interior */
+		gap: 1vh; /* espacio entre elementos */
+	}
+
+	/* clase para el título de las instrucciones de imagenes */
+	.titulo_instrucciones_imagenes {
+		font-size: 2vh; /* tamaño de fuente */
+		font-weight: bold; /* peso de la fuente */
+		justify-self: center; /* centrar elemento en el eje transversal */
+		margin: 0; /* eliminar margen */
+		text-decoration: underline; /* linea inferior */
+  		text-decoration-thickness: 0.1vh; /* grosor de la linea inferior*/
+  		text-underline-offset: 0.5vh;     /* distancia entre texto y linea inferior */
+  		text-decoration-skip-ink: auto; /* evita cortar las letras descendentes */
+	}
+
+	/* clase para las instrucciones de imagenes */
+	.instrucciones_imagenes {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		gap: 1vh; /* espacio entre elementos */
+	}
+
+	/* clase para los elementos de la lista de instrucciones de imagenes */
+	.instrucciones_imagenes li {
+		color: #ffffff; /* color del texto */
+		font-size: 1.5vh; /* tamaño de fuente */
+		text-align: start; /* alineación del texto */
+		text-align-last: start; /* alineación del último renglón */
+	}
+
+	/* clase para el formulario de carga de imagenes */
+	.formulario_imagenes {
+		display: flex; /* disposicion flexible */
+		flex-direction: column; /* direccion de los elementos */
+		align-items: center; /* centrar elementos en el eje principal */
+		gap: 0.5vh; /* espacio entre elementos */
+	}
+
+	/* clase para el botón de selección de archivo para imagenes */
+	.onclick_seleccionar_imagenes {
+		cursor: pointer; /* cambiar el cursor al pasar sobre el botón */
+		color: #ffffff; /* color del texto */
+		background: #002949; /* fondo del botón */
+		border: 0.3vh solid #000; /* borde sólido */
+		border-radius: 0.5vh; /* bordes redondeados */
+		padding: 0.5vh 1vh; /* espacio interior del botón */
+		font-size: 1.8vh; /* tamaño de fuente */
+	}
+
+	/* clase para el botón de subir las imagenes */
+	.onclick_subir_imagenes {
+		cursor: pointer; /* cambiar el cursor al pasar sobre el botón */
+		color: #fff; /* color del texto */
+		background: #07708a; /* fondo del botón */
+		border: 0.3vh solid transparent; /* borde transparente */
+		border-radius: 0.5vh; /* bordes redondeados */
+		padding: 0.5vh 1vh; /* espacio interior del botón */
+		font-size: 1.8vh; /* tamaño de fuente */
+	}
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ---------------------------------------------- FIN carga_masiva .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

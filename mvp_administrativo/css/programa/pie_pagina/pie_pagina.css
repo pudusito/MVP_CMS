@@ -1,0 +1,64 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa pie_pagina .CSS --------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+        
+
+   
+/* TITULO PIE PAGINA  */
+
+    /* clase necesaria para poder dividir los items interiores */
+    .pie_contenedor {
+        display: grid; /* disposicion en cuadrícula */
+        grid-template-rows: repeat(4, auto); /* direccion de elementos en columna */
+        grid-template-columns: auto; /* direccion de elementos en columna */
+        padding: 3%; /* espacio interno */
+        padding-top: 5%; /* espacio interno superior */
+        padding-bottom: 5%; /* espacio interno inferior */
+        gap: 2rem; /* espacio entre los elementos */
+        background: #0000008a; /* color de fondo con transparencia */
+        justify-content: center; /* alinear elementos horizontalmente al centro */
+        align-items: start; /* alinear elementos verticalmente al centro */
+        text-align: center; /* alinear texto al centro */
+    }
+
+    /* media query para pantallas grandes */
+    @media (min-width: 1200px) {
+        
+        /* clase para la cuadricula en pantallas grandes */
+        .pie_contenedor {
+            display: grid; /* disposicion en cuadrícula */
+            grid-template-columns: 2fr 1fr 1fr 1fr; /* direccion de elementos en fila */
+            grid-template-rows: auto 1fr; /* direccion de elementos en fila */
+            padding: 1%; /* espacio interno */
+            padding-top: 2%; /* espacio interno superior */
+            padding-bottom: 1%; /* espacio interno inferior */
+            align-items: start; /* alinear elementos verticalmente al centro */
+        }
+
+    }
+
+    
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa pie_pagina .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

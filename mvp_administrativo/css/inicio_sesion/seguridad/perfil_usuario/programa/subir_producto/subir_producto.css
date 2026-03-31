@@ -1,0 +1,125 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------------- INICIO subir_producto .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO SECCION DE BOTONES */
+
+    /* clase contenedora para posicionar los botones en el viewport */
+    .botones_seccion_contenedor {
+        display: flex; /* disposicion flexible */
+        flex-direction: row; /* direccion en fila */
+        justify-content: center; /* centrado horizontal */
+        align-items: center; /* centrado vertical */
+        width: 70%; /* ancho maximo */
+        height: 100%; /* alto completo del contenedor padre */
+        gap: 2vh; /* espacio entre los botones */
+    }
+   
+    
+/* TITULO BOTON SECCION AGREGAR PRODUCTO */
+
+    /* clase para estilos visuales del boton */
+    .agregar_producto {
+        padding: 1% 1%; /* espaciado interno */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* grosor de la letra */
+        color: #ffffff; /* color del texto */
+        background: #00cccc00; /* fondo transparente */
+        border: 0.3vh solid #fff; /* borde del boton*/
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        text-decoration: none; /* sin subrayado */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transiciones suaves para cambios de color, borde y tamaño */
+        text-align: center; /* centrado del texto */
+    }
+
+    /* clase para estilos visuales del boton cuando se pasa el cursor sobre él */
+    .agregar_producto:hover,
+    .agregar_producto.activo {
+        color: #00cccc; /* color del texto */
+        border-color: #00cccc; /* color del borde */
+        transform: scale(1.05); /* efecto de agrandamiento al pasar el mouse o estar activo */
+    }
+
+    /* clase para estilos visuales y redimencion de la imagen */
+    .agregar_producto img {
+        margin-top: 0.5vh; /* margen superior */
+        width: 20px; /* ancho de la imagen */
+        height: 20px; /* altura de la imagen */
+        object-fit: contain; /* para mantener la proporción de la imagen */
+        background: #ffffff00; /* fondo transparente */
+        filter: brightness(0) invert(1); /* para invertir los colores de la imagen y hacerla visible sobre el fondo oscuro */
+    }
+
+    
+/* TITULO TITULO SECCION AGREGAR PRODUCTO */
+
+    /* clase para el estilo visual del boton agregar producto */
+    .titulo_agregar_producto {
+        display: flex; /* disposición flexible */
+        margin: 0; /* margen exterior */
+        padding: 1%; /* espaciado interno */
+        font-size: 2.5vh; /* tamaño de fuente */
+        font-weight: 700; /* peso de fuente */
+        color: #00cccc; /* color del texto */
+        letter-spacing: 0.5px; /* espacio entre letras */
+    }
+
+
+/* TITULO BOTON SECCION MODIFICAR PRODUCTO */
+
+    /* clase para estilos visuales del boton */
+    .modificar_producto {
+        padding: 1% 1%; /* espaciado interno */
+        font-size: 2vh; /* tamaño de la letra */
+        font-weight: 500; /* grosor de la letra */
+        color: #ffffff; /* color del texto */
+        background: #00cccc00; /* fondo transparente */
+        border: 0.3vh solid #fff; /* borde del boton*/
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor de mano al pasar sobre el botón */
+        text-decoration: none; /* sin subrayado */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transiciones suaves para cambios de color, borde y tamaño */
+        text-align: center; /* centrado del texto */
+    }
+
+    /* clase para estilos visuales del boton cuando se pasa el cursor sobre él */
+    .modificar_producto:hover,
+    .modificar_producto.activo {
+        color: #00cccc; /* color del texto */
+        border-color: #00cccc; /* color del borde */
+        transform: scale(1.05); /* efecto de agrandamiento al pasar el mouse o estar activo */
+    }
+
+    /* clase para estilos visuales y redimencion de la imagen */
+    .modificar_producto img {
+        margin-top: 0.5vh; /* margen superior */
+        width: 20px; /* ancho de la imagen */
+        height: 20px; /* altura de la imagen */
+        object-fit: contain; /* para mantener la proporción de la imagen */
+        background: #ffffff00; /* fondo transparente */
+        filter: brightness(0) invert(1); /* para invertir los colores de la imagen y hacerla visible sobre el fondo oscuro */
+    }
+    
+
+/* TITULO TITULO SECCION MODIFICAR PRODUCTO */
+
+    /* clase para el estilo visual del boton modificar productos */
+    .titulo_modificar_producto {
+        display: flex; /* disposición flexible */
+        margin: 0; /* margen exterior */
+        padding: 1%; /* espaciado interno */
+        font-size: 2.5vh; /* tamaño de fuente */ 
+        font-weight: 700; /* peso de fuente */
+        color: #00cccc; /* color del texto */
+        letter-spacing: 0.5px; /* espacio entre letras */
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   --------------------------------------------- FIN subir_producto .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */

@@ -1,0 +1,120 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa menu_pie .CSS ----------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+   
+   
+/* TITULO MENU DE NAVEGACION INFERIOR */
+
+    /* clase contenedor para los productos de navegacion inferior */
+    .menupie_contenedor {
+        display:flex; /* disposicion flexible */
+        flex-direction: column; /* organiza los elementos en columna */
+        justify-content: flex-start; /* Alinea el contenido arriba */
+        align-content: flex-start; /* Alinea el contenido a la izquierda */
+        margin: 0; /* sin margen */
+        gap: 0.5rem; /* spacing entre elementos */
+    }
+
+
+/* TITULO TITULO NAVEGACION INFERIOR */
+
+    /* clase para estilo del titulo menu pie */
+    .menupie_titulo {
+        margin: 0; /* sin margen */
+        margin-bottom:0.5rem; /* margen inferior */
+
+    }
+    
+
+/* TITULO ENLACE INICIO */
+
+    /* clase para estilo del enlace inicio */
+    .enlace_inicio {
+        color: #fff; /* color del texto */
+        text-decoration: none; /* sin subrayado en los enlaces */
+        font-size: 1rem; /* tamaño de la fuente */
+        font-weight: 500; /* grosor de la fuente (letras) */
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        transition: color 0.2s; /* transicion suave para efectos hover */
+        letter-spacing: 0px; /* espaciado entre letras */
+    }
+    
+    /* Cuando se hace hover en el enlace de inicio, el título cambia */
+    .enlace_inicio:hover {
+        color: #00ffb9;
+    }
+
+
+/* TITULO ENLACE EMPRESA */
+
+    /* clase para estilo del enlace empresa */
+    .enlace_empresa {
+        color: #fff; /* color del texto */
+        text-decoration: none; /* sin subrayado en los enlaces */
+        font-size: 1rem; /* tamaño de la fuente */
+        font-weight: 500; /* grosor de la fuente (letras) */
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        transition: color 0.2s; /* transicion suave para efectos hover */
+        letter-spacing: 0px; /* espaciado entre letras */
+    }
+
+    /* clase para estilo del enlace empresa al pasar el mouse */
+    .enlace_empresa:hover {
+        color: #00ffb9; /* color del texto al pasar el mouse */
+        text-decoration: underline; /* subrayado al pasar el mouse */
+    }
+
+
+/* TITULO ENLACE CONTACTO */
+
+    /* clase para estilo del enlace contacto */
+    .enlace_contacto {
+        color: #fff; /* color del texto */
+        text-decoration: none; /* sin subrayado en los enlaces */
+        font-size: 1rem; /* tamaño de la fuente */
+        font-weight: 500; /* grosor de la fuente (letras) */
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        transition: color 0.2s; /* transicion suave para efectos hover */
+        letter-spacing: 0px; /* espaciado entre letras */
+    }
+
+    /* clase para estilo del enlace contacto al pasar el mouse */
+    .enlace_contacto:hover {
+        color: #00ffb9; /* color del texto al pasar el mouse */
+        text-decoration: underline; /* subrayado al pasar el mouse */
+    }
+
+    /* Cuando cualquier enlace tenga hover, también afecta al título */
+    .menupie_contenedor:hover .menupie_titulo,
+    .menupie_contenedor:focus-within .menupie_titulo,
+    .menupie_contenedor .enlace_inicio:hover ~ .menupie_titulo {
+        color: #00ffb9;
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa menu_pie .CSS ------------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

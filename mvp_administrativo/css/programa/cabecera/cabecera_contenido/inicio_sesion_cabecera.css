@@ -1,0 +1,201 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa inicio_sesion_cabecera .CSS --------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+   
+/* TITULO INICIO SESION CABECERA */
+
+    /* clase contenedor principal que posiciona el elemento en la parte superior derecha */
+    .inicio_sesion_menu_superior {
+        position: absolute; /* posicionamiento absoluto */
+        top: 1vh; /* posición desde la parte superior */
+        right: 1vh; /* posición desde la parte derecha */
+        background: #ffffff00; /* fondo transparente */
+        z-index: 9999; /* Asegura que el botón esté por encima de otros elementos */
+    }
+
+    /* clase estilo boton_inicio_sesion para estilos visuales*/
+    .boton_inicio_sesion {
+        display: flex; /* muestra con disposición flexible */
+        align-items: center; /* centra verticalmente el contenido */
+        background: #ffffff00; /* fondo transparente */
+        border: 1px solid #fff; /* borde blanco */
+        border-radius: 4px; /* bordes redondeados */
+        cursor: pointer; /* cambia el cursor a un puntero al pasar sobre el botón */
+        transition: background 0.2s, color 0.2s; /* transición suave para fondo y color */
+        padding-left: 0.5%; /* espacio interno a la izquierda */
+        padding-right: 0.5%; /* espacio interno a la derecha */
+        padding-top: 0.5%; /* espacio interno arriba */
+        padding-bottom: 0.5%; /* espacio interno abajo */
+        text-decoration: none; /* sin subrayado */
+    
+    }
+
+    /* clase estilo icono inicio sesion */
+    .icono_inicio_sesion {
+        width: 0.8rem; /* ancho del icono */
+        height: 0.8rem; /* alto del icono */
+        object-fit: contain; /* ajusta el contenido para que se contenga dentro del elemento */
+        margin: 0.3rem; /* margen alrededor del icono */
+        vertical-align: middle; /* alinea verticalmente en el medio */
+        justify-content: center; /* centra el contenido horizontalmente */
+        align-items: center; /* centra el contenido verticalmente */
+    }
+
+    /* clase estilo texto inicio sesion */
+    .texto_inicio_sesion {
+        display: none; /* ocultar texto en pantallas pequeñas */
+        font-family: 'poppins', sans-serif; /* fuente de texto */
+        font-size: 1rem; /* tamaño de fuente */
+        font-weight: 100; /* peso de la fuente */
+        color: #ffffff; /* color del texto */
+        margin: 0; /* sin margen */
+        padding: 0; /* sin espacio interno */
+        text-decoration: none; /* sin subrayado */
+        white-space: nowrap; /* <-- Esto evita el salto de línea */
+    }
+
+    /* estilo al pasar el cursor sobre el texto inicio sesion */
+    .texto_inicio_sesion:hover {
+        color: #00ffbb; /* color del texto al pasar el cursor */
+    }
+
+    /* estilo al pasar el cursor sobre el boton inicio sesion */
+    .boton_inicio_sesion:hover {
+        border: 1px solid #00ffbb; /* color del borde al pasar el cursor */
+        filter: brightness(0) saturate(100%) invert(72%) sepia(98%) saturate(469%) hue-rotate(98deg) brightness(102%) contrast(101%); /* filtro aplicado al icono al pasar el cursor */
+    }
+
+    /* media query: mostrar texto inicio sesion en pantallas medianas y grandes */
+    @media (min-width: 768px) and (max-width: 1199px) {
+
+        /* responsive para el contenedor del boton de inicio sesion */
+        .inicio_sesion_menu_superior {
+            position: absolute; /* posicion absoluta al viewport */
+            top: 0.2%; /* posicion desde la parte superior */
+            right: 2%; /* posicion desde la parte derecha */
+        }
+
+        /* responsive para el boton de inicio sesion */
+        .boton_inicio_sesion {
+            padding: 6% 6%; /* espacio interno */
+            justify-content: center; /* centra el contenido horizontalmente */
+        }
+
+        /* responsive para el icono del boton de inicio sesion */
+        .icono_inicio_sesion {
+        width: 0.7rem; /* ancho del icono */
+        height: 0.7rem; /* alto del icono */
+        margin: 0; /* sin margen */
+        padding-right: 2%; /* espacio a la derecha */
+        padding-left: 2%; /* espacio a la izquierda */
+        }
+
+        /* responsive para el texto del boton de inicio sesion */
+        .texto_inicio_sesion {
+            display: inline; /* mostrar texto en pantallas medianas y grandes */
+            font-size: 0.8rem; /* tamaño de fuente */
+            padding-right: 2%; /* espacio a la derecha */
+            padding-left: 2%; /* espacio a la izquierda */
+        }
+    }
+
+
+    /* media query: clase inicio_sesion_menu_superior para pantallas grandes */
+    @media (min-width: 1200px) and (max-width: 1799px) {
+
+        /* responsive para el contenedor del boton de inicio sesion */
+        .inicio_sesion_menu_superior {
+            display: flex; /* muestra con disposicion flexible */
+            position: absolute; /* posicion absoluta al viewport */
+            z-index: 9999; /* posiciona en la capa superior */
+            top: 0.5%; /* posicion desde la parte superior */
+            right: 2.5%; /* posicion desde la parte derecha */
+        }
+
+        /* responsive para el boton de inicio sesion */
+        .boton_inicio_sesion {
+            padding: 6% 6%; /* espacio interno */
+            justify-content: center; /* Centra el contenido horizontalmente */
+        }
+
+        /* responsive para el icono del boton de inicio sesion */
+        .icono_inicio_sesion {
+            width: 0.8rem; /* ancho del icono */
+            height: 0.8rem; /* alto del icono */
+            margin: 0; /* sin margen */
+            padding-left: 2%; /* espacio a la izquierda */
+            padding-right: 2%; /* espacio a la izquierda */
+        }
+
+        /* responsive para el texto del boton de inicio sesion */
+        .texto_inicio_sesion {
+            display: inline; /* mostrar texto en pantallas medianas y grandes */
+            font-size: 0.8rem; /* tamaño de fuente */
+            padding-right: 2%; /* espacio a la derecha */
+            padding-left: 2%; /* espacio a la izquierda */
+        }
+    }
+
+
+    /* media query: clase inicio_sesion_menu_superior para pantallas grandes */
+    @media (min-width: 1800px) {
+
+        /* responsive para el contenedor del boton de inicio sesion */
+        .inicio_sesion_menu_superior {
+            position: absolute; /* posicion absoluta al viewport */
+            z-index: 9999; /* posiciona en la capa superior */
+            top:  0.5%; /* posicion desde la parte superior */
+            right: 2%; /* posicion desde la parte derecha */
+        }
+
+        /* responsive para el boton de inicio sesion */
+        .boton_inicio_sesion {
+            padding: 3% 3%; /* espacio interno */
+            justify-content: center; /* centra el contenido horizontalmente */
+        }
+
+        /* responsive para el icono del boton de inicio sesion */
+        .icono_inicio_sesion {
+        width: 0.7rem; /* ancho del icono */
+        height: 0.7rem; /* alto del icono */
+        margin: 0; /* sin margen */
+        margin-left: 0.3rem; /* margen izquierdo */
+        padding-right: 2%; /* espacio a la derecha */
+        }
+
+        /* responsive para el texto del boton de inicio sesion */
+        .texto_inicio_sesion {
+            display: inline; /* mostrar texto en pantallas medianas y grandes */
+            font-size: 0.9rem; /* tamaño de fuente */
+            margin-right: 0.3rem; /* margen derecho */
+            margin-left: 0.3rem; /* margen izquierdo */
+        }
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa inicio_sesion_cabecera .CSS ----------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

@@ -1,0 +1,128 @@
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------- INICIO ITred Spa productos_pie .CSS -----------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+   
+/* TITULO MENU NAVEGACION INFERIOR PRODUCTOS */
+
+    /* clase contenedor para el menu de navegacion inferior de productos */
+    .productospie_contenedor{
+        display:flex; /* disposicion en bloque */
+        flex-direction: column; /* direccion de los elementos en columna */
+        justify-content: flex-start; /* Alinea el contenido arriba */
+        align-content: flex-start; /* Alinea el contenido a la izquierda */ 
+        margin: 0; /* sin margen */
+        gap: 0.5rem; /* spacing entre elementos */
+    }
+
+
+/* TITULO TITULO PRODUCTOS PIE */
+
+    /* clase para estilo del titulo menu pie */
+    .productospie_titulo {
+        margin: 0; /* sin margen */
+        margin-bottom:0.5rem; /* margen inferior */
+    }
+
+    /* Cuando cualquier enlace tenga hover, también afecta al título */
+    .productospie_contenedor:hover .productospie_titulo,
+    .productospie_contenedor:focus-within .productospie_titulo,
+    .productospie_contenedor .enlace_inicio:hover ~ .productospie_titulo {
+        color: #00ffb9;
+    }
+
+    
+        
+/* TITULO ENLACES */
+
+    /* clase para estilo del enlace presion */
+    .enlace_pie {
+        color: #fff; /* color del texto */
+        text-decoration: none; /* sin subrayado en los enlaces */
+        font-size: 1rem; /* tamaño de la fuente */
+        font-weight: 500; /* grosor de la fuente (letras) */
+        font-family: 'Montserrat', sans-serif; /* tipo de fuente */
+        transition: color 0.2s; /* transicion suave para efectos hover */
+        letter-spacing: 0px; /* espaciado entre letras */
+    }
+
+    .enlace_pie:hover {
+        color: #00ffb9; /* color del texto al pasar el mouse */
+        text-decoration: underline; /* subrayado al pasar el mouse */
+    }
+
+
+/* TITULO BOTONES SUBIR/BAJAR PAGINA */
+
+    /* clase para estilo visual y posicionamiento del boton */
+    .boton_arriba {
+        display: none; /* oculto por defecto */
+        position: fixed; /* posicion fija para mantener en scroll */
+        top: 1vh; /* posiciona arriba */
+        right: 1vw; /* posiciona a la derecha */
+        width: 4vh; /* ancho para tamaño del boton */
+        height: 4vh; /* alto para tamaño del boton */
+        border-radius: 50%; /* convierte en circulo */
+        border: none; /* sin borde */
+        background: #0056b3; /* color del fondo de el boton */
+        color: #fff; /* color del texto */
+        font-size: 2vh; /* tamaño de la fuente */
+        cursor: pointer; /* muestra el cursor para indicar que es clickeable */
+        z-index: 1000; /* posiciona en una capa superior */
+    }
+
+    /* clase para estilo visual al pasar el mouse por arriba del boton */
+    .boton_arriba:hover {
+        background: #00e5e5; /* fondo */
+        transform: scale(1.1); /* aumenta de tamaño */
+    }
+
+
+    /* clase para estilo visual y posicionamiento del boton */
+    .boton_abajo {
+        position: fixed; /* posicion fija para mantener el scroll */
+        bottom: 1vh; /* posiciona abajo */
+        right: 1vw; /* posiciona a la derecha */
+        width: 4vh; /* ancho para el tamaño de el boton */
+        height: 4vh; /* alto para el tamaño de el boton */
+        border-radius: 50%; /* convierte en circulo */
+        border: none; /* sin borde */
+        background: #0056b3; /* color del fondo de el boton */
+        color: #fff; /* color del texto */
+        font-size: 2vh; /* tamaño de la fuente */
+        cursor: pointer; /* muestra el cursor para indicar que es clickeable */
+        z-index: 1000; /* posiciona en una capa superior */
+    }
+
+    /* clase para estilo visual al pasar el mouse por arriba del boton */
+    .boton_abajo:hover {
+        background: #00e5e5; /* fondo */
+        transform: scale(1.1); /* aumenta de tamaño */
+    }
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   -------------------------------------- FIN ITred Spa productos_pie .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+/* 
+Sitio Web Creado por ITred Spa.
+Direccion: Guido Reni #4190
+Pedro Aguirre Cerda - Santiago - Chile
+contacto@itred.cl o itred.spa@gmail.com
+https://www.itred.cl
+Creado, Programado y Diseñado por ITred Spa.
+BPPJ 
+*/

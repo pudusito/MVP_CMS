@@ -1,0 +1,615 @@
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------ INICIO modificar_marcas .CSS -------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
+
+
+
+/* TITULO SECCION MODIFICAR MARCAS */
+
+    /* clase contenedora para posicionar en el viewport */
+    .modificar_marcas_contenedor {
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* direccion en columna #recordar que inverte eje */
+        justify-content: center; /* centra verticalmente */
+        align-items: center; /* centra horizontalmente */
+        gap: 5vh; /* espacio entre los elementos de la sección */
+        position: relative; /* necesario para posicionar elementos hijos de forma absoluta dentro de esta sección */
+        width: 100%; /* ancho maximo para el contenedor de las cajas, con el media query nos servira para definir el ancho de las cajas */
+        height: 100%; /* alto completo del contenedor padre */
+    }
+    
+/* TITULO BUSCADOR MARCA */
+
+    /* clase contenedora del buscador */
+    .buscar_marca_caja {
+        display: none; /* ocultar por defecto */
+        flex-wrap: wrap; /*  */
+        flex-direction: row; /* alineamiento en fila */
+        justify-content: center; /* centrar verticalmente */
+        align-items: center; /* centrar horizontalmente */
+        gap: 0.5vh; /* espacio entre los elementos */
+        width: 80%; /* ancho */
+        height: auto; /* altura */
+        position: relative; /* posicionamiento relativo para los hijos */
+    }
+
+    /* clase visual titulo del buscador */
+    .buscar_marca_label {
+        font-size: 2vh; /* tamaño de la letra */
+        color: #ffffff; /* color de la letra */
+        margin: 0; /* elimina el margen predeterminado */
+        padding: 0; /* elimina el padding predeterminado */
+        white-space: nowrap; /* evita que el texto se divida en varias líneas */
+    }
+
+    /* clase visual input del buscador */
+    .buscar_marca_caja input[type="text"] {
+        padding: 0.5vh 0vh; /* espaciado para el tamaño del input */
+        font-size: 1.8vh; /* tamaño de la letra  */
+        border: 1px solid #d2d2d2; /* borde */
+        border-radius: 0.5vh; /* bordes redondeados */
+        background: #ffffff00; /* fondo transparente */
+        color: #ffffff; /* color de la letra */
+        transition: border-color 0.3s, background-color 0.3s; /* transición suave para cambios de borde y fondo */
+        white-space: nowrap; /* evita que el texto se divida en varias líneas */
+        text-align: center; /* centra el texto dentro del input */
+    }
+
+    /* clase visual boton del buscador */
+    .buscar_boton {
+        padding: 0.5% 0.5%; /* margen interno para darle tamaño al boton */
+        font-size: 1.5vh; /* tamaño de la letra */
+        font-weight: 500; /* espesor de la letra */
+        color: #ffffff; /* color de la letra */
+        background: #00cccc00; /* sin fondo */
+        border: 1px solid #d2d2d2; /* borde para el boton */
+        border-radius: 0.5vh; /* bordes redondeados */
+        cursor: pointer; /* cursor tipo puntero al pasar por el boton */
+        text-decoration: none; /* sin subrayado */ 
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* transicion suave para cambios de color, borde y transformacion */
+    }
+
+
+/* TITULO MINIMODAL MENSAJE ERROR BUSCAR MARCA */
+
+    /* clase contenedora para posicionar el minimodal en el viewport*/
+    .modal_error_buscar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* posicionar sobre todos los elementos de la pagina */
+        left: 0; /* posiciona a la izquierda */
+        top: 0;  /* posiciona en la parte superior */
+        width: 100vw; /* ancho completo del viewport */
+        height: 100vh; /* alto completo del viewport */
+        background: rgba(0,0,0,0.3); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra los elementos hijos verticalmente */
+        justify-content: center; /* centra los elementos hijos horizontalmente */
+    }
+    
+    /* clase marco contenedor para estilos visuales y tamaño del minimodal */
+    .modal_error_buscar_contenido {
+        background: #fff3f3; /* fondo */
+        color: #c00; /* color del texto */
+        border: 1px solid #c00; /* borde */
+        padding: 20px 30px; /* espacio interno para darle tamaño al minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        position: relative; /* posicion relativa para posicionar el boton de cerrar dentro del minimodal */
+        min-width: 250px; /* ancho minimo para asegurar que el contenido se vea bien */
+        text-align: center; /* centra el texto dentro del minimodal */
+    }
+
+    /* clase para estilos visuales del contenido */
+    .modal_error_buscar_cerrar {
+        position: absolute; /* posicion absoluta para el boton de cerrar */
+        top: 0.5vh; /* posiciona en la parte superior */ 
+        right: 0.5vh;  /* posiciona a la derecha */
+        font-size: 2vh; /* tamaño de la fuente */
+        cursor: pointer; /* cursor tipo puntero al pasar por el boton */
+    }
+
+
+
+/* TITULO MODIFICAR CAJA */
+
+    /* clase contenedora para posicionar la caja en el viewport */
+    .seccion_modificar_marca {
+        display: flex; /* disposicion flexible */
+        flex-direction: column-reverse; /* direccion en columna #recordar que inverte eje */
+        justify-content: center; /* centra verticalmente */
+        align-items: center; /* centra horizontalmente */
+        gap: 2vh; /* espacio entre los elementos de la sección */
+        position: relative; /* necesario para posicionar elementos hijos de forma absoluta dentro de esta sección */
+        width: 100%; /* ancho maximo para el contenedor de las cajas, con el media query nos servira para definir el ancho de las cajas */
+        height: 100%; /* alto completo del contenedor padre */
+    }
+
+
+    /* clase contenedora para la toda la sección de modificar marcas */
+    .modificar_caja_contenedor {
+        display: flex; /* disposicion flexible */
+        flex-direction: column; /* direccion en columna #recordar que inverte eje */
+        justify-content: center; /* centra verticalmente */
+        align-items: center; /* centra horizontalmente */
+        gap: 2vh; /* espacio entre los elementos de la sección */
+        width: 100%; /* altura */
+        height: 100%; /* alto completo del contenedor padre */
+    }
+
+
+    /* iPhone 12/13/14 */
+    @media (max-width: 390px) {
+
+        .modificar_caja_contenedor {
+            width: 90%; /* ancho para el tamaño de la caja */
+        }
+
+    }
+
+    /* Android (Samsung S20+/Pixel) */
+    @media (min-width: 391px) and (max-width: 412px) {
+                
+        .modificar_caja_contenedor {
+            width: 80%; /* ancho para el tamaño de la caja */
+        }
+    }
+
+    /* iPad Mini/Air */
+    @media (min-width: 413px) and (max-width: 768px) {
+                
+        .modificar_caja_contenedor {
+            width: 70%; /* ancho para el tamaño de la caja */
+        }
+    }
+    
+    /* Android Tablet estándar */
+    @media (min-width: 769px) and (max-width: 800px) {
+                
+        .modificar_caja_contenedor {
+            width: 60%; /* ancho para el tamaño de la caja */
+        }
+    }
+
+    /* iPad Pro 12.9" */
+    @media (min-width: 801px) and (max-width: 1024px) {
+                
+        .modificar_caja_contenedor {
+            width: 60%; /* ancho para el tamaño de la caja */
+        }
+    }
+
+    /* Notebook estándar */
+    @media (min-width: 1025px) and (max-width: 1366px) {
+                
+        .modificar_caja_contenedor {
+            width: 30%; /* ancho para el tamaño de la caja */
+        }
+
+        .modificar_caja_contenedor {
+            flex-direction: row; /* dirección en fila para aprovechar el espacio horizontal en pantallas más grandes */
+        }
+    }
+
+    /* Escritorio moderno */
+    @media (min-width: 1367px) and (max-width: 1536px) {
+                
+        .modificar_caja_contenedor {
+            width: 30%; /* ancho para el tamaño de la caja */
+        }
+
+        .modificar_caja_contenedor {
+            flex-direction: row; /* dirección en fila para aprovechar el espacio horizontal en pantallas más grandes */
+        }
+
+    }
+
+    /* Pantalla grande Full HD */
+    @media (min-width: 1537px) and (max-width: 1920px) {
+                
+        .modificar_caja_contenedor {
+            width: 20%; /* ancho para el tamaño de la caja */
+        }
+        
+        .modificar_caja_contenedor {
+            flex-direction: row; /* dirección en fila para aprovechar el espacio horizontal en pantallas más grandes */
+        }
+        
+    }
+    
+    /* Pantallas gigantes */
+    @media (min-width: 1921px) {
+                
+        .modificar_caja_contenedor {
+            width: 20%; /* ancho para el tamaño de la caja */
+        }
+
+        .modificar_caja_contenedor {
+            flex-direction: row; /* dirección en fila para aprovechar el espacio horizontal en pantallas más grandes */
+        }
+        
+    }
+
+    /* clase marco contenedor para estilos visuales de la caja */
+    .modificar_marca_caja {
+        display: none; /* ocultar por defecto */
+        flex-direction: column; /* direccion en columna */
+        justify-content: center; /* centrar verticalmente */
+        align-items: center; /* centrar horizontalmente */
+        width: 100%; /* ancho completo */
+        height: 21rem; /* altura de la caja */
+        min-height: 21rem; /* altura minima para asegurar que el contenido se vea bien */
+        box-sizing: border-box; /* incluir el padding y borde en el tamaño total de la caja */
+        border: 2px solid #d2d2d2; /* borde */
+        border-radius: 8px; /* borde redondeado */
+        color: #ffffff; /* color de texto */
+        background: #00193c; /* fondo de texto */
+        overflow: hidden; /* desborde oculto */
+        box-shadow: 0 2px 8px rgba(0,0,0,0.08); /* sombra del borde */
+        transition: background 0.3s; /* animacion de transicion */
+        position: relative; /* posicion relativa */
+    }
+    
+    /* clase para estilo al pasar el mouse por arriba */
+    .modificar_marca_caja:hover {
+        background: #002949; /* fondo */
+    }
+    
+
+/* TITULO NOMBRE CAJA MODIFICAR */
+
+    /* clase contenedora para posicionar el titulo en la caja */
+    .modificar_marca_nombre {
+        margin: 0; /* elimina el margen predeterminado */
+        font-weight: bold; /* texto en negrita */
+        text-align: center; /* centra el texto */
+        border-bottom: 3px solid #d2d2d2; /* borde inferior */
+        display: flex; /* disposicion flexible */
+        align-items: center; /* centra verticalmente */
+        justify-content: center; /* centra horizontalmente */
+        height: 7vh; /* altura */
+        transition: color 0.3s, transform 0.3s; /* animacion de transicion */
+        width: 100%; /* ancho */
+        position: relative; /* posicion relativa */
+    }
+    
+    /* clase para estilos visuales del nombre de la marca */
+    .modificar_nombre {
+        width: 80%; /* ancho del contenedor del input */
+        height: 5vh; /* altura del contenedor del input */
+        display: flex; /* mostrar como flex */
+        align-items: center; /* centrar verticalmente el contenido */
+        justify-content: center; /* centrar horizontalmente el contenido */
+        background: #ffffff00; /* fondo transparente */
+        border:none; /* sin borde */
+        text-align: center; /* centrar el texto verticalmente */
+        font-size: 2vh; /* tamaño de la fuente */
+        color: #ffffff; /* color del texto */
+    }
+
+
+/* TITULO IMAGEN CAJA MODIFICAR */
+
+    /* clase para el contenedor de la imagen */
+    .modificar_marca_imagen {
+        width: 100%; /* ancho completo */
+        height: 100%; /* altura completa */
+        display: flex; /* mostrar como flex */
+        flex-direction: column; /* dirección en columna */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        position: relative; /* posición relativa para posicionamiento interno */
+        overflow: hidden; /* ocultar cualquier parte de la imagen que se salga del contenedor */
+    }
+
+    /* clase para la imagen dentro de empresa_1 */
+    .modificar_marca_caja img {
+        width: 100%;      /* ocupa todo el ancho del contenedor */
+        height: 100%;     /* ocupa todo el alto del contenedor */
+        object-fit: contain; /* mantiene proporción y muestra toda la imagen */
+        max-width: 90%;    /* tamaño máximo opcional */
+        max-height: 90%;   /* tamaño máximo opcional */
+        display: block; /* eliminar espacio debajo de la imagen */
+        margin: 0; /* eliminar márgenes predeterminados */
+        position: relative; /* posición relativa para efectos */
+        z-index: 10; /* posicionar en una capa superior */
+    }
+
+     /* clase para el input de la imagen */
+    .modificar_imagen_input[type="file"] {
+        text-align: center; /* centrar el texto */
+        display: none; /* ocultar el input de archivo */
+        cursor: pointer;  /* mostrar el cursor de puntero al pasar por el input */
+    }
+
+
+/* TITULO MODIFICAR DESCRIPCION CAJA */
+
+    .modificar_marca_descripcion {
+        width: 100%;
+        height: 10vh;
+        display: flex; /* mostrar como flex */
+        align-items: center; /* centrar verticalmente el contenido */
+        justify-content: center; /* centrar horizontalmente el contenido */
+        background: #ffffff00; /* fondo transparente */
+    }
+
+    .modificar_descripcion {
+        width: 100%; /* ancho */
+        height: 100%; /* altura */
+        background: #ffffff00; /* fondo transparente */
+        font-size: 1.2vh; /* tamaño de la letra */
+        justify-self: center;
+        border-top: 0.3vh solid #fff;
+        resize: none; /* Opcional: para que no se pueda redimensionar */
+        color: #fff; /* color del texto */
+        text-align: center; /* centrar el texto */
+    }
+
+
+
+
+/* TITULO BOTONES DE LA CAJA */
+
+    /* clase para el contenedor de los botones */
+    .modificar_marca_contenedor {
+        position: relative; /* posicion relativa para los hijos */
+        display: flex; /* disposicion flexible */
+        height: auto; /* altura automatica */
+        width: 100%; /* ancho total */
+        justify-content: center; /* centrar horizontalmente */
+        align-items: center; /* centrar verticalmente */
+        border-top: 2px solid #d2d2d2; /* borde superior */
+        background: #00193c; /* fondo */
+        transition: background 0.3s; /* animacion de transicion */
+    }
+
+    /* estilo a pasar el mouse por arriba */
+    .modificar_marca_caja:hover .modificar_marca_contenedor {
+    background: #002949; /* fondo */
+    }
+
+/* TITULO MODIFICAR BOTON GUARDAR MARCA */
+
+    /* clase visual para el boton */
+    .modificar_guardar {
+        padding: 2%; /* espaciado para tamaño del boton */
+        margin: 1vh; /* margen */
+        font-size: 2vh; /* tamaño del texto */
+        font-weight: 500; /* grosor de la letra */
+        color: #00cccc; /* color del texto */
+        background: none; /* sin fondo */
+        border: 1px solid #00cccc; /* borde */
+        border-radius: 4px; /* bordes redondeados */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+        text-decoration: none; /* sin decoracion de texto */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* animacion de transicion */
+    }
+
+    /* clase al pasar el mouse por arriba */
+    .modificar_guardar:hover {
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+
+
+/* TITULO MODIFICAR BOTON ELIMINAR MARCA */
+    
+    /* clase para el boton de eliminar marca */
+    .modificar_eliminar {
+        padding: 2%; /* espaciado para tamaño del boton */
+        margin: 1vh; /* margen */
+        font-size: 2vh; /* tamaño del texto */
+        font-weight: 500; /* grosor de la letra */
+        color: #cc0000; /* color del texto */
+        background: none; /* sin fondo */
+        border: 1px solid #cc0000; /* borde */
+        border-radius: 4px; /* bordes redondeados */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+        text-decoration: none; /* sin decoracion de texto */
+        transition: color 0.2s, border 0.2s, transform 0.2s; /* animacion de transicion */
+    }
+
+    /* clase al pasar el mouse por arriba */
+    .modificar_eliminar:hover {
+        transform: scale(1.05); /* agranda el boton */
+    }
+
+
+
+
+
+    
+
+/* TITULO MINIMODAL MENSAJE EXITO MODIFICAR MARCA */
+
+    /* clase contenedora para el mensaje de exito */
+    .modal_exito_modificar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        top: 0; /* posiciona en la parte superior */
+        left: 0; /* posiciona a la izquierda */
+        width: 100%; /* ocupa el ancho total */
+        height: 100%; /* ocupa el alto toal */
+        background: rgba(0, 0, 0, 0.432); /* fondo */
+        align-items: center; /* centra verticalmente los elementos */
+        justify-content: center; /* centra horizontalmente los elementos */
+        z-index: 9999; /* posicionar en una capa superior */
+    }
+
+    /* clase marco contenedor para tamaño del minimodal */
+    .modal_exito_modificar_contenido {
+        background: #fff; /* fondo */
+        padding: 30px 40px; /* espaciado para el tamaño del minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        text-align: center; /* centrar texto */
+        position: relative; /* posicion relativa */
+        color: #000000; /* color del texto */
+    }
+
+    /* clase para posicionar y darle estilo visual al boton cerrar */
+    .modal_exito_modificar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 10px; /* posiciona arriba */
+        right: 15px;  /* posiciona a la derecha */
+        font-size: 2vh; /* tamaño del texto */
+        cursor: pointer; /* muestra el cursor a pasar el mouse */
+    }
+
+
+/* TITULO MINIMODAL MENSAJE ERROR MODIFICAR MARCA*/
+
+    /* clase contenedora para el minimodal */
+    .modal_error_modificar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* posicionar en una capa superior */
+        left: 0; /* posiciona a la izquierda */
+        top: 0;  /* posiciona en la parte superior */
+        width: 100vw;  /* ancho completo del viewport */
+        height: 100vh; /* alto completo del viewport */
+        background: rgba(0,0,0,0.3); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; justify-content: center; /* centra los elementos hijos vertical y horizontalmente */
+    }
+    
+    /* clase marco contenedor */
+    .modal_error_modificar_contenido {
+        background: #fff3f3; /* fondo */
+        color: #c00; /* color del texto */
+        border: 1px solid #c00; /* borde */
+        padding: 20px 30px; /* espacio interno para darle tamaño al minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        position: relative; /* posicion relativa para posicionar el boton de cerrar dentro del minimodal */
+        min-width: 250px; /* ancho minimo para asegurar que el contenido se vea bien */
+        text-align: center; /* centra el texto dentro del minimodal */
+    }
+
+    /* clase para posicionar y darle estilo visual al boton cerrar */
+    .modal_error_modificar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 8px; /* posiciona en la parte superior */ 
+        right: 12px; /* posiciona a la derecha */
+        font-size: 22px; /* tamaño del texto */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+    }
+
+
+
+
+
+/* TITULO MINIMODAL DE EXITO ELIMINAR MARCA */
+
+    /* clase contenedora para el minimodal */
+    .modal_exito_eliminar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        top: 0; /* posiciona en la parte superior */
+        left: 0; /* posiciona a la izquierda */
+        width: 100%; /* ancho completo */
+        height: 100%; /* alto completo */
+        background: rgba(0, 0, 0, 0.432); /* fondo semitransparente */
+        align-items: center; /* centra los elementos hijos verticalmente */
+        justify-content: center; /* centra los elementos hijos horizontalmente */
+        z-index: 9999; /* posicionar en una capa superior */
+    }
+
+    /* clase marco contenedor para tamaño del minimodal */
+    .modal_exito_eliminar_contenido {
+        background: #fff; /* fondo */
+        padding: 30px 40px; /* espaciado para el tamaño del minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        text-align: center; /* centrar texto */
+        position: relative; /* posicion relativa */
+        color: #000000; /* color del texto */
+    }
+
+    /* clase para posicionar y darle estilo visual al boton cerrar */
+    .modal_exito_eliminar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 10px; /* posiciona en la parte superior */ 
+        right: 15px; /* posiciona a la derecha */
+        font-size: 24px; /* tamaño del texto */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+    }
+
+
+/* TITULO MINIMODAL DE ERROR ELIMINAR MARCA */
+
+    /* clase contenedora para el minimodal */
+    .modal_error_eliminar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* posicionar en una capa superior */
+        left: 0; /* posiciona a la izquierda */ 
+        top: 0;  /* posiciona en la parte superior */
+        width: 100vw;  /* ancho completo del viewport */
+        height: 100vh; /* alto completo del viewport */
+        background: rgba(0,0,0,0.3); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra los elementos hijos verticalmente */
+        justify-content: center; /* centra los elementos hijos horizontalmente */
+    }
+    
+    /* clase marco contenedor para tamaño del minimodal */
+    .modal_error_eliminar_contenido {
+        background: #fff3f3; /* fondo */
+        color: #c00; /* color del texto */
+        border: 1px solid #c00; /* borde */
+        padding: 20px 30px; /* espacio interno para darle tamaño al minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        position: relative; /* posicion relativa para posicionar el boton de cerrar dentro del minimodal */
+        min-width: 250px; /* ancho minimo para asegurar que el contenido se vea bien */
+        text-align: center; /* centra el texto dentro del minimodal */
+    }
+
+    /* clase para posicionar y darle estilo visual al boton cerrar */
+    .modal_error_eliminar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 8px; /* posiciona en la parte superior */
+        right: 12px; /* posiciona a la derecha */
+        font-size: 22px; /* tamaño del texto */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+    }
+
+
+/* TITULO MINIMODAL DE CONFIRMARCION ELIMINAR MARCA */
+
+    /* clase contenedora para el minimodal */
+    .modal_confirmar_eliminar_contenedor {
+        display: none; /* oculta por defecto */
+        position: fixed; /* posicion fija */
+        z-index: 9999; /* posicionar en una capa superior */
+        left: 0; /* posiciona a la izquierda */
+        top: 0;  /* posiciona en la parte superior */
+        width: 100vw;  /* ancho completo del viewport */
+        height: 100vh; /* alto completo del viewport */
+        background: rgba(0,0,0,0.3); /* fondo semitransparente para oscurecer el fondo */
+        align-items: center; /* centra verticalmente */
+        justify-content: center; /* centra horizontalmente */
+    }
+    
+    /* clase marco contenedor para tamaño del minimodal */
+    .modal_confirmar_eliminar_contenido {
+        background: #fff; /* fondo */
+        color: #000; /* color del texto */
+        border: 1px solid #000; /* borde */
+        padding: 20px 30px; /* espacio interno para darle tamaño al minimodal */
+        border-radius: 8px; /* bordes redondeados */
+        position: relative; /* posicion relativa para posicionar el boton de cerrar dentro del minimodal */
+        min-width: 250px; /* ancho minimo para asegurar que el contenido se vea bien */
+        text-align: center; /* centra el texto dentro del minimodal */
+    }
+    
+    /* clase para posicionar y darle estilo visual al boton cerrar */
+    .modal_confirmar_eliminar_cerrar {
+        position: absolute; /* posicion absoluta */
+        top: 8px; /* posiciona en la parte superior */
+        right: 12px;  /* posiciona a la derecha */
+        font-size: 22px; /* tamaño del texto */
+        cursor: pointer; /* muestra el cursor al pasar el mouse */
+    }
+
+
+
+
+/* -------------------------------------------------------------------------------------------------------------
+   ------------------------------------------- FIN modificar_marcas .CSS ---------------------------------------
+   ------------------------------------------------------------------------------------------------------------- */
